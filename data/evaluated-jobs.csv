@@ -1,4 +1,285 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+e8f5afb6a03dc7a5,AI Data Engineer (18-Month Contract),Centennial College,"Toronto, ON, Canada",0,,2026-11-28,"[""indeed""]",https://ca.indeed.com/viewjob?jk=55feb32956ff2f9a,https://indeed.njoyn.com/cl3/xweb/XWeb.asp?page=jobdetails&clid=56827&JobID=J1126-1164&BRID=369157&sbdid=936,52,"Free scorer: your resume shows 2 of 10 listed skills (Python, Git).","[""SQL"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""CI/CD"", ""Security""]",new,2026-11-28T20:48:34+00:00,2026-11-28T20:48:49+00:00,"[""Python"", ""Git""]",,mid,in-55feb32956ff2f9a,indeed,"**(As a unionized employer, Centennial College gives preference to internal candidates as defined in the collective agreement. External candidates will be considered only if there are no qualified internal candidates)**  
+  
+Centennial College recognizes and affirms Diversity, Equity and Inclusion and Indigenous ways of knowing as central to the vibrancy and uniqueness of its learning and working academic mission. We strongly encourage applications from members of Indigenous communities and all equity-deserving groups including Women, Racialized, Persons with Disabilities, and LGBTQ+ communities.
+
+We also recognize that Centennial is situated on the Treaty Lands of the Mississaugas of the Credit First Nation and pay tribute to their legacy as well as that of all First Peoples that have been and remain present here in Toronto. We recognize that First Peoples come from sovereign Nations and that part of understanding our responsibilities of residing on this territory are understanding the true history, circumstances and legacy of the Treaties signed here (such as the Toronto Purchase, Robinson-Huron Treaty and Williams Treaties) and including pre-contact Treaties and Agreements between sovereign Nations and that all peoples in this area are therefore Treaty people with obligations and responsibilities to all our relations.
+
+  
+
+**Position Summary**  
+AI is only as powerful as the knowledge behind it. Help us build the foundation that makes intelligent experiences possible.  
+  
+Centennial College is establishing an ambitious AI Incubator to transform how students, faculty, and employees interact with information, technology, and institutional services. At the heart of this transformation is a critical challenge: connecting institutional knowledge and enterprise data in ways that are secure, trustworthy, accessible, and ready for AI.  
+  
+We're looking for a talented, hands-on AI Data Engineer to help solve that challenge.  
+  
+This is an opportunity to help build the College's modern enterprise data foundation from the ground up, leveraging Microsoft Fabric, OneLake, Azure data services, and emerging technologies to power a new generation of intelligent applications and AI Agents.  
+You'll design and implement scalable data architectures, build reliable pipelines, establish governed data products, and prepare structured and unstructured information for retrieval-augmented generation (RAG), semantic search, and AI Agent development.  
+  
+Reporting directly to the Associate Vice President, Strategy, Innovation and Assurance, who establishes the College's institutional AI strategy and direction, you'll work within the AI Incubator under the product and delivery direction of the AI Product and Delivery Manager. You'll collaborate closely with AI Development and Platform Engineers, enterprise application teams, cybersecurity and privacy specialists, and institutional data owners.  
+  
+This is more than a traditional data engineering position. It's an opportunity to help establish the trusted information architecture that will underpin Centennial's next generation of AI-powered services.  
+  
+**Responsibilities**  
+**Build the Enterprise Data Foundation for AI**
+
+* Design, develop, and maintain modern enterprise lakehouse and warehouse solutions using Microsoft Fabric, OneLake, Azure data services, and related technologies.
+* Build scalable, automated data ingestion and transformation pipelines supporting batch and near-real-time integration.
+* Integrate information from enterprise systems such as Ellucian Banner, ServiceNow, Microsoft 365, SharePoint, relational databases, APIs, and other institutional platforms.
+* Develop reusable data models, engineering components, and governed data products that support AI applications, analytics, and institutional innovation.
+* Apply modern data architecture patterns, including Delta Lake, medallion architecture, semantic models, and efficient storage and retrieval practices.
+
+  
+
+**Make Institutional Knowledge AI-Ready**
+
+* Prepare structured, semi-structured, and unstructured data for AI Agents, RAG, semantic search, and knowledge-driven applications.
+* Collaborate with AI Development Engineers to provide reliable data interfaces, reusable APIs, and trusted knowledge sources.
+* Explore emerging capabilities such as Microsoft Fabric IQ, semantic relationships, and contextual knowledge representation.
+* Design and implement data validation, reconciliation, profiling, and quality monitoring processes to ensure AI solutions rely on accurate, relevant, and current information.
+* Resolve complex data integration, consistency, and retrieval challenges across institutional systems.
+
+  
+
+**Engineer Trust, Security, and Governance**
+
+* Implement technical data governance controls covering classification, cataloguing, lineage, access, retention, and monitoring.
+* Partner with institutional data owners and stewards to operationalize approved definitions, quality requirements, and governance standards.
+* Implement secure access controls, identity integration, encryption, and appropriate privacy protections throughout the data lifecycle.
+* Work closely with cybersecurity, privacy, enterprise architecture, and application teams to ensure sensitive information is handled responsibly.
+* Develop reusable data engineering standards, quality controls, and documentation to support long-term institutional sustainability.
+
+  
+
+**Deliver Reliable, Production-Ready Data Services**
+
+* Develop, test, deploy, and maintain data pipelines and services using SQL, Python/PySpark, notebooks, and modern orchestration tools.
+* Apply version control, automated testing, CI/CD, and secure software development practices.
+* Monitor pipeline reliability, data freshness, processing performance, storage utilization, and operational costs.
+* Investigate failures, troubleshoot integration issues, and implement resilient recovery and exception-handling mechanisms.
+* Collaborate with technical teams to transition successful prototypes into reliable production services.
+* Evaluate new data engineering technologies and approaches that can accelerate delivery, improve quality, and enable new AI capabilities.
+
+  
+
+**Qualifications/Experience**
+
+* A four-year degree in Computer Science, Information Technology, Information Systems, Software Engineering, or a related discipline, or an equivalent combination of education, training, and experience.
+* Eight (8) years of progressive experience in data engineering, database administration, enterprise data integration, data architecture, or closely related technical disciplines, including hands-on delivery of enterprise ingestion pipelines, ETL/ELT processes, SQL transformations, lakehouse or warehouse data models, and automated quality controls.
+* Experience designing and implementing ETL/ELT pipelines, data transformations, lakehouse or warehouse architectures, and automated data quality controls.
+* Strong proficiency in SQL, Python/PySpark, data modelling, APIs, and modern data processing techniques.
+* Experience with Microsoft Fabric, OneLake, Azure data services, Microsoft Purview, or comparable cloud data platforms.
+* Knowledge of Delta Lake, medallion architecture, Spark, data orchestration, metadata management, and semantic data models.
+* Familiarity with preparing enterprise information for RAG, vector or semantic retrieval, AI Agents, or other AI-enabled applications is a strong asset.
+* Understanding of data governance, access controls, privacy, classification, lineage, and secure data handling.
+* Experience with Git, CI/CD, automated testing, monitoring, and production support practices.
+* Strong analytical, troubleshooting, documentation, and problem-solving skills.
+* Ability to collaborate effectively with software engineers, cloud platform specialists, business stakeholders, and institutional data owners.
+Experience integrating enterprise applications, including student information systems, service management platforms, or Microsoft 365 environments, is an asset.  
+
+**What sets you apart?**
+
+* You see data engineering as more than moving information between systems. You understand how trusted, connected, and well-governed data can unlock entirely new experiences.
+* You enjoy solving difficult integration challenges, experimenting with emerging technologies, and building reusable solutions that other engineers can build upon.
+* You appreciate that AI can generate impressive answers—but that trustworthy AI requires an equally impressive data foundation.
+
+  
+
+**If you're excited by the opportunity to build the knowledge backbone of an AI-powered institution, we want to hear from you.**
+
+Apply online: www.centennialcollege.ca/careers
+
+Proof of credentials or equivalencies from accredited regional or federal post secondary institutions and/or their foreign equivalents will be required at the time of job offer.
+
+**When applying, your cover letter and résumé must include examples that reflect the requested skills and qualifications and must be submitted online by December 4, 2026 at 11:59 PM EST. Please quote Job ID J1126-1164.** Misrepresentation of applicant information will be grounds for your exclusion from the competition or for dismissal should you subsequently be hired for the position. We wish to thank all applicants for their interest and advise that only those selected for an interview will be contacted.
+
+We are committed to providing persons with disabilities equal opportunities regarding all employment activities, including access to jobs and accommodations during employment as required, in accordance with the Ontario Human Rights Code (OHRC) and the Accessibility for Ontarians with Disabilities Act (AODA)."
+e17dd9dbed6a4fb1,Data & AI Engineer,TMX GROUP,"Toronto, ON, Canada",0,"CAD 130,000 - 140,000 /yearly",2026-11-28,"[""indeed""]",https://ca.indeed.com/viewjob?jk=d2a49657bf60e55d,https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Big-Data-Engineer_R-6740,57,"Free scorer: your resume shows 6 of 21 listed skills (Python, LLM, AWS, EC2).","[""Java"", ""Scala"", ""SQL"", ""Snowflake"", ""Kafka"", ""Spark"", ""Airflow"", ""ETL"", ""Data Modeling"", ""Statistics"", ""Terraform"", ""Ansible"", ""CloudFormation"", ""Agile"", ""Security""]",new,2026-11-28T20:48:34+00:00,2026-11-28T20:48:50+00:00,"[""Python"", ""LLM"", ""AWS"", ""EC2"", ""S3"", ""Git""]",,mid,in-d2a49657bf60e55d,indeed,"**Venture outside the ordinary - TMX Careers**
+
+The TMX group of companies includes leading global exchanges such as the Toronto Stock Exchange, Montreal Exchange, and numerous innovative organizations enhancing capital markets. United as a global team, we’re connecting cross-functionally, traversing industries and geographies, moving opportunity into action, advancing global economic growth, and propelling progress. Through a rich exchange of ideas, meaningful collaboration, and a nimble operating model, we're powering some of the nation's most critical systems, fueling capital formation and innovation, bringing increased opportunity to business visionaries, product ingenuity to consumers, and career exploration to our team.
+
+**Ready to be part of the action?**
+
+Build the data foundation behind our analytics and AI, with AI as your collaborator!
+
+  
+
+Do you love building data platforms from the ground up? Do you get a kick out of making a pipeline faster, cleaner and smarter, and then using AI to ship it in half the time? Our Enterprise Data and Advanced Analytics Platform team is growing, and we're looking for a highly motivated, dynamic Data & AI Engineer to help us build a modern data platform on Snowflake and AWS. It will power data products, an internal data marketplace, and advanced analytics and AI across the organization.
+
+You're a data wrangler who is self-directed, curious and energized by change. You're comfortable supporting the data needs of multiple teams, systems and products, and you use LLMs every day to move faster and write better code.
+
+  
+
+* **Reports to:** Senior Manager, Data & Analytics, and Enterprise Data Architect
+* **Location:** Hybrid (2-3 days in the office), based in Toronto, ON
+
+  
+
+**Why you'll love this role**
+
+  
+
+* **Work on a modern stack** : Snowflake, AWS, Spark, Kafka and Managed Airflow, with real streaming and big data challenges.
+* **Be AI-comfortable** : You'll be encouraged and expected to use tools like Copilot and Snowflake Cortex in your IDE and pipelines, and to help shape how the team does it.
+* **Build the foundation** : The platform you build underpins data products, self-service data access and AI initiatives.
+* **Make an impact in Capital Markets** : Your work supports data that matters to the business.
+* **Grow and lead** : You'll mentor others, learn from a strong team, and have room to shape how things are done.
+
+  
+
+**What you'll do**
+
+  
+
+* **Architect and run great pipelines:** Design, build and manage robust, large-scale, efficient data pipelines that meet complex functional and non-functional business requirements.
+* **Engineer with AI:** Use LLM-based tools to speed up design, coding, testing, documentation and debugging. Review and validate everything they produce, and share what works through reusable prompts, patterns and best practices.
+* **Automate and optimize:** Drive continuous improvement by automating manual work, optimizing data delivery, and redesigning infrastructure for scale and performance.
+* **Own the cloud infrastructure:** Administer a broad set of AWS services, including S3, RDS, EC2, EMR, VPC, Security Groups, CloudFormation, CloudWatch, Managed Airflow and SNS.
+* **Ingest and transform data:** Build optimal ETL infrastructure across disparate sources using SQL and AWS big data technologies, for both bulk and streaming data.
+* **Keep engineering standards high:** Follow development best practices, with disciplined code management, branching and merging in Git.
+* **Keep the platform reliable:** Share rotational on-call and off-hours support.
+* **Collaborate and mentor:** Be a great teammate, coaching junior engineers through technical reviews and brainstorming, and managing stakeholder expectations with confidence.
+
+  
+
+**What you bring (must-haves)**
+
+  
+
+* **Mindset:** You're highly motivated, adaptable and energetic. You're a self-starter who thrives in fast-moving, changing priorities, and you're curious about new tools and quick to adopt the ones that work.
+* **Education:** A university degree, college diploma or equivalent experience in Computer Science, Statistics or Mathematics.
+* **Experience:** 8-10 years of overall IT experience, with 5+ years focused on big data technologies (Spark, Hive, Presto and similar).
+* **AWS:** Strong hands-on skills with S3, EC2 and EMR.
+* **Snowflake:** Proven experience working with Snowflake.
+* **AI-assisted engineering:** Hands-on experience using LLM tools such as Claude or Snowflake Cortex in your IDE and development pipelines to boost productivity and code quality. You know how to prompt effectively and check AI output critically.
+* **Programming:** Proficiency in Python, Scala, Shell scripting or Java.
+* **Streaming:** Experience with Kafka or other streaming systems.
+* **Data modeling:** A solid understanding of data warehousing and data modeling techniques.
+* **Performance tuning:** Hands-on experience tuning Spark jobs and Hive tables.
+* **Agile:** Experience working in Agile teams.
+* **Soft skills:** Meticulous attention to detail, strong analytical problem-solving, and excellent communication.
+
+  
+
+**Nice to have**
+
+  
+
+* A good understanding of the Capital Markets business
+* Experience with Terraform or Ansible
+A strategic mindset, and the ability to juggle priorities in a fast-paced environment  
+
+**Salary Range:** 130,000/year - 140,000/year CAD. Please note that the salary range included is a guideline only. The salary offered may vary based on factors, including, but not limited to, the successful candidate’s relevant knowledge, skills, and experience.
+
+The recruiting efforts for this role are intended to fill a vacant position.
+
+  
+
+**In the market for…**
+
+**Excitement** - Explore emerging technology and innovation, as well as ventures and digital finance that shape the future of global markets! Experience the movement of the market while grounded in the stability of close to 200 years of success.
+
+**Connection** - With site hubs in some of the world’s most multicultural cities, we leverage our size and structure to create rich connections and belonging while experiencing powerful global impact through our work.
+
+**Impact** - More than a platform, we use our talents to power mission-critical systems that drive global economic advancement, innovation, and growth. As well, our employee-led *Team Impact* spreads social good via our giving strategy.
+
+**Wellness** - From empathetic leadership to a culture of flexibility and balance, we believe wellness at work creates the maximum yield and a stronger “we”. Plus, with a cloud-first and hybrid workstyle, as well as generous time-off and leaves, we support a life well lived!
+
+**Growth** - From a growth mindset in our work, to expansion in our business, TMX is home to action-takers energized by the achievement of ambitious growth.
+
+**Ready to enrich your career with impactful work, leaders who truly care, and the flexibility and programs to help you thrive as part of #TeamTMX ? Apply now.**
+
+*Please note that our company is not currently sponsoring work permit applications and the applicant must be authorized to work in the country where this position is located.*
+
+*TMX is committed to creating and sustaining a collegial work environment in which all individuals are treated with dignity and respect and one which reflects the diversity of the community in which we operate. We provide accommodations for applicants and employees who require it* ."
+87825a8e73889867,Senior Data Engineer,Adastra Corporation,"Toronto, ON, Canada",0,,2026-11-28,"[""indeed""]",https://ca.indeed.com/viewjob?jk=0d0860e46db31bdf,https://careers-adastragrp.icims.com/jobs/5937/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f,64,"Free scorer: your resume shows 5 of 12 listed skills (Python, AWS, S3, GitHub Actions).","[""Spark"", ""PySpark"", ""Airflow"", ""Data Modeling"", ""Terraform"", ""CI/CD"", ""Security""]",new,2026-11-28T20:48:34+00:00,2026-11-28T20:48:50+00:00,"[""Python"", ""AWS"", ""S3"", ""GitHub Actions"", ""Git""]",,senior,in-0d0860e46db31bdf,indeed,"Overview:
+
+**SENIOR DATA ENGINEER**
+========================
+
+**POSITION SUMMARY**
+
+Adastra is seeking an experienced Senior Data Engineer contractor to support the onboarding and integration of datasets for Middle Office functions within a leading financial services organization. The successful candidate will design, develop, and operationalize reliable, scalable data pipelines that ingest, transform, model, and deliver data for downstream business processes, analytics, reporting, and applications.
+
+This is a hands-on engineering role requiring strong expertise in AWS, Apache Spark/PySpark, Python, modern data lake technologies, workflow orchestration, and CI/CD practices. The ideal candidate will independently own the end-to-end data onboarding process, from understanding business requirements and analyzing source data to technical design, implementation, testing, and production readiness.
+
+**Primary Location:** Toronto, ON, Canada
+
+**Work Model:** Hybrid – 3 Days Onsite per Week
+
+**Employment Type:** Contract
+
+**RESPONSIBILITIES**
+
+* Onboard new datasets to support Middle Office business processes, analytics, reporting, and downstream applications
+* Work with business and technology stakeholders to understand data requirements, source systems, data structures, business rules, and downstream consumption needs
+* Analyze source data and translate business requirements into scalable technical designs and data pipelines
+* Design and develop scalable data ingestion, transformation, and processing solutions using AWS and Apache Spark/PySpark
+* Build and maintain production-grade data pipelines using AWS EMR, AWS Glue, Amazon S3, and Amazon Athena
+* Design and manage large-scale data lake tables using Apache Hudi and Apache Iceberg
+* Develop workflow orchestration and scheduling solutions using Apache Airflow or equivalent technologies
+* Perform data modeling and design appropriate schemas, partitioning strategies, data structures, and transformation layers
+* Implement monitoring, logging, alerting, data-quality validation, failure handling, retries, and recovery mechanisms
+* Develop clean, reusable, testable, and maintainable code using Python and PySpark
+* Implement automated deployment processes using CI/CD and infrastructure-as-code practices, including GitHub Actions and Terraform
+* Troubleshoot data-quality issues, pipeline performance, and production incidents while identifying long-term solutions
+* Prepare technical documentation covering data lineage, pipeline design, business rules, dependencies, and operational procedures
+* Collaborate with data platform, business, Middle Office, and downstream technology teams to ensure successful delivery and production readiness
+
+**QUALIFICATIONS, SKILLS & EXPERIENCE**
+
+**Required Qualifications**
+
+* Approximately 5+ years of professional experience in data engineering or big data engineering
+* Strong hands-on experience developing and supporting production-grade data pipelines
+* Strong experience with AWS data and analytics services, particularly:
+
+  + AWS EMR
+  + AWS Glue and Glue Data Catalog
+  + Amazon Athena
+  + Amazon S3
+  + AWS IAM and general AWS security concepts
+* Strong hands-on experience with Apache Spark and PySpark, including distributed data processing, large-scale transformations, performance tuning, and troubleshooting
+* Demonstrated experience with modern data lake technologies, particularly Apache Hudi or Apache Iceberg
+* Strong Python programming skills and the ability to develop clean, modular, maintainable, and production-quality code
+* Experience with unit and integration testing, error handling, logging, code reviews, and Git-based development workflows
+* Hands-on experience with Apache Airflow or a comparable enterprise workflow orchestration platform
+* Strong understanding of data modeling, data lake architecture, schema design, partitioning, incremental processing, historical data management, data quality, and data lineage
+* Working knowledge of Terraform, GitHub Actions, Git, CI/CD pipelines, and automated deployment practices
+* Ability to independently manage data onboarding requirements from source analysis and technical design through implementation and production readiness
+* Strong analytical, problem-solving, and communication skills
+* Ability to work independently while collaborating effectively with technical and business stakeholders
+
+**NICE TO HAVE**
+
+* Experience working within financial services, asset management, capital markets, or investment management
+* Exposure to Middle Office, investment operations, risk, portfolio management, or trading-related datasets
+* Experience with Amazon MWAA
+* Experience onboarding datasets from external vendors, APIs, files, databases, and enterprise data platforms
+* Understanding of enterprise data governance, data lineage, entitlements, security, and audit requirements
+* Experience designing pipelines that process both historical and incremental or daily datasets
+* Experience optimizing large-scale Spark workloads
+* Experience operating production data pipelines with defined SLAs and operational support requirements
+* Experience with Delta Lake as an alternative modern data lake technology
+
+**ABOUT ADASTRA**
+
+Adastra is a global leader in AI and data-driven transformation, helping organizations lead with artificial intelligence—responsibly, strategically, and at scale. With over 25 years of experience, Adastra empowers enterprise clients to unlock business value through data innovation, operational excellence, and smart customer engagement.
+
+Trusted by some of the world’s most prominent brands, Adastra delivers end-to-end solutions grounded in thoughtful strategy, robust governance, and deep technical expertise. From defining vision to ensuring execution, Adastra guides organizations through every stage of their AI, data and cloud journey—building future-ready capabilities and delivering measurable, lasting impact.
+
+Adastra serves clients across key industries including financial services, automotive, manufacturing, technology, media and telecom (TMT), healthcare, retail, and professional services. The company employs more than 2,000 professionals across North America, Europe, and Asia.
+
+**EQUAL OPPORTUNITY EMPLOYER**
+
+In our commitment to promote fair and equitable treatment of all employees and applicants, Adastra Corporation provides equal employment opportunities for all individuals regardless of age, sex, disability, race, ethnic origin, citizenship, creed, sexual orientation, marital status, or any other ground as described in the Ontario Human Rights Code. In addition, accommodation will be provided during the hiring process. Adastra Corporation’s implementation and support of employment initiatives, encourage diversified labour force participation and equal access to opportunities based on merit and performance.
+
+*AI Usage - Our hiring process includes the use of AI-enabled tools to screen applications (e.g., keyword matching, qualification ranking). A human recruiter reviews all AI-generated shortlists to make informed hiring decisions.*
+
+*There has been an increased instance of fraudulent job offers coming from people posing as Adastra HR employees. Please note that Adastra will never request fees as part of our recruiting process and any emails sent to you that are not from ‘@adastragrp.com’ or ‘@talent.icims.com’ are fraudulent. All employment offers are sent via DocuSign and if you receive an employment offer from a suspicious email and not via DocuSign, it is fraudulent.*
+
+*Contact* *careers@adastragrp.com* *to inquire about jobs at Adastra, to report a suspicious request for money or personal information from external websites or suspicious employment offers.*"
 3a0dc2493b6d12dc,Data Engineer III (Azure/PySpark/Python/SQL),TD,"Toronto, ON, Canada",0,"CAD 125,500 - 154,000 /yearly",2026-11-27,"[""indeed""]",https://ca.indeed.com/viewjob?jk=a27687ec6879e633,https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Data-Engineer-III--Azure-PySpark-Python-SQL-_R_1522927,49,Free scorer: your resume shows 1 of 7 listed skills (Python).,"[""SQL"", ""Databricks"", ""PySpark"", ""Azure"", ""CI/CD"", ""Security""]",new,2026-11-27T21:51:50+00:00,2026-11-27T21:52:17+00:00,"[""Python""]",,senior,in-a27687ec6879e633,indeed,"**Work Location:**
 
 Toronto, Ontario, Canada
