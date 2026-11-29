@@ -1,4 +1,103 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+b27f82d876c37695,"Senior Software, Data & Automation Engineer",Stem Health,"Toronto, ON, Canada",0,,2026-11-29,"[""indeed""]",https://ca.indeed.com/viewjob?jk=47ff177a071db148,https://stemhealth.humi.ca/job-board/technology/52715?source=Indeed,50,Free scorer: your resume shows 1 of 6 listed skills (Python).,"[""JavaScript"", ""TypeScript"", ""SQL"", ""CI/CD"", ""Security""]",new,2026-11-29T21:12:27+00:00,2026-11-29T21:12:42+00:00,"[""Python""]",,senior,in-47ff177a071db148,indeed,"**About Stem Health**
+
+Stem Health is reimagining the primary care experience for individuals who want a more thoughtful relationship with their health. Physician-led and membership-based, we combine medical excellence with the warmth of hospitality anchored in a beautifully designed flagship clinic at First Canadian Place.Our care model is relationship-based, data informed, and built on time, trust, and exceptional service
+
+**The Opportunity**
+
+We are seeking a versatile, highly capable software engineer who enjoys solving complex business problems through software, data, integration and artificial intelligence.Reporting to the Head of Technology & Digital Product, you will work across Stem Health's technology ecosystem, developing proprietary applications, connecting platforms, engineering data solutions and automating business and clinical workflows.This is a broad, hands-on engineering role. We are looking for someone who can take an idea from concept through design, development, testing, deployment and ongoing optimization.You will work directly with the people who use the solutions you build and see the impact of your work.
+
+**Your Mandate**
+
+Design, build, integrate, automate and continuously improve the technology solutions that enable Stem Health to deliver differentiated healthcare services and scale efficiently.
+
+**Key Responsibilities**
+
+**Software Engineering & Digital Products**
+
+* Design, develop and maintain Stem Health's proprietary digital applications, including its client portal, administrative platform and Health Story.
+* Develop intuitive, reliable and performant front-end and back-end solutions.
+* Translate business and clinical requirements into well-designed, maintainable software.
+* Identify and address opportunities to improve application performance, usability and reliability.
+
+**Systems Integration**
+
+* Design, develop and maintain integrations across electronic medical records, diagnostic platforms, CRM, financial systems, communications platforms and other business applications.
+* Develop robust APIs, event-driven integrations and automated data exchange processes.
+* Ensure consistency and accuracy of information across the technology ecosystem.
+* Proactively identify and resolve integration failures and inefficiencies.
+
+**Data Engineering & Business Intelligence**
+
+* Design and maintain reliable data pipelines, databases and reporting infrastructure.
+* Develop consolidated data models across clinical, commercial, financial and operational domains.
+* Automate reporting and reconciliation processes.
+* Ensure the accuracy, completeness and integrity of information used for business decision-making.
+* Support the development of longitudinal health information through Stem Health's Health Story.
+
+**AI & Intelligent Automation**
+
+* Develop practical AI-enabled applications, agents and intelligent workflows.
+* Identify opportunities to eliminate repetitive administrative and operational activities.
+* Leverage large language models and other AI technologies to improve productivity and digital experiences.
+* Effectively use AI-assisted software development tools while maintaining rigorous engineering standards.
+* Incorporate appropriate privacy, security, validation and human oversight into AI-enabled solutions.
+
+**Quality Engineering & Reliability**
+
+* Take ownership of the quality of the solutions you develop.
+* Develop and maintain automated unit, integration, regression and end-to-end tests.
+* Contribute to continuous integration and deployment pipelines.
+* Establish effective application monitoring, alerting and error-handling capabilities.
+* Independently diagnose production issues, identify root causes and implement sustainable solutions.
+* Maintain clear, current and practical technical documentation.
+
+**Continuous Improvement**
+
+* Work directly with clinical and business teams to understand their needs and challenges.
+* Proactively identify opportunities to simplify processes, improve experiences and reduce operating costs.
+* Stay abreast of emerging technologies, engineering practices and AI capabilities.
+* Recommend and implement improvements without waiting for detailed direction.
+
+**What You Bring**
+
+* Typically 5+ years of hands-on software engineering experience, or equivalent demonstrated capability.
+* Strong full-stack development capabilities, with particular depth in back-end engineering and systems integration.
+* Proficiency in modern programming languages and frameworks, such as Python, JavaScript and TypeScript.
+* Strong knowledge of SQL, relational databases, APIs and data modelling.
+* Experience with cloud platforms and modern application deployment practices.
+* Experience designing and maintaining data pipelines and automated business workflows.
+* Practical experience developing AI-enabled solutions and working with large language model APIs.
+* Experience with automated testing, CI/CD, application monitoring and production support.
+* An understanding of secure software development, privacy and data protection principles.
+* Experience with healthcare systems, interoperability standards such as HL7 or FHIR, or other regulated environments is an asset.
+
+**Who You Are**
+
+* A builder who takes satisfaction in seeing ideas become working solutions.
+* Intellectually curious, resourceful and committed to continuous learning.
+* Comfortable working across software engineering, data, AI and automation.
+* Able to work independently with evolving requirements and limited supervision.
+* Someone who values simplicity, reliability and maintainability.
+* Proactive in identifying problems and opportunities for improvement.
+* Committed to delivering high-quality work and taking ownership of outcomes.
+* Interested in applying technology to meaningful healthcare and business challenges.
+
+**What Success Looks Like**
+
+* Reliable, intuitive and continuously improving digital applications.
+* Seamless integration across Stem Health's technology platforms.
+* A measurable reduction in manual and repetitive work.
+* Accurate and automated business reporting.
+* Practical AI-enabled solutions that create tangible value.
+* Consistently high-quality software releases with minimal production defects.
+* Technology solutions that enable the business to grow efficiently.
+
+**Why Join Stem Health**
+
+You will have the opportunity to work across a diverse technology ecosystem, solve meaningful problems and contribute directly to building a differentiated healthcare business.This is an environment where curiosity, initiative, technical versatility and the ability to deliver are valued.Your work will make a tangible difference to the people delivering and receiving healthcare.
+
+Stem Health is committed to fostering an inclusive and accessible workplace. Accommodations are available throughout the recruitment process upon request."
 e8f5afb6a03dc7a5,AI Data Engineer (18-Month Contract),Centennial College,"Toronto, ON, Canada",0,,2026-11-28,"[""indeed""]",https://ca.indeed.com/viewjob?jk=55feb32956ff2f9a,https://indeed.njoyn.com/cl3/xweb/XWeb.asp?page=jobdetails&clid=56827&JobID=J1126-1164&BRID=369157&sbdid=936,52,"Free scorer: your resume shows 2 of 10 listed skills (Python, Git).","[""SQL"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""CI/CD"", ""Security""]",new,2026-11-28T20:48:34+00:00,2026-11-28T20:48:49+00:00,"[""Python"", ""Git""]",,mid,in-55feb32956ff2f9a,indeed,"**(As a unionized employer, Centennial College gives preference to internal candidates as defined in the collective agreement. External candidates will be considered only if there are no qualified internal candidates)**  
   
 Centennial College recognizes and affirms Diversity, Equity and Inclusion and Indigenous ways of knowing as central to the vibrancy and uniqueness of its learning and working academic mission. We strongly encourage applications from members of Indigenous communities and all equity-deserving groups including Women, Racialized, Persons with Disabilities, and LGBTQ+ communities.
