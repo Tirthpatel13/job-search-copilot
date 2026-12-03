@@ -1,4 +1,55 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+691b090ae42682dd,Senior Python Backend Engineer,High Tech Genesis,"Toronto, ON, Canada",0,CAD 50 - 70 /hourly,2026-12-02,"[""indeed""]",https://ca.indeed.com/viewjob?jk=b6b0544cbfebc69b,,68,"Free scorer: your resume shows 6 of 13 listed skills (Python, REST, PostgreSQL, AWS).","[""SQL"", ""Microservices"", ""MongoDB"", ""CI/CD"", ""Agile"", ""Scrum"", ""Unit Testing""]",new,2026-12-03T15:43:56+00:00,2026-12-03T15:44:17+00:00,"[""Python"", ""REST"", ""PostgreSQL"", ""AWS"", ""Git"", ""Linux""]",,senior,in-b6b0544cbfebc69b,indeed,"**Job Summary**
+
+The Senior Python Backend Engineer designs, builds, and maintains reliable backend services and APIs. You’ll develop Python applications, shape data solutions, and collaborate across teams to deliver dependable features that support customers and colleagues.
+
+**Responsibilities**
+
+* Build and maintain Python backend services, REST APIs, and microservices, applying sound software development and web development practices.
+* Design and optimize PostgreSQL databases and SQL queries; work with MongoDB where appropriate.
+* Use Git and GitHub workflows, contribute to CI/CD, and support deployment and operations in AWS and Linux environments.
+* Write unit tests, debug issues, and improve service performance, including multithreaded workloads.
+* Your impact: Reliable services help colleagues deliver consistent, responsive customer experiences.
+
+**Experience**  
+Required: Practical Python, API, SQL, database design, Git, unit testing, debugging, and Linux capabilities support effective backend development. Preferred: Experience with AWS, PostgreSQL, microservices, CI/CD, and Agile or Scrum teams is valuable.
+
+Pay: $50.00-$70.00 per hour
+
+Expected hours: 40.0 per week
+
+Work Location: In person"
+ad94ac7a2673a4a1,Intermediate Product Engineer - Full Stack Python Developer,Infinite Investment Systems,"Toronto, Ontario, Canada",0,,2026-12-01,"[""linkedin""]",https://www.linkedin.com/jobs/view/4496656417,,73,"Free scorer: your resume shows 1 of 1 listed skills (Python); there's no job description, so this is a rough guess.",[],new,2026-12-03T15:43:37+00:00,2026-12-03T15:44:17+00:00,"[""Python""]",,mid,li-4496656417,linkedin,
+d915bfb84a5d7e10,Software Developer - Senior (.Net and Python/Django/Celery exp),Bevertec,"Toronto, Ontario, Canada",0,,2026-12-01,"[""linkedin""]",https://www.linkedin.com/jobs/view/4497055959,,65,"Free scorer: your resume shows 6 of 14 listed skills (Python, Django, REST, PostgreSQL).","[""JavaScript"", ""SQL"", ""GraphQL"", "".NET"", ""ASP.NET"", ""SQL Server"", ""Azure"", ""CI/CD""]",new,2026-12-03T15:43:37+00:00,2026-12-03T15:44:17+00:00,"[""Python"", ""Django"", ""REST"", ""PostgreSQL"", ""Celery"", ""AWS""]",,senior,li-4497055959,linkedin,"**Job Role: Software Developer - Senior (.Net and Python/Django/Celery exp)**
+
+**Location : Toronto, ON/Remote**
+
+**Position Type : Contract Role**
+
+**Duration: Till 2027-05-21 (Possible extension)**
+
+**Remote Role**
+
+**Ideal Candidate Rate: CAD 90-95/Hr (Depending on the experience)**
+
+**Note: This role requires strong technical skills and hands-on experience across two different technology stacks:**
+
+**Drug Formulary:**
+.NET/C#, ASP.NET MVC, SQL Server and Azure.
+
+**PanelApp:**
+Python, Django, Celery, AWS, GraphQL/REST APIs and PostgreSQL, along with experience in modern JavaScript frameworks and CI/CD pipelines.
+
+**Looking for sufficient practical experience across both stacks, particularly with the Python/Django technologies required to develop and support PanelApp.**
+
+**Must Have:**
+
+* **Microsoft Visual Studio (.NET) MVC, SQL Server (database creation and management) in Azure**
+* **Python web framework, task queues (e.g. Celery) in AWS**
+* **GraphQL or REST APIs**
+* Python web framework using AppApp, PostgreSQL in AWA platform
+
+***Note: AI-enabled tools may be used to sort applications based on job-related criteria. All AI generated results are vetted by our team and the decision of which candidates move forward is always made by a human.***"
 351106b23721831a,Data Engineer (AWS & ML),ZS,"Toronto, Canada",0,"CAD 127,800 - 142,800 /yearly",2026-12-01,"[""glassdoor""]",https://www.glassdoor.ca/job-listing/j?jl=1010341194955,,49,"Free scorer: your resume shows 2 of 14 listed skills (Python, AWS).","[""Java"", ""Scala"", ""Kafka"", ""Spark"", ""Hadoop"", ""ETL"", ""Data Warehouse"", ""Machine Learning"", ""Azure"", ""CI/CD"", ""Agile"", ""Security""]",new,2026-12-02T11:39:35+00:00,2026-12-02T11:39:36+00:00,"[""Python"", ""AWS""]",,mid,gd-1010341194955,glassdoor,":
 
 **ZS** is a place where passion changes lives. As a management consulting and technology firm focused on improving life and how we live it, we transform ideas into impact by **bringing together data, science, technology** and **human ingenuity** to deliver better outcomes for all. Here you’ll work side-by-side with a powerful collective of thinkers and experts shaping life-changing solutions for patients, caregivers and consumers, worldwide. ZSers drive impact by bringing a **client-first mentality** to each and every engagement. We partner collaboratively with our clients to develop custom solutions and technology products that create value and deliver company results across critical areas of their business. Bring your curiosity for learning, bold ideas, courage and passion to drive life-changing impact to ZS.
