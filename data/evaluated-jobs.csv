@@ -1,4 +1,557 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+b548d1e623f08381,"Data Engineer - Corporate Data, Analytics & AI",Lyft,"Toronto, ON, Canada",0,"CAD 108,000 - 135,000 /yearly",2026-12-04,"[""indeed""]",https://ca.indeed.com/viewjob?jk=8643bad3dd31bc9c,https://grnh.se/h6bmwzkj2us,55,"Free scorer: your resume shows 2 of 8 listed skills (Python, AWS).","[""SQL"", ""Snowflake"", ""Databricks"", ""Spark"", ""Airflow"", ""CI/CD""]",new,2026-12-04T21:25:33+00:00,2026-12-04T21:25:48+00:00,"[""Python"", ""AWS""]",,mid,in-8643bad3dd31bc9c,indeed,"At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.
+
+We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team's mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.
+
+As a **Data Engineer**, you will be responsible for independently owning and delivering features and small projects that support our team's goals. You will own key components of our data systems, ensuring they are reliable, scalable, and well-maintained.
+
+**What You'll Do**
+------------------
+
+* **Feature and Project Ownership**
+  + Independently own and deliver features and small projects on data engineering, from design to deployment, that advance the team's goals.
+  + Take responsibility for the development, operation, and maintenance of specific components within our data ecosystem.
+* **Engineering & Operational Excellence**
+  + Contribute to investments that improve code quality, reduce technical debt, and modernize our technology stack.
+  + Write reliable, performant, and scalable code.
+  + Ensure comprehensive testing for your features, including unit and end-to-end tests.
+  + Monitor the stability of your deployed code, proactively identifying and fixing bugs.
+  + Contribute to the team's operational responsibilities, including on-call rotations and SEV handling, and propose improvements to processes.
+  + Develop and optimize DAGs for reliability, performance, and maintainability using Apache Airflow 2.0 and Astronomer.
+* **Planning & Collaboration**
+  + Accurately evaluate and estimate the effort for assigned tasks and features.
+  + Participate in roadmapping discussions and provide valuable feedback.
+  + Write clear technical documentation and runbooks for your work.
+  + Lead with support as needed in code reviews, post-mortems, and planning discussions.
+  + Collaborate with cross-functional partners (Product, Analytics, and Data Science) to understand data needs and deliver solutions and reliable data workflows
+
+**Experience:**
+---------------
+
+* 3+ years of experience in data engineering and data platforms, particularly with cloud technologies like AWS, Databricks, and Snowflake.
+* Proficiency in Python and SQL.
+* Experience with big data compute and storage technologies (e.g., Spark, Trino, Hive, Cloud Storage).
+* Experience in applying software development practices to data, including testing and CI/CD.
+* A good understanding of analytic and data needs within corporate functions.
+* Experience in creating and implementing frameworks and APIs for automated data management and governance.
+* building Agentic applications for data engineering and operations.
+* Proven ability to deliver features independently and collaborate effectively with others.
+
+**Preferred:**
+
+* Experience with Graph databases and Vector databases
+
+**Benefits:**
+-------------
+
+* Extended health and dental coverage options, along with life insurance and disability benefits
+* Mental health benefits
+* Family building benefits
+* Child care and pet benefits
+* Access to a Lyft funded Health Care Savings Account
+* RRSP plan with company match to help save for your future
+* In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to take off as much time as they need (with manager approval). Hourly team members get 15 days paid time off, with an additional day for each year of service
+* Lyft is proud to support new parents with 18 weeks of paid time off, designed as a top-up plan to complement provincial programs. Biological, adoptive, and foster parents are all eligible.
+* Subsidized commuter benefits and Lyft ride credits
+
+Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind. Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request.
+
+Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule — Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. Additionally, hybrid roles have the flexibility to work from anywhere for up to 4 weeks per year. #Hybrid
+
+The expected base pay range for this position in the Toronto area is CAD $108,000 - CAD $135,000, not inclusive of potential equity offering, bonus or benefits. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.
+
+Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.
+
+This job fills an existing vacancy."
+c04ea4a950b05a20,Senior Data Engineer,Questrade Financial Group,"Toronto, ON, Canada",0,"CAD 123,000 - 143,000 /yearly",2026-12-04,"[""indeed""]",https://ca.indeed.com/viewjob?jk=8ba961549b6ffbe3,https://grnh.se/38pxhqsd9us,49,"Free scorer: your resume shows 3 of 22 listed skills (Python, PostgreSQL, Git).","[""SQL"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""Airflow"", ""dbt"", ""ETL"", ""ELT"", ""Data Modeling"", ""MLOps"", ""GCP"", ""Kubernetes"", ""Terraform"", ""CI/CD"", ""Agile"", ""Scrum"", ""Security""]",new,2026-12-04T21:25:33+00:00,2026-12-04T21:25:48+00:00,"[""Python"", ""PostgreSQL"", ""Git""]",,senior,in-8ba961549b6ffbe3,indeed,"Questrade is on a mission to help Canadians to become much more financially successful and secure.
+
+For nearly 30 years, Questrade Financial Group has been delivering on that mission through investing, banking, mortgages, and real estate. Together, we tilt finance in favour of ambitious Canadians, creating new ways for them to seize the financial future they deserve.
+
+We're looking for people who are ready to enter their career inflection point. Mission-driven, exceptional folks that never settle. The work here is hard because the responsibility is real. If that's the standard you've been looking for, keep reading.
+
+Req #4401
+
+**The return on your career investment**
+
+* Compensation and incentives built to reward the value you bring.
+* RRSP matching of up to 6%.
+* Health and wellness resources and programs, including $5,000 in mental health practitioner coverage.
+* $5,000 in tuition subsidies for job-related courses, every year.
+* 100% parental top-up, up to 26 weeks for birthing parents and 18 weeks for non-birthing parents.
+* A hybrid environment, with at least three days in the office built for working together.
+* Paid vacation, personal, and sick days.
+* A community care day to give back to the causes you care about.
+
+  
+
+*This job posting is for an existing vacancy*
+
+  
+
+**We're looking for our next Senior Data Engineer**
+
+As part of the Brokerage Engineering organization, the Senior Data Engineer is accountable for the technical design, development, and operational excellence of scalable data pipelines and modern data platform infrastructure. Operating in a high-velocity, agile delivery model, this role bridges business requirements, core trading and brokerage operations, and downstream analytics to deliver timely, reliable, and audit-compliant data products. By leveraging cloud data warehousing, automated transformations with dbt (Data Build Tool), distributed data processing with Spark on Kubernetes, GCP data services, and Infrastructure as Code, the role enhances platform performance and data self-service capabilities across the brokerage ecosystem.
+
+  
+
+**The mandate**
+
+* **Pipeline Architecture & Engineering:** Lead the technical design, development, and optimization of scalable, high-performance batch and real-time streaming data pipelines (ETL/ELT), ensuring robust data ingestion, orchestration, compute efficiency, and timely availability for critical brokerage trading and digital investing platforms.
+* **Data Modeling & Transformation with dbt:** Architect, implement, and maintain modular, version-controlled data models and transformation workflows using SQL and dbt, establishing robust automated testing, documentation, and data lineage to deliver analytics-ready and audit-compliant data assets.
+* **Distributed Data Processing & Spark Orchestration:** Build, tune, and scale high-throughput big data processing workloads utilizing Google Cloud Dataproc and Apache Spark running on Kubernetes, optimizing cluster resource allocation, memory management, and job execution for complex brokerage datasets.
+* **Infrastructure as Code (IaC) & Cloud Provisioning:** Provision, configure, and manage resilient cloud data infrastructure across environments using Terraform, embedding CI/CD automation, security best practices, and cost-effective resource management into all data platform deployments.
+* **Data Reliability, Observability & Incident Resolution:** Analyze and resolve complex technical problems and production data anomalies across the stack, diagnosing root causes through systematic investigation and implementing durable monitoring, automated alerting, and self-healing solutions to prevent recurrence.
+* **Data Governance, Lineage & Regulatory Integrity:** Ensure comprehensive data quality, data lineage, role-based access control, and metadata cataloging across all brokerage data pipelines to satisfy strict financial industry governance, auditability, and regulatory reporting standards.
+* **Cross-Functional Solution Delivery:** Partner closely with Product Managers, Solution Architects, Software Engineers, and Data Science/ML Ops teams to translate complex business requirements and predictive models into robust, production-grade data products and integration workflows.
+* **Standards, Quality & Technical Mentorship:** Define and enforce coding, testing, and deployment standards across data repositories, conducting thorough code reviews and providing technical guidance and mentorship to junior and intermediate engineers to foster engineering excellence.
+
+  
+
+**You're ready for this mandate if you have the following qualifications**
+
+* Bachelor's degree in Computer Science, Software Engineering, Information Systems, or equivalent practical experience.
+* 5+ years of progressive data engineering experience with demonstrated success delivering robust, production-grade data pipelines.
+* Advanced proficiency in SQL and Python for data engineering, automation, and complex data transformations.
+* Hands-on production experience with distributed data processing using **Google Cloud Dataproc** and/or **Apache Spark**.
+* Demonstrated hands-on experience running and orchestrating data processing workloads on **Kubernetes** (containerization, pod scheduling, and resource scaling).
+* Hands-on production experience with cloud data warehousing and orchestration platforms (e.g., Google Cloud Platform services such as BigQuery, Cloud Composer/Airflow, Dataflow, Pub/Sub, or Databricks).
+* Demonstrated working knowledge and hands-on experience using **dbt** (data build tool) for data modeling, transformation, and automated testing.
+* Demonstrated working knowledge of Infrastructure as Code (IaC) utilizing **Terraform** to provision, configure, and maintain cloud infrastructure.
+* Strong experience with relational and non-relational database management systems (e.g., MSSQL, PostgreSQL, CloudSQL).
+* Demonstrated experience with modern CI/CD deployment pipelines, automated testing frameworks, and version control (Git).
+
+  
+
+**Nice to have**
+
+* Direct experience within financial services, brokerage technology, trading systems, capital markets, or wealth management data domains.
+* Experience with event-driven or real-time streaming architectures (e.g., Apache Kafka, Google Cloud Pub/Sub).
+* Relevant cloud or engineering certifications (e.g., Google Cloud Certified Professional Data Engineer, Databricks Certified Data Engineer, or Certified Kubernetes Administrator/Application Developer).
+* Experience working within Agile/Scrum or Scaled Agile Framework (SAFe) environments.
+* Practical experience leveraging AI-assisted developer tooling (e.g., Claude, GitHub Copilot, Cursor) to optimize development velocity and code quality.
+
+***Enter your career inflection point. Apply now.***
+
+*LI-Hybrid, #LI-SK1*
+
+**Technology and AI**
+
+We mix human ingenuity with advanced technology. For ambitious builders like you, we provide the latest technology to enable your creativity. You'll have everything you need to build the best outcomes and products for our clients.
+
+**Diversity and Inclusion**
+
+At Questrade Financial Group of Companies, we're committed to fostering a diverse, inclusive, and accessible work environment where individuals are treated with dignity and respect. Our global team reflects the diversity of the communities we serve and operate in.
+
+**Accessibility statement**
+
+Candidates selected for an interview are contacted directly. If you require accommodation during the recruitment or selection process, please let us know. We will work with you to meet your needs.
+
+**AI in hiring**
+
+Questrade Financial Group of companies Applicant Tracking System uses artificial intelligence (AI) for application screening. The AI system operates on predetermined criteria, with final decisions subject to human review."
+df343457724e400f,"Senior Software Engineer, Backend (Batch Infra)",Affirm,"Toronto, ON, Canada",1,"CAD 169,000 - 240,000 /yearly",2026-12-03,"[""indeed""]",https://ca.indeed.com/viewjob?jk=08ec01c14aea183d,https://grnh.se/3xi44x4k3us,63,"Free scorer: your resume shows 4 of 10 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Spark"", ""Airflow"", ""Prefect"", ""Kubernetes""]",new,2026-12-04T21:25:27+00:00,2026-12-04T21:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,senior,in-08ec01c14aea183d,indeed,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
+
+The Data and Storage Services team is responsible for Affirm's data infrastructure across OLTP and OLAP systems, spanning critical online checkout databases, batch orchestration, streaming infrastructure, event-driven frameworks, BI, analytics tooling, large-scale data platforms, and agentic data tools such as semantic layers and internal platform data applications. Our mission is to provide trustworthy, intuitive, and cost-efficient solutions for Affirmers to secure, store, analyze, and transform data at exceptional scale.
+
+The vision for the Batch Infra team @ Affirm team is to provide *reliable, scalable, self-serve and Affirm-optimized compute solution to enable ML, Product, and Financial Engineering success.* Our team is responsible for building and maintaining compute platform that serves as a backbone for processing various Business critical batch workloads at Affirm through a wide suite of scheduled and on-demand compute solutions built on the cloud. Affirm is growing rapidly and so is the need for reliable and high availability frameworks. If solving infrastructure challenges at scale excites you, come join us!
+
+**What you'll do**
+
+* You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery.
+* You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.
+* You will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them.
+* You will support the operations and availability of your team's artifacts by creating and monitoring metrics, escalating when needed, and supporting ""keep the lights on"" & on-call efforts.
+* You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.
+* You will help develop talent on your team by providing feedback and guidance, and leading by example.
+
+**What We Look For:**
+
+* You have 4+ years of experience designing, developing and launching backend systems at scale using languages like Python or Kotlin.
+* You have a track record of developing highly available distributed systems using technologies like AWS, MySQL and Kubernetes.
+* Experience building and managing Workflow Orchestration frameworks like Airflow, Flyte, Prefect, Temporal, Luigi, etc.
+* Experience with or working knowledge for efficiently scaling frameworks like Spark/Flink for extremely large scale datasets on Kubernetes.
+* You have experience defining a technical plan for the delivery of a significant feature or system component with an elegant, simple and extensible design. You write high quality code that is easily understood and used by others.
+* You are proficient at making significant changes in a large code base, and have developed a suite of tools and practices that enable you and your team to do so safely.
+* Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.
+* You have strong verbal and written communication skills that support effective collaboration with our global engineering team.
+* This position requires either equivalent practical experience or a Bachelor's degree in a related field
+
+**Base Pay Grade**- N
+
+**Equity Grade**- 8
+
+Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.
+
+Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)
+
+USA base pay range (CA, WA, NY, NJ, CT) per year: $190,000 - $240,000  
+USA base pay range (all other U.S. states) per year: $169,000 - $219,000
+
+#LI-Remote
+
+**Remote-first with flexibility built in**  
+Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.
+
+**Benefits designed for you**  
+Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:
+
+* Health coverage at no cost: We cover 100% of premiums for employees and their dependents.
+* Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.
+* Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.
+* Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.
+
+We're committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we're happy to help.
+
+For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.
+
+By clicking ""Submit Application,"" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described."
+b1cfe24c44096d9c,"Software Engineer I, Backend",Affirm,"Toronto, ON, Canada",1,"CAD 101,000 - 151,000 /yearly",2026-12-04,"[""indeed""]",https://ca.indeed.com/viewjob?jk=4fea882c1c3d0e27,https://grnh.se/vyhjsf6h3us,73,"Free scorer: your resume shows 4 of 7 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Kubernetes""]",new,2026-12-04T21:25:24+00:00,2026-12-04T21:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,junior,in-4fea882c1c3d0e27,indeed,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
+
+The Engineering team builds systems that power Affirm's mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we're enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.
+
+You will be matched with a team after completing the interview evaluation process. Your recruiter will work closely with you throughout the process to understand your interests and experience to find the strongest team fit.
+
+### **What you'll do**
+
+* With the support of your team, you will work on tasks that contribute to the team's projects and goals.
+* You will work collaboratively and proactively with your team and stakeholders, bringing them along for your work and helping to create visibility and dialog regarding the risks and trade-offs related to your work.
+* You will strike the right balance of speed and quality in your work, ensuring that we hit our business goals while protecting our systems from downtime.
+* You will contribute to a sense of community on your team by engaging in growth and development activities.
+* You will support the operations and availability of your team's artifacts by creating and monitoring metrics, escalating when needed, and supporting ""keep the lights on"" & on-call efforts.
+
+### **What we look for**
+
+* You have previous work or internship experience designing, developing and launching backend systems at scale and are experienced using one of Python or Kotlin.
+* You are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.
+* You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.
+* You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.
+* Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.
+* You have strong verbal and written communication skills that support effective collaboration with our global engineering team.
+
+  
+
+This posting is for an existing vacancy.
+
+**Base Pay Grade - J**
+
+**Equity Grade - 4**
+
+Employees new to Affirm *typically come in at the start of the pay range*. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.
+
+Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)
+
+CAN base pay range per year: $101,000 - $151,000 CAD
+
+**Location - Remote Canada**  
+This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan.
+
+**#LI-Remote**
+
+**Remote-first with flexibility built in**  
+Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.
+
+**Benefits designed for you**  
+Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:
+
+* Health coverage at no cost: We cover 100% of premiums for employees and their dependents.
+* Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.
+* Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.
+* Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.
+
+We're committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we're happy to help.
+
+For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.
+
+By clicking ""Submit Application,"" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described."
+c6423e0605d25354,"Senior Software Engineer, Backend (Batch Infra)",Affirm,"Vancouver, BC, Canada",1,"CAD 169,000 - 240,000 /yearly",2026-12-03,"[""indeed""]",https://ca.indeed.com/viewjob?jk=ec4afdba28fe060a,https://grnh.se/3xi44x4k3us,63,"Free scorer: your resume shows 4 of 10 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Spark"", ""Airflow"", ""Prefect"", ""Kubernetes""]",new,2026-12-04T21:25:24+00:00,2026-12-04T21:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,senior,in-ec4afdba28fe060a,indeed,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
+
+The Data and Storage Services team is responsible for Affirm's data infrastructure across OLTP and OLAP systems, spanning critical online checkout databases, batch orchestration, streaming infrastructure, event-driven frameworks, BI, analytics tooling, large-scale data platforms, and agentic data tools such as semantic layers and internal platform data applications. Our mission is to provide trustworthy, intuitive, and cost-efficient solutions for Affirmers to secure, store, analyze, and transform data at exceptional scale.
+
+The vision for the Batch Infra team @ Affirm team is to provide *reliable, scalable, self-serve and Affirm-optimized compute solution to enable ML, Product, and Financial Engineering success.* Our team is responsible for building and maintaining compute platform that serves as a backbone for processing various Business critical batch workloads at Affirm through a wide suite of scheduled and on-demand compute solutions built on the cloud. Affirm is growing rapidly and so is the need for reliable and high availability frameworks. If solving infrastructure challenges at scale excites you, come join us!
+
+**What you'll do**
+
+* You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery.
+* You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.
+* You will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them.
+* You will support the operations and availability of your team's artifacts by creating and monitoring metrics, escalating when needed, and supporting ""keep the lights on"" & on-call efforts.
+* You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.
+* You will help develop talent on your team by providing feedback and guidance, and leading by example.
+
+**What We Look For:**
+
+* You have 4+ years of experience designing, developing and launching backend systems at scale using languages like Python or Kotlin.
+* You have a track record of developing highly available distributed systems using technologies like AWS, MySQL and Kubernetes.
+* Experience building and managing Workflow Orchestration frameworks like Airflow, Flyte, Prefect, Temporal, Luigi, etc.
+* Experience with or working knowledge for efficiently scaling frameworks like Spark/Flink for extremely large scale datasets on Kubernetes.
+* You have experience defining a technical plan for the delivery of a significant feature or system component with an elegant, simple and extensible design. You write high quality code that is easily understood and used by others.
+* You are proficient at making significant changes in a large code base, and have developed a suite of tools and practices that enable you and your team to do so safely.
+* Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.
+* You have strong verbal and written communication skills that support effective collaboration with our global engineering team.
+* This position requires either equivalent practical experience or a Bachelor's degree in a related field
+
+**Base Pay Grade**- N
+
+**Equity Grade**- 8
+
+Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.
+
+Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)
+
+USA base pay range (CA, WA, NY, NJ, CT) per year: $190,000 - $240,000  
+USA base pay range (all other U.S. states) per year: $169,000 - $219,000
+
+#LI-Remote
+
+**Remote-first with flexibility built in**  
+Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.
+
+**Benefits designed for you**  
+Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:
+
+* Health coverage at no cost: We cover 100% of premiums for employees and their dependents.
+* Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.
+* Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.
+* Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.
+
+We're committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we're happy to help.
+
+For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.
+
+By clicking ""Submit Application,"" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described."
+afaa3c918b8551de,Business Intelligence Developer (Python/ASP.NET/C#/JavaScript),BMO Financial Group,"Toronto, ON, Canada",0,"CAD 70,000 - 150,000 /yearly",2026-12-03,"[""indeed""]",https://ca.indeed.com/viewjob?jk=2dbb29563ca64adf,https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Business-Intelligence-Developer--Python-ASPNET-C--JavaScript-_R260033086,49,"Free scorer: your resume shows 2 of 14 listed skills (Python, AWS).","[""JavaScript"", ""C#"", ""SQL"", ""ASP.NET"", ""SQL Server"", ""Databricks"", ""ETL"", ""Power BI"", ""Excel"", ""Azure"", ""Unit Testing"", ""Security""]",new,2026-12-04T21:25:21+00:00,2026-12-04T21:25:50+00:00,"[""Python"", ""AWS""]",,mid,in-2dbb29563ca64adf,indeed,"Application Deadline:
+
+12/16/2026
+
+Address:
+
+250 Yonge Street
+
+Job Family Group:
+
+Technology
+
+At BMO, you'll have the opportunity to apply your full-stack development expertise to solve complex business and data challenges within a high-impact risk reporting environment. Working with technologies such as Python, ASP.NET, C#, JavaScript, SQL Server, Power BI, and cloud-based platforms, you'll build scalable applications, develop data pipelines, and support critical reporting solutions used with BMO’s Risk division. This role is ideal for a developer who enjoys wearing multiple hats, partnering directly with business stakeholders, taking ownership of solutions from design through production, and contributing to a culture of continuous improvement and innovation. Experience in financial services or risk management is an asset, but we welcome candidates with strong technical foundations and a passion for learning.
+
+OVERVIEW:
+
+Working within BMO's Risk division (Enterprise Risk and Portfolio Management), the Business Intelligence (BI) Developer will work with the team to design, develop, implement, support, and administer BI applications.
+
+Utilizing their knowledge of databases, ETL (Extract, Transform, Load), and application development, the BI Developer will create applications using Python, ASP.NET, C#, JavaScript, and other tools.
+
+For this position, we are looking for someone with 5+ years of IT development experience, with a focus on ETL, web applications, and databases.
+
+  
+
+MANDATE:
+
+The Business Operations and Enablement team enables effective and efficient business process execution by strengthening operational processes, supporting business users, governing and modernizing business-managed solutions, and delivering scalable capabilities that improve quality, controls, and execution across the Market Risk - ERPM Reporting and Infrastructure department.
+
+This role will assist the team in various capacities, including the development and support of staged data for reports, data cubes, data adjustments, data quality monitoring, operational reports, and an automated production environment.
+
+The team will also work closely with BMO's technology team to help guide the efficient provisioning and operation of the systems, databases, and applications that support the Market Risk - ERPM Reporting and Infrastructure department.
+
+The BI Developer will participate in the detailed development of applications. On these projects, the individual in this role will assist in designing efficient, effective, and timely applications.
+
+This position will require the incumbent to use their experience and knowledge of the software development life cycle (SDLC), development tools, problem resolution, and application support. The individual in this role will continually look for ways to improve the efficiency and delivery of developed processes. The incumbent will ensure that development standards and processes result in an efficient, stable, and reliable environment.
+
+  
+
+ACCOUNTABILITIES:
+
+1. DEVELOPMENT
+
+The individual in this role will ensure that the following key criteria are met:
+
+* Robust, scalable applications and processes are developed.
+
+* Data quality checks are incorporated into developed applications and processes.
+
+* An appropriate level of documented unit testing is performed prior to implementation.
+
+* Metadata is captured for all transformations and processes, and an impact analysis is carried out prior to any enhancements.
+
+* User acceptance testing is performed when appropriate to ensure that the client agrees to the final deliverable.
+
+2. SUPPORT OF PRODUCTION PROCESSES / APPLICATIONS / SYSTEMS
+
+The incumbent will help implement and support production processes, applications, and systems within the environment. The individual in this role will provide support by analyzing and resolving production problems with Risk Reporting applications and processes.
+
+In particular, the position must ensure that:
+
+* Problems and errors are thoroughly investigated and resolved in a timely manner by involving the appropriate IT and business specialists.
+
+* Process and system enhancements are implemented to prevent recurrence of issues.
+
+* Timely off-hours support is provided during evenings, weekends, and holidays.
+
+* Processes and applications are prepared and implemented into an automated production environment.
+
+* Applications and systems are administered to ensure that functionality, availability, performance, and security are maintained.
+
+SKILLED KNOWLEDGE:
+
+Qualifications:
+
+* 5+ years of development experience.
+
+* 5+ years of experience with relational databases and writing complex SQL queries.
+
+* 5+ years of experience creating complex Python programs.
+
+* 5+ years of experience creating web applications using languages and frameworks such as VB.NET, ASP.NET, C#, and JavaScript.
+
+* Experience designing and developing ETL processes would be beneficial.
+
+* Experience working in the cloud with tools like DataBricks, AWS SageMaker and Azure Fabric would be beneficial.
+
+* Microsoft Business Intelligence development and administration experience, including SQL Server, SSIS, SSAS, SSRS, and SharePoint, would be beneficial.
+
+* Experience with Power BI development would be beneficial.
+
+* Experience with SAS development would be beneficial.
+
+GENERAL KNOWLEDGE/SKILLS:
+
+* Driven and able to work independently with minimal supervision.
+
+* Takes ownership of assigned tasks and is able to drive them to completion by seeking assistance when needed and understanding task deadlines.
+
+* Innovative and continually seeks better ways of doing things, both in assigned tasks and in other areas within the work environment.
+
+* Curious about technology and actively seeks opportunities to gain experience in new areas.
+
+* Strong troubleshooting and problem-solving abilities.
+
+* Excellent oral and written communication skills.
+
+* Advanced knowledge of Microsoft Excel and PowerPoint.
+
+* Experience in the financial services industry and Risk Reporting would be an asset.
+
+  
+
+EDUCATION:
+
+* An undergraduate degree in computer science or a related IT certification.
+
+  
+
+**Salary** **:**
+
+$70,000.00 - $150,000.00
+
+**Pay Type:**
+
+Salaried
+
+The above represents BMO Financial Group’s pay range and type.
+
+Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.
+
+BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit: https://jobs.bmo.com/global/en/Total-Rewards
+
+**About Us**
+
+At BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life. It calls on us to create lasting, positive change for our customers, our communities and our people. By working together, innovating and pushing boundaries, we transform lives and businesses, and power economic growth around the world.
+
+As a member of the BMO team you are valued, respected and heard, and you have more ways to grow and make an impact. We strive to help you make an impact from day one – for yourself and our customers. We’ll support you with the tools and resources you need to reach new milestones, as you help our customers reach theirs. From in-depth training and coaching, to manager support and network-building opportunities, we’ll help you gain valuable experience, and broaden your skillset.
+
+To find out more visit us at https://jobs.bmo.com/ca/en .
+
+BMO is committed to an inclusive, equitable and accessible workplace. By learning from each other’s differences, we gain strength through our people and our perspectives. Accommodations are available on request for candidates taking part in all aspects of the selection process. To request accommodation, please contact your recruiter.
+
+Note to Recruiters: BMO does not accept unsolicited resumes from any source other than directly from a candidate. Any unsolicited resumes sent to BMO, directly or indirectly, will be considered BMO property. BMO will not pay a fee for any placement resulting from the receipt of an unsolicited resume. A recruiting agency must first have a valid, written and fully executed agency agreement contract for service to submit resumes."
+eeaf830531807366,Senior Software Engineer II - Ads Data Solutions Engineering,Instacart,"ON, Canada",1,"CAD 196,000 - 207,000 /yearly",2026-12-03,"[""indeed""]",https://ca.indeed.com/viewjob?jk=285cc3053f80a47f,https://instacart.careers/job/?gh_jid=8444141,52,"Free scorer: your resume shows 3 of 15 listed skills (Python, REST, AWS).","[""Go"", ""Ruby"", ""SQL"", ""gRPC"", ""Snowflake"", ""Databricks"", ""Spark"", ""Airflow"", ""dbt"", ""CI/CD"", ""Datadog"", ""Security""]",new,2026-12-04T21:25:18+00:00,2026-12-04T21:25:50+00:00,"[""Python"", ""REST"", ""AWS""]",,senior,in-285cc3053f80a47f,indeed,"**We're transforming the grocery industry**
+
+At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.
+
+Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.
+
+**Instacart is a Flex First team**
+
+There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work.
+
+**Overview**
+------------
+
+The Ads DSE team builds the core capabilities that power Instacart's off-platform advertising, secure data collaboration (cleanrooms), automated taxonomy management, and their associated platform foundations. We are hiring a Senior Engineer II (L6) to co-own the technical roadmap, modernize our data solutions infrastructure, scale off-platform integrations and measurement capabilities, extend our cleanroom collaboration capabilities, and automate taxonomy change management workflows. This role is pivotal for cross-team collaboration, developer productivity, and AI-driven development initiatives.
+
+You are a senior technical leader who designs and ships scalable, data‑intensive systems; drives cross‑team execution; and raises engineering standards. You’ll partner closely with Product, Data Science, Data Platform, and Governance teams to build reusable abstractions and deliver high‑impact features across our pillars: Off‑platform, Data collaboration (cleanrooms), Ads Taxonomy, Platform, and New Initiatives (AI). You will mentor L4/L5 engineers, act as an IC tech lead (no direct reports), and help define a future on‑call model and SLOs.
+
+**About the Job**
+-----------------
+
+* Technical leadership and roadmap
+* + Lead architecture for reusable, scalable systems across off‑platform workflows, cleanrooms, taxonomy automation, and the Ads Data Solutions Platform.
+  + Evolve core abstractions, testing, CI/CD, observability, and cost efficiency; proactively drive modernization.
+  + Propose and drive initiatives on behalf of engineering management; align stakeholders and manage dependencies.
+
+* Pillar execution
+* + Off‑platform: expand and harden integrations with external advertising platforms; design privacy-forward activation and identity workflows; reduce reliance on third-party intermediaries; and build measurement ingestion pipelines for performance signals such as reach, frequency, and conversions.
+  + Data collaboration (cleanrooms): extend our cleanroom orchestration and governance tooling (multi-cleanroom support, policy enforcement), develop reusable query templates and partner configurations, optimize pipelines for cost and performance, and scale secure data collaboration deployment and management.
+  + Ads Taxonomy: lead intake automation (UI + backend) and release workflow improvements to reduce manual effort and cycle time.
+  + Platform: assist with platform modernization and developer tooling improvements; contribute to an on‑call/SLO strategy as we mature operations.
+* AI‑first engineering
+* + Use AI‑assisted tools daily for design, coding, tests, and docs; define team prompt patterns and workflows; identify AI opportunities in internal tools and ops.
+* Product quality, privacy, and security
+* + Translate ambiguous requirements into pragmatic phases (POC, pilot, production) with clear SLAs/SLOs.
+  + Champion security‑by‑design, data governance, and privacy compliance (e.g., GDPR/CCPA) across pipelines.
+
+* Mentorship and collaboration
+* + Mentor engineers up to L5; set code quality and review standards.
+  + Build cross‑team partnerships (Ads Manager, Measurement Science, Data Platform, Privacy/Legal, and external platforms).
+
+**About You**
+-------------
+
+### **Minimum Qualifications**
+
+* Proven senior‑level impact
+* + 8+ years of software engineering experience (typically 10+ for this level) delivering and operating large‑scale backend/data systems; led cross‑team projects and architectural decisions.
+* Backend and data engineering
+* + Strong in Python and one of Ruby or Go; services/APIs (REST/gRPC); integrations with third‑party APIs (e.g., Meta, Google, The Trade Desk).
+  + Data pipelines with DBT and Airflow; Spark/Databricks; advanced SQL and performance tuning.
+  + Snowflake and AWS experience; cost‑aware design; workflow orchestration (e.g., Temporal) and event‑driven patterns.
+* Ads/cleanrooms/privacy
+* + Experience with ad‑tech/programmatic and measurement integrations; cleanrooms (Snowflake DCR, shares/listings); identity/matching (UID2, RampID) and deconfliction.
+  + Working knowledge of privacy and compliance practices (GDPR/CCPA) in data workflows.
+* Platform excellence
+* + CI/CD, containers, test strategy; observability (metrics/logs/tracing) with tools like Datadog; incident readiness and SLO thinking.
+* AI fluency (must‑have)
+* + Demonstrated, recent hands-on use of AI‑assisted development tools (e.g., GitHub Copilot, Cursor, OpenAI‑based assistants) to improve speed and quality.
+  + Experience defining reusable prompts/workflows for team use and contributing to AI‑enabled internal tools or automation.
+  + Ability to evaluate when to apply AI vs. deterministic systems; familiarity with evaluation, guardrails, and security/privacy implications in AI usage.
+* Collaboration and communication
+* + Clear technical writing; stakeholder management; ability to drive consensus and unblock execution.
+
+### **Preferred Qualifications**
+
+* Direct experience with UID2/TTD integrations, Roku/Pubmatic/NBCU, or Meta Advanced Analytics/Google ADH pipelines.
+* Catalog/taxonomy, entity lineage, or custom hierarchy systems.
+* Snowflake governance patterns, partner data collaboration at scale.
+* Vendor/partner management and external API certification programs.
+* Building AI‑powered internal tools (e.g., Slackbots, data assistants).
+
+Why this role is a great opportunity....
+
+* Lead foundational, high‑visibility initiatives and translate them into measurable impact on revenue, efficiency, and partner adoption.
+* Co‑own the technical roadmap with scope to define abstractions, standards, and AI‑first workflows across multiple pillars.
+* Ship impactful features end‑to‑end: direct UID2 activation, Share Manager extensions, taxonomy intake automation, and platform modernization.
+* Collaborate with strong cross‑functional partners and enjoy occasional trips to our Toronto office to connect with the broader engineering community.
+* Help define our future on‑call model and operational excellence standards as we scale.
+
+#LI-Remote
+
+Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here. Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia.
+
+Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings here.
+
+For Canadian based candidates, the base pay ranges for a successful candidate are listed below.
+
+CAN
+
+$196,000 - $207,000 CAD"
 691b090ae42682dd,Senior Python Backend Engineer,High Tech Genesis,"Toronto, ON, Canada",0,CAD 50 - 70 /hourly,2026-12-02,"[""indeed""]",https://ca.indeed.com/viewjob?jk=b6b0544cbfebc69b,,68,"Free scorer: your resume shows 6 of 13 listed skills (Python, REST, PostgreSQL, AWS).","[""SQL"", ""Microservices"", ""MongoDB"", ""CI/CD"", ""Agile"", ""Scrum"", ""Unit Testing""]",new,2026-12-03T15:43:56+00:00,2026-12-03T15:44:17+00:00,"[""Python"", ""REST"", ""PostgreSQL"", ""AWS"", ""Git"", ""Linux""]",,senior,in-b6b0544cbfebc69b,indeed,"**Job Summary**
 
 The Senior Python Backend Engineer designs, builds, and maintains reliable backend services and APIs. You’ll develop Python applications, shape data solutions, and collaborate across teams to deliver dependable features that support customers and colleagues.
@@ -10432,107 +10985,112 @@ f01c4ff8b0368227,"Data Implementation Engineer (Snowflake, Hadoop)",Yochana,"Tor
 * Implement data architectures and optimize workflows for large financial datasets
 * Write high-quality, maintainable Python and SQL code following best practices
 * Integrate data governance, metadata management, and lineage tracking into solutions"
-dfe7a7cf6d56a43a,Data Engineer,Scotiabank,"Toronto, Ontario, Canada",0,,2026-11-10,"[""linkedin"", ""indeed""]",https://www.linkedin.com/jobs/view/4487856152,https://jobs.scotiabank.com/job/Toronto-Data-Engineer-ON-M5H-1H1/607929717/,50,Free scorer: your resume shows 1 of 6 listed skills (Python).,"[""SQL"", ""Spark"", ""Data Modeling"", ""Power BI"", ""Azure""]",new,2026-11-11T20:06:51+00:00,2026-11-11T20:07:24+00:00,"[""Python""]",,mid,li-4487856152,linkedin,"Requisition ID: 277426
+dfe7a7cf6d56a43a,Data Engineer,Scotiabank,"Toronto, Ontario, Canada",0,,2026-11-10,"[""linkedin"", ""indeed""]",https://www.linkedin.com/jobs/view/4487856152,https://jobs.scotiabank.com/job/Toronto-Data-Engineer-ON-M5H-1H1/607929717/,50,Free scorer: your resume shows 1 of 6 listed skills (Python).,"[""SQL"", ""Spark"", ""Data Modeling"", ""Power BI"", ""Azure""]",new,2026-11-11T20:06:51+00:00,2026-11-11T20:07:24+00:00,"[""Python""]",,mid,li-4487856152,linkedin,"Requisition ID: 281311
   
   
 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture.
 
   
 
-**The Role**
+The Data Engineer will play a critical role in designing, building, and supporting scalable, secure, and resilient data solutions across enterprise cloud data platforms. This role will focus on modern data engineering practices, including Azure, Databricks, Unity Catalog, ETL/ELT pipeline development, dbt-based transformation, CI/CD automation, and data platform modernisation.
 
   
 
-Contributes to the overall success of GFT and Finance Data Platform (FRDP) by designing, building, and owning scalable and reliable data pipelines. Ensures delivery of high-quality data solutions aligned to enterprise standards while supporting regulatory, audit, and operational requirements.
+The successful candidate will work closely with business stakeholders, product teams, data architecture, platform engineering, and application teams to deliver reliable data pipelines and high-quality data products that support reporting, analytics, operational decision-making, and enterprise data initiatives.
 
   
 
-**What will we expect from you?**
+**Is this role right for you? In this role, you will:**
 
   
 
-**1. End-to-End Data Pipeline Ownership**
-
-* Design, develop, and own ingestion, transformation, and publishing pipelines across FRDP
-* Build scalable data workflows across structured, semi-structured, and unstructured datasets
-* Ensure pipelines are optimized for performance, scalability, and reliability.
-
-  
-
-**2. Data Modeling & Engineering Design**
-
-* Design data models aligned with business and analytical requirements
-* Develop transformation logic using SQL and distributed processing frameworks such as Spark
-
-  
-
-**3. Data Quality, Governance & Compliance**
-
-* Implement and enforce data quality frameworks and validation rules
-* Ensure compliance with data governance, lineage, audit, and regulatory requirements (e.g., RDARR, SOX)
-* Participate in defining data standards and best practices.
+* Design, build, test, deploy, and support scalable data pipelines across Azure and Databricks environments.
+* Develop ETL and ELT processes to ingest, transform, validate, and distribute structured, semi-structured, and unstructured data.
+* Build and optimise data pipelines using Azure cloud services, Databricks, Spark, Unity Catalog, dbt, and related data engineering tools.
+* Work with stakeholders, product managers, architects, and platform teams to understand business requirements and translate them into reliable technical solutions.
+* Design ingestion patterns and onboard new data sources into the enterprise cloud data platform.
+* Implement data quality, reconciliation, validation, lineage, and observability capabilities to ensure data accuracy, reliability, and traceability.
+* Develop reusable data engineering frameworks, patterns, and standards to improve delivery efficiency and operational stability.
+* Support data governance and access control through Unity Catalog, platform security standards, and enterprise risk management practices.
+* Create and maintain technical design documentation, including logical and physical data flow views, pipeline designs, operational runbooks, and implementation details.
+* Drive adoption of DevOps and engineering best practices, including GitHub-based source control, CI/CD pipelines, automated testing, code reviews, and deployment governance.
+* Troubleshoot production issues, perform root cause analysis, and continuously improve pipeline performance, reliability, and scalability.
+* Collaborate with DevOps, Scrum, product, application, and business teams to deliver data products in an Agile delivery model.
+* Contribute to roadmap planning, delivery tracking, technical discussions, and stakeholder communications where required.
 
   
 
-**4. Production Reliability & Operational Excellence**
-
-* Own production pipelines and ensure SLA adherence
-* Lead root-cause analysis and resolve production incidents
-* Enhance observability, monitoring, and alerting across pipelines
+**Do you have the skills that will enable you to succeed in this role? We'd love to work with you if you have:**
 
   
 
-**5. Cross-Team Integration & Delivery**
+**Core Data Engineering Experience**
 
-* Collaborate with upstream and downstream teams to integrate data systems
-* Translate business requirements into scalable technical solutions
-* Support onboarding of complex data sources and consumers.
+* 4+ years of experience working with data warehouses, data lakes, lakehouse platforms, or enterprise data platforms.
+* 4+ years of experience designing, developing, and supporting ETL/ELT data pipelines.
+* Strong experience working with structured, semi-structured, and unstructured data.
+* Hands-on experience with data ingestion, transformation, validation, reconciliation, and distribution patterns.
+* Strong understanding of data modelling, SQL development, performance tuning, and pipeline optimisation.
+* Experience building resilient, scalable, and maintainable data engineering solutions for enterprise environments.
+
+**Azure and Databricks**
+
+* Strong hands-on experience with Azure cloud data services, including Azure Data Lake Storage , azure data factory, and related cloud-native data platform components.
+* Strong experience with Databricks, Spark, Delta Lake, and lakehouse architecture.
+* Practical experience with Unity Catalog for data governance, access control, metadata management, and secure data sharing.
+* Experience with Databricks Auto Loader, workflow orchestration, notebook development, job scheduling, and production-grade pipeline deployment.
+* Understanding of cloud security, access management, data protection, and enterprise governance standards.
+
+**DBT, ETL/ELT, Airflow and Data Transformation**
+
+* Hands-on experience with dbt for data transformation, modular SQL development, testing, documentation, and deployment.
+* Strong understanding of ELT design patterns, incremental models, reusable transformation logic, and data quality checks.
+* Ability to design transformation layers that are maintainable, auditable, and aligned with enterprise data standards.
+
+**Programming and Technical Skills**
+
+* Strong SQL development skills.
+* Strong Python programming and scripting experience for data engineering and automation.
+* Working knowledge of Java and/or Scala, especially in Spark or big data processing environments.
+* Experience with shell scripting or automation scripting is an asset.
+* Strong debugging, problem-solving, and performance tuning skills.
+
+**CI/CD and Engineering Practices**
+
+* Hands-on experience with GitHub for source control, branching, pull requests, code reviews, and release management.
+* Experience building or working with CI/CD pipelines for data engineering delivery.
+* Experience with DevOps practices, automated testing, deployment automation, and environment promotion.
+* Familiarity with Terraform, infrastructure-as-code, or cloud deployment automation is an asset.
+* Experience working in Agile/Scrum delivery teams.
+
+**Communication and Collaboration**
+
+* Strong communication skills with the ability to explain complex technical concepts to both technical and non-technical stakeholders.
+* Ability to translate business requirements into scalable technical solutions.
+* Experience leading or actively contributing to technical discussions, design reviews, and implementation planning.
+* Collaborative mindset with the ability to work across data, application, platform, DevOps, product, and business teams.
+* Demonstrated ownership, accountability, and a track record of successful delivery in enterprise technology environments.
+
+**Nice to Have**
+
+* Experience in banking, financial services, regulatory, or highly governed enterprise environments.
+* Experience with data lineage, metadata management, data quality frameworks, and observability tools.
+* Experience with enterprise reporting, analytics, AI/ML enablement, or operational data products.
+* Knowledge of application integration patterns, APIs, microservices, or event-driven architecture.
+* University degree in Computer Science, Engineering, Data Engineering, Information Technology, or equivalent practical experience.
 
   
 
-**6. Continuous Improvement & Engineering Practices**
-
-* Drive improvements in pipeline efficiency, maintainability, and reuse
-* Contribute to standardization of frameworks and development practices
-* Mentor junior engineers (Level 6)
+**What's in it for you?**
 
   
 
-**What You Will Bring to Succeed**
-
-  
-
-* 3–5 years of experience in data engineering
-* Strong expertise in SQL, data modeling, and data pipeline development
-* Experience working in enterprise-scale data platforms and in Cloud (Google/Azure)
-* Proven experience owning production data pipelines
-
-  
-
-**Technical Skills**
-
-  
-
-* Data Processing: Advanced SQL, Python, Spark
-* Ingestion: NiFi (design and optimization)
-* Storage: Object Storage (partitioning, performance optimization), RDBMS
-* Query Engine: Trino (query optimization, federation)
-* Orchestration: Autosys/Cloud Composer
-* Data Quality: Implementation of DQ frameworks
-* Visualization: Power BI
-
-  
-
-**The Workplace**
-
-  
-
-* We are technology partners who help the business transform how our employees around the world work
-* We have an inclusive and collaborative working environment that encourages creativity, curiosity, and celebrates success!
-* You'll get to work with and learn from diverse industry leaders, who have hailed from top technology companies around the world
-* We foster an environment of innovation and continuous learning
-* We care about our people, allowing them to design how they work to deliver amazing results
-* We offer a competitive total rewards package, including a performance bonus, company matching programs (on pension & profit sharing), and generous vacation
+* Diversity, Equity, Inclusion & Allyship - We strive to create an inclusive culture where every employee is empowered to reach their fullest potential, respected for who they are, and are embraced through bias-free practices and inclusive values across Scotiabank. We embrace diversity and provide opportunities for all employee to learn, grow & participate through our various Employee Resource Groups (ERGs) that span across diverse gender identities, ethnicity, race, age, ability & veterans.
+* Accessibility and Workplace Accommodations - We value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. Scotiabank continues to locate, remove and prevent barriers so that we can build a diverse and inclusive environment while meeting accessibility requirements.
+* Upskilling through online courses, cross-functional development opportunities, and tuition assistance.
+* Competitive Rewards program including bonus, flexible vacation, personal, sick days and benefits will start on day one.
+* Dynamic Ecosystem - Free tea & coffee, universal washrooms, and lots of space for team collaboration.
+* Community Engagement - No matter where you choose to work from; we offer opportunities for community engagement & belonging with our various programs.
 
   
 
@@ -22203,7 +22761,169 @@ Our hybrid work model prioritizes an office-first approach, encouraging employee
   
   
 *IMCO is committed to providing accommodation for people with disabilities throughout the recruitment process. If you require support, please let us know and we will work with you to meet your needs. Artificial intelligence (AI) tools may be used to support parts of our recruitment process, such as screening and assessments. However, all hiring decisions are made by our recruitment team. Candidates being considered for this position will be required to undergo background screening.*"
-23505e11b671a1be,Senior Data Engineer,Autodesk,"Toronto, Ontario, Canada",0,"CAD 107,000 - 157,300 /yearly",2026-10-15,"[""linkedin"", ""indeed""]",https://www.linkedin.com/jobs/view/4479165878,https://jobs.autodesk.com/careers/job/1443154005442,68,"Free scorer: the posting lists no skills the free scorer recognises; there's no job description, so this is a rough guess.",[],new,2026-10-16T17:14:26+00:00,2026-10-29T00:46:56+00:00,[],,,,linkedin,
+23505e11b671a1be,Senior Data Engineer,Autodesk,"Toronto, Ontario, Canada",0,"CAD 107,000 - 157,300 /yearly",2026-10-15,"[""linkedin"", ""indeed""]",https://www.linkedin.com/jobs/view/4479165878,https://jobs.autodesk.com/careers/job/1443154005442,68,"Free scorer: the posting lists no skills the free scorer recognises; there's no job description, so this is a rough guess.",[],new,2026-10-16T17:14:26+00:00,2026-10-29T00:46:56+00:00,[],,,,linkedin,"Job ID
+
+26WD102711
+
+**Job Requisition ID #**
+
+26WD102711
+
+**Position Overview**
+
+Autodesk is looking for a skilled and innovative **Senior Data Engineer** to join Access, which builds data-driven systems to detect and address usage of Autodesk software. This is a key strategic initiative that leverages large-scale data processing and analytics to drive business impact.
+
+In this role, you will design, build, and optimize scalable data pipelines and distributed processing systems that handle billions of records. You will focus on improving platform reliability, performance, scalability, and operational efficiency while enabling business-critical analytics.
+
+We are looking for an engineer who combines **strong expertise in big data technologies with hands-on experience using AI-powered development tools** to accelerate engineering workflows, improve code quality, and deliver solutions faster.
+
+The ideal candidate is technically strong, self-driven, comfortable owning complex engineering initiatives, and passionate about leveraging modern technologies and AI-assisted development practices to solve challenging data engineering problems.
+
+**Our technology stack includes:** Python, SQL, Apache Spark, PySpark, Spark SQL, Apache Airflow, Hive, Presto/Trino, Snowflake, AWS (S3, EMR, Glue), Git, Jenkins, Power BI, Looker, and AI-assisted development tools such as GitHub Copilot, Cursor, ChatGPT, Claude, or equivalent solutions.
+
+**Responsibilities**
+
+**AI-Assisted Engineering & Developer Productivity**
+
+* Leverage AI-powered development tools to accelerate coding, debugging, refactoring, test generation, documentation, and troubleshooting of complex data engineering solutions
+* Integrate AI-assisted development practices into engineering workflows to improve productivity, code quality, and delivery speed
+* Evaluate and validate AI-generated solutions for correctness, performance, maintainability, and security while following responsible AI practices
+* Identify opportunities to automate repetitive engineering tasks and improve developer efficiency through AI-powered solutions
+
+**Distributed Data Processing & Big Data Engineering**
+
+* Design, develop, and optimize large-scale batch and near-real-time data processing pipelines using Apache Spark, PySpark, and Spark SQL
+* Build scalable and efficient ETL/ELT pipelines capable of processing billions of records across distributed data platforms
+* Optimize distributed processing workloads through partitioning, efficient joins, query tuning, resource management, and performance analysis
+* Develop and maintain data processing solutions using technologies such as Hive, Snowflake, AWS S3, EMR, and Glue
+
+**Data Pipeline Orchestration & Reliability**
+
+* Build and maintain production-grade data workflows using Apache Airflow, including DAG development, scheduling, dependency management, retries, and failure recovery
+* Implement data quality checks, pipeline monitoring, observability, and alerting to ensure reliable data processing
+* Design reusable, modular, and fault-tolerant pipelines supporting incremental processing, backfills, and operational scalability
+* Troubleshoot production issues and continuously improve pipeline reliability, performance, and cost efficiency
+
+**Cloud Infrastructure & Engineering Excellence**
+
+* Develop and maintain scalable, cloud-native data infrastructure on AWS
+* Automate infrastructure provisioning, deployments, and operational processes using Infrastructure as Code and CI/CD practices
+* Implement automated testing, version control, code reviews, and software engineering best practices
+* Own the end-to-end delivery of data engineering solutions, from technical design and implementation to deployment and production support
+
+**Data Architecture & Cross-Functional Collaboration**
+
+* Partner with product managers, data scientists, analysts, and business stakeholders to translate business requirements into scalable technical solutions
+* Design efficient data models and curated datasets to support compliance detection, product usage analytics, and business reporting
+* Define and promote data engineering standards, reusable frameworks, and architectural best practices
+* Communicate technical designs, trade-offs, and engineering outcomes effectively to stakeholders
+  
+
+**Minimum Qualifications**
+
+**Core Data Engineering & Distributed Computing**
+
+* **4–7 years of relevant experience** in data engineering, big data systems, or software engineering, building and operating production-grade data platforms
+* **3+ years of hands-on experience with Apache Spark**, including PySpark, Spark SQL, and DataFrame APIs
+* **3+ years of strong programming experience in Python and SQL**, with demonstrated ability to write clean, modular, maintainable, and testable code
+* Strong understanding of distributed computing fundamentals, including parallel processing, partitioning, shuffling, data skew, fault tolerance, and Spark performance tuning
+* Hands-on experience with **Apache Airflow** for building, scheduling, and orchestrating complex data pipelines
+* Strong knowledge of ETL/ELT design patterns, data modeling, SQL optimization, and large-scale data processing architectures
+
+**AI-Assisted Development**
+
+* **Practical experience using AI-powered coding tools** such as GitHub Copilot, Cursor, ChatGPT, Claude, or equivalent solutions in day-to-day software or data engineering development
+* Ability to effectively use AI tools for code generation, debugging, refactoring, testing, and accelerating engineering problem-solving
+* Understanding of AI-assisted development best practices, including prompt formulation, code validation, secure usage, and identifying limitations of AI-generated solutions
+
+**Cloud Platforms & Software Engineering**
+
+* Experience with AWS data services such as S3, EMR, Glue, or equivalent cloud-based data processing platforms
+* Working knowledge of analytical data platforms such as Snowflake, Hive, or Presto/Trino
+* Experience with Git, CI/CD pipelines, and automation tools such as Jenkins
+* Familiarity with data quality frameworks, pipeline observability, production monitoring, and troubleshooting
+* Bachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience
+  
+
+**Preferred Qualifications**
+
+* Experience with modern data lake or lakehouse architectures, including Apache Iceberg, Delta Lake, or Apache Hudi
+* Familiarity with streaming data processing technologies such as Apache Kafka or Spark Structured Streaming
+* Experience with Infrastructure as Code tools such as Terraform or AWS CloudFormation
+* Experience developing reusable data engineering frameworks, libraries, or internal developer productivity tools
+* Familiarity with LLM APIs, AI agents, or AI-powered workflow automation applied to software or data engineering
+* Experience with BI and analytics platforms such as Power BI or Looker
+* Demonstrated experience improving engineering efficiency, pipeline performance, or cloud infrastructure costs through automation and optimization
+  
+
+  
+
+**Learn More / En savoir plus**
+
+  
+  
+
+**About Autodesk**
+
+Welcome to Autodesk! Amazing things are created every day with our software – from the greenest buildings and cleanest cars to the smartest factories and biggest hit movies. We help innovators turn their ideas into reality, transforming not only how things are made, but what can be made.
+
+  
+  
+
+We take great pride in our culture here at Autodesk – it’s at the core of everything we do. Our culture guides the way we work and treat each other, informs how we connect with customers and partners, and defines how we show up in the world.
+
+  
+  
+
+When you’re an Autodesker, you can do meaningful work that helps build a better world designed and made for all. Ready to shape the world and your future? Join us!
+
+  
+  
+
+**À propos d’Autodesk**
+
+Bienvenue chez Autodesk ! Nos logiciels créent chaque jour des choses extraordinaires : des bâtiments les plus écologiques aux voitures les plus propres, en passant par les usines les plus intelligentes et les films à succès. Nous aidons les innovateurs à concrétiser leurs idées, transformant non seulement la façon dont les choses sont fabriquées, mais aussi ce qui peut l’être.
+
+  
+  
+
+Nous sommes très fiers de notre culture chez Autodesk ; elle est au cœur de tout ce que nous faisons. Notre culture guide notre façon de travailler et de nous comporter les uns envers les autres, influence nos interactions avec nos clients et nos partenaires, et définit notre image au monde.
+
+  
+  
+
+En tant qu’Autodeskien, vous pouvez accomplir un travail significatif qui contribue à bâtir un monde meilleur, conçu et réalisé pour tous. Prêt à façonner le monde et votre avenir ? Rejoignez-nous !
+
+  
+  
+
+**Salary transparency /** **Transparence Salariale**
+
+Salary is one part of Autodesk’s competitive compensation package. For Canada based roles, we expect a starting annual base salary between $107,000 and $157,300. Offers are based on the candidate’s experience and geographic location, and may exceed this range. In addition to base salaries, our compensation package may include annual cash bonuses, commissions for sales roles, stock grants, and a comprehensive benefits package.&#xa;&#xa;Le salaire ne constitue qu’une partie de la rémunération concurrentielle offerte par Autodesk. Pour les postes basés au [PAYS], nous prévoyons un salaire de base annuel de départ compris entre $107,000 et $157,300. Les offres sont établies en fonction de l’expérience du candidat et de sa localisation géographique, et peuvent dépasser cette fourchette. En plus du salaire de base, notre programme de rémunération peut inclure des primes annuelles en espèces, des commissions pour les postes de vente, des attributions d’actions et un ensemble complet d’avantages sociaux  
+  
+
+**Belonging / Appartenance**
+  
+We take pride in cultivating a culture of belonging where everyone can thrive. Learn more here: https://www.autodesk.com/company/global-belonging
+
+  
+  
+
+Nous sommes fiers de cultiver une culture d’appartenance où chacun peut s’épanouir. Pour en savoir plus, cliquez ici: https://www.autodesk.com/company/global-belonging
+
+  
+  
+
+**In-Person Onboarding and Identity Verification**
+
+***Intégration en présentiel et vérification d’identité***
+
+  
+  
+
+This role may require in-person onboarding and/or in-person ID verification.
+
+Ce poste peut nécessiter une intégration et/ou une vérification d'identité en présentiel."
 4ef1625fa848ea5e,Senior Data Engineer (DBX),Munich Re,"Toronto, Ontario, Canada",0,,2026-10-14,"[""linkedin""]",https://www.linkedin.com/jobs/view/4470940282,,68,"Free scorer: the posting lists no skills the free scorer recognises; there's no job description, so this is a rough guess.",[],new,2026-10-16T17:14:26+00:00,2026-10-29T00:46:56+00:00,[],,,,linkedin,"Location: Toronto, Ontario
   
   
