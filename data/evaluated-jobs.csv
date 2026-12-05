@@ -1,4 +1,132 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+9e806506ee74ba3b,Data Engineer,KUMARAN SYSTEMS,"Toronto, ON, Canada",0,,2026-12-03,"[""indeed""]",https://ca.indeed.com/viewjob?jk=d7c52fc21643ce45,https://careers.kumaran.com/jobs/Careers/31840000022577453/Data-Engineer?source=CareerSite,49,"Free scorer: your resume shows 2 of 13 listed skills (Python, Git).","[""SQL"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""CI/CD"", ""Agile"", ""Security"", ""Networking""]",new,2026-12-05T21:11:56+00:00,2026-12-05T21:12:12+00:00,"[""Python"", ""Git""]",,mid,in-d7c52fc21643ce45,indeed,"**Job Information**
+-------------------
+
+* Department Name Banking
+* Date Opened 11/26/2026
+* Industry IT Services
+* Job Type Full time
+* Work Experience 5+ years
+* Required Skills
+  + agile methodology
+  + Professional certificatio...
+  + +21
+* City Toronto
+* State/Province Ontario
+* Country Canada
+* Zip/Postal Code M4C
+
+**About Us**
+------------
+
+Kumaran Systems: Engineering Future-Ready Transformations Since 1992, Kumaran Systems has been helping enterprises bridge the past and the future, reimagining legacy systems and embracing AI-led possibilities. With over 34 years of delivery excellence, we specialise in re-engineering core applications, driving cloud transformation, and building automation-first, GenAI-enabled ecosystems across the Banking and Financial Services, Insurance, Telecom, and Automotive sectors. We help organisations not just upgrade their systems but reimagine what’s possible.
+
+Why Kumaran?
+
+  
+
+We blend engineering discipline with AI innovation, helping clients modernise with confidence, automate with clarity, and scale with purpose. Our global delivery model ensures agility, responsiveness, and seamless collaboration, with clients always at the heart of every engagement. At Kumaran, we don’t just solve problems, we engineer future-ready transformations.
+
+**Job Description**
+-------------------
+
+Job Description: Lead Data Engineer (Azure Databricks)
+
+Overview
+
+The Lead Data Engineer will provide hands-on technical leadership for the design, development, deployment, and support of enterprise data products and pipelines on Azure Databricks. This role will establish engineering standards, guide solution design, mentor data engineers, and deliver secure, scalable, reliable, and high-performing lakehouse solutions for analytics, reporting, operational processes, risk management, and business decision-making.
+
+Deep, production-level Azure Databricks expertise is essential, including Spark/PySpark, SQL, Delta Lake, Unity Catalog, Lakeflow Jobs and declarative pipelines, Auto Loader, Structured Streaming, performance optimization, orchestration, observability, and automated CI/CD across development, test, and production environments.
+
+The role exercises significant judgment and autonomy, owns key technical decisions, leads impact analysis and design reviews, resolves complex production issues, optimizes platform cost and performance, and partners with architecture, governance, security, business, and delivery stakeholders to translate requirements into sustainable data solutions.
+
+Key Responsibilities
+
+1. Technical Leadership and Engineering Excellence
+
+Lead the end-to-end technical design and delivery of enterprise data pipelines, reusable frameworks, and governed data products on Azure Databricks.
+
+Define and enforce engineering standards for code quality, testing, version control, deployment, documentation, security, monitoring, and supportability.
+
+Provide technical direction through architecture reviews, design decisions, code reviews, root-cause analysis, and resolution of complex engineering challenges.
+
+Mentor engineers, promote reusable patterns, and raise team capability in Databricks, Spark, data modelling, performance tuning, and production operations.
+
+Own technical outcomes for assigned data domains, including delivery quality, operational resiliency, performance, maintainability, and cost efficiency.
+
+2. Azure Databricks and Lakehouse Engineering
+
+Architect, build, test, deploy, and support production-grade batch and streaming pipelines using Azure Databricks, Spark/PySpark, SQL, Delta Lake, Auto Loader, Structured Streaming, and Lakeflow.
+
+Design governed data mesh architectures, reusable ingestion and transformation frameworks, data models, incremental processing, change data capture, schema evolution, and reliable data publishing patterns.
+
+Implement Unity Catalog for access control, lineage, discovery, auditing, and secure management of data assets across environments and workspaces.
+
+Optimize Spark workloads, Delta tables, compute, storage, and job configuration to improve scalability, reliability, execution time, and platform cost.
+
+Establish automated testing and CI/CD practices using Git-based workflows and Databricks deployment capabilities, enabling repeatable promotion across development, test, and production environments.
+
+3. Systems Implementation and Integration
+
+Participate in and conduct development, implementation, and integration of application and data solutions across enterprise platforms.
+
+Work closely with business and technology partners to assess upstream/downstream impacts of design and implementation decisions.
+
+Ensure solutions are maintainable, scalable, secure, and aligned to enterprise standards.
+
+Support cloud-based implementations using Azure data services, including Azure Data Factory and Azure Data Lake Storage.
+
+Implement data quality checks, validation controls, monitoring, and troubleshooting practices to ensure data accuracy, completeness, timeliness, and reliability.
+
+Ensure operational resiliency for applications and data pipelines through supportable design and strong monitoring practices.
+
+4. Risk, Compliance, and Security
+
+Ensure adherence to all applicable regulatory, privacy, information security, data governance, and CIBC technology standards and policies.
+
+Develop and support solutions with appropriate controls for secure data handling and application management.
+
+Contribute to risk-aware decision-making in both application development and data engineering activities.
+
+5. Relationship Management
+
+Build strong relationships and partnerships with technical team members, business stakeholders, data owners, governance teams, clients, vendors, and peers.
+
+Lead discussions, ask questions, and facilitate resolution of technical and business issues.
+
+Communicate detailed technical information clearly and effectively, both verbally and in writing, to technical and non-technical audiences.
+
+6. Cross-Functional Relationships
+
+Collaborates with peers to identify, discuss, and resolve business and technical issues related to application development, integration, and data engineering.
+
+Works closely with business partners to ensure applications, systems, data pipelines, and supporting processes operate effectively, efficiently, and securely.
+
+Required Experience
+
+* 5+ years of progressive data engineering experience, including technical leadership of data solutions
+* 5+ years of hands-on experience with Databricks and Spark, including recent delivery and support of production-grade pipelines
+* Demonstrated experience leading solution design, code reviews, engineering standards, troubleshooting, and mentoring within a data engineering team
+* Experience delivering governed lakehouse solutions with Delta Lake, Unity Catalog, batch and streaming ingestion, orchestration, monitoring, and performance optimization
+* Experience implementing automated testing and CI/CD for Databricks workloads across multiple environments
+* Experience with Azure data services, enterprise production support, Agile delivery, and modernization from legacy ETL platforms such as Informatica
+
+Required Skills and Qualifications
+
+Must Have
+
+* Expert-level, hands-on Azure Databricks experience in production environments
+* Advanced Spark/PySpark and SQL skills, including debugging, optimization, partitioning or clustering strategies, and tuning of large-scale workloads
+* Strong Delta Lake expertise, including schema enforcement and evolution, incremental processing, change data capture, and table optimization
+* Hands-on experience with Unity Catalog governance, access controls, lineage, auditing, and cross-environment data asset management
+* Experience with Lakeflow Jobs and declarative pipelines, Databricks Workflows, Auto Loader, and Spark Structured Streaming
+* Proven ability to design end-to-end lakehouse and data mesh architectures, reusable ETL/ELT frameworks, dimensional or analytical data models, and data quality controls
+* Experience with Azure Data Lake Storage and Azure Data Factory, including secure integration, secrets, identities, networking, and cloud data patterns
+* Strong software engineering practices: Python, Git, modular design, unit and integration testing, code reviews, automated deployment, and CI/CD
+* Ability to lead technical decisions, influence architecture and governance partners, mentor engineers, and communicate trade-offs clearly to technical and non-technical stakeholders
+* Databricks Data Engineer Professional certification or equivalent demonstrated production expertise is preferred
+
+Kumaran Systems is an Equal Opportunity Employer and does not discriminate on the basis of race or ethnicity, religion, sex, national origin, age, veteran disability or genetic information or any other reason prohibited by law in employment."
 b548d1e623f08381,"Data Engineer - Corporate Data, Analytics & AI",Lyft,"Toronto, ON, Canada",0,"CAD 108,000 - 135,000 /yearly",2026-12-04,"[""indeed""]",https://ca.indeed.com/viewjob?jk=8643bad3dd31bc9c,https://grnh.se/h6bmwzkj2us,55,"Free scorer: your resume shows 2 of 8 listed skills (Python, AWS).","[""SQL"", ""Snowflake"", ""Databricks"", ""Spark"", ""Airflow"", ""CI/CD""]",new,2026-12-04T21:25:33+00:00,2026-12-04T21:25:48+00:00,"[""Python"", ""AWS""]",,mid,in-8643bad3dd31bc9c,indeed,"At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.
 
 We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team's mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.
