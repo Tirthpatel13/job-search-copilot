@@ -1,4 +1,454 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+8b6414730455c529,Data Lakehouse Engineer,Porter Airlines Inc.,"Toronto, ON, Canada",0,,2026-12-08,"[""indeed""]",https://ca.indeed.com/viewjob?jk=cbbdde2754272c3c,https://careers.flyporter.com/jobs/5470/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f,52,"Free scorer: your resume shows 2 of 10 listed skills (Python, AWS).","[""Scala"", ""SQL"", ""Microservices"", ""ETL"", ""ELT"", ""Machine Learning"", ""Agile"", ""Security""]",new,2026-12-08T02:50:55+00:00,2026-12-08T02:51:10+00:00,"[""Python"", ""AWS""]",,mid,in-cbbdde2754272c3c,indeed,"Job Summary:
+
+We are seeking a skilled Data Lakehouse Engineer to design, implement, and optimize our modern data lakehouse architecture—enabling seamless data ingestion, transformation, storage, and analytics. You will be responsible for building scalable, high-performance data pipelines, ensuring data quality and governance, and integrating structured and unstructured data to support business intelligence, AI, and machine learning use cases.
+
+A key focus of this role will be enabling a comprehensive, data-driven view of our customers by bringing together data from multiple systems—including CRM, CDP, and transactional sources—into an accessible, trusted foundation. To be successful, you will collaborate closely with data engineers, architects, BI analysts, and data scientists to develop a unified platform that supports both real-time streaming and batch processing workloads. You will also play a key role in ensuring security, privacy, and compliance across the data lakehouse environment.
+
+Duties & Responsibilities:
+
+* Design, implement, and maintain a scalable data lakehouse using modern data engineering frameworks
+* Collaborate with business stakeholders to translate requirements into data models,and understand how business processes can translate into data requirements
+* Design and implement 360-degree data models and transformation logic using SQL stored procedures
+* Design and build ETL/ELT pipelines across lakehouse storage zones for efficient ingestion, transformation, and optimization
+* Develop real-time streaming data pipelines using industry-standard tools and ensure seamless integration into the lakehouse architecture
+* Demonstrate curiosity to deeply understand complex business challenges and opportunities, collaborate on data-driven solutions, and balance an experimentation mindset with an agile implementation approach
+* Implement secure, automated data ingestion pipelines with end-to-end lineage tracking, aligned to enterprise architecture standards and governed by role-based access controls and encryption
+* Apply data masking, anonymization, and auditing practices to meet privacy and compliance standards (e.g., GDPR, PIPEDA)
+* Maintain a centralized data catalog with complete metadata, source tracking, and transformation business rule documentation, alongside up-to-date records of system architecture, data models, and operational workflows
+* Partner with data scientists, analysts, and BI teams to deliver accessible, well-structured, and high-quality datasets
+* Ensure infrastructure scalability, performance, and resiliency, while maintaining high security standards
+* Actively participate in Porter’s Safety Management System (SMS) including reporting hazards and incidents encountered in daily operations; understand, comply and promote the Company Safety Policy
+
+Behavioural Competencies:
+
+* **Concern for Safety:** Identifying hazardous or potentially hazardous situations and taking appropriate action to maintain a safe environment for self and others.
+* **Teamwork:** Working collaboratively with others to achieve organizational goals.
+* **Passenger/Customer Service:** Providing service excellence to internal and/or external customers (passengers).
+* **Initiative:** Dealing with situations and issues proactively and persistently, seizing opportunities that arise.
+* **Results Focus:** Focusing efforts on achieving high quality results consistent with the organization’s standards.
+* **Fostering Communication:** Listening and communicating openly, honestly, and respectfully with different audiences, promoting dialogue and building consensus.
+
+Qualifications:
+
+* Strong experience with data lakehouse storage and query technologies
+* 5+ years of experience in data engineering using SQL, Python, or Scala, with advanced SQL skills in stored procedure development, optimization, and complex transformations
+* Experience with versioned data models and incremental processing
+* 3–5 years of hands-on experience with real-time data streaming technologies
+* Hands-on experience with MACH architecture (Microservices, API-first, Cloud-native, Headless), along with strong proficiency in CRM systems, Customer Data Platforms (CDPs)
+* Proficient in ETL/ELT development using AWS Glue, Matillion, Mulesoft or similar tools
+* Familiar with data orchestration tools, governance frameworks, cataloging solutions and security best practices in modern cloud-based environments
+* Strong problem-solving and debugging skills
+* Collaborative mindset and ability to work across cross-functional teams in an Agile environment
+* Excellent communication and documentation skills, with proven track record of communicating technical concepts to non-technical stakeholders
+* Airline and/or aviation experience strongly preferred
+
+Company Description:
+
+Since 2006, Porter Airlines has been elevating the experience of economy air travel for every passenger, providing genuine hospitality with style, care and charm. Porter’s fleet of Embraer E195-E2 and De Havilland Dash 8-400 aircraft serves North America, including a coast-to-coast domestic Canadian network, the U.S., Mexico, the Caribbean and Central America. Headquartered in Toronto, Porter is an Official 4 Star Airline® in the World Airline Star Rating®. Visit www.flyporter.com or follow @porterairlines on Instagram, Facebook and X."
+631b8227acbf7383,"Senior Data Engineer, Data Platform",EvenUp,"Toronto, ON, Canada",0,"CAD 150,984 - 235,750 /yearly",2026-12-08,"[""indeed""]",https://ca.indeed.com/viewjob?jk=7ce0f51b666b0c55,https://jobs.ashbyhq.com/evenup/685108de-7a6c-4985-8dc6-122087527153?utm_source=qrwm0P0aXz,45,Free scorer: your resume shows 1 of 12 listed skills (Python).,"[""SQL"", ""Snowflake"", ""BigQuery"", ""Airflow"", ""dbt"", ""Dagster"", ""ETL"", ""ELT"", ""Data Modeling"", ""Tableau"", ""Looker""]",new,2026-12-08T02:50:55+00:00,2026-12-08T02:51:11+00:00,"[""Python""]",,senior,in-7ce0f51b666b0c55,indeed,"EvenUp is on a mission to close the justice gap using technology and AI. We empower personal injury lawyers and victims to get the justice they deserve. Our products enable law firms to secure faster settlements, higher payouts, and better outcomes for victims injured through no fault of their own in vehicle collisions, accidents, natural disasters, and more.
+
+We are one of the fastest-growing vertical SaaS companies in history, and we are just getting started. EvenUp is backed by top VCs, including Bessemer Venture Partners, Bain Capital Ventures, SignalFire, and Lightspeed. We are looking to expand our team with talented, driven, and collaborative individuals who seek to have a lasting impact. Learn more at www.evenuplaw.com.
+
+The Analytics team at EvenUp plays a critical role in driving data-informed decision-making across the organization. We partner closely with Product, Engineering, Operations, and Executive teams to uncover insights, build scalable data solutions, and enable a culture of data-driven decision making and continuous improvement. Our team is responsible for everything from foundational data modeling and reporting to advanced analytics and forecasting.
+
+We’re looking for a **Senior Data Engineer** to join our fast-paced, data-driven team. You’ll play a key role in building and scaling the data platform that enables fast, reliable, and actionable insights. You’ll work closely with partner teams to drive end-to-end analytics initiatives and work alongside Data Scientists, ML Engineers, Product Managers, Software Engineers and Operations.
+
+***Please Note: This is a hybrid role with the expectation of working at least 3 days a week from one of our office hubs.***
+
+### **What you’ll do:**
+
+* Partner with product, analytics, and operations teams to understand data needs and translate them into scalable models and pipelines.
+* Build and maintain a robust data platform, with well-documented ELT/ETL pipelines using DBT, Airflow/Dagster, and BigQuery/Snowflake (or similar).
+* Own the design and implementation of data pipelines that support product development & instrumentation, BI reporting, and data experimentation.
+* Improve data quality and reliability by establishing and maintaining testing, monitoring, and observability best practices.
+* Help drive our data architecture forward with a focus on usability, performance, strong data governance, and scalability.
+* Mentor other engineers and analysts on data & software best practices, modeling standards, and tooling.
+
+### **What we look for:**
+
+* 4+ years of experience as a Data Engineer or Software Engineer ideally in product-focused, fast-paced environments.
+* Strong proficiency in Python for data wrangling and orchestration logic, and comfortable navigating Python application codebases.
+* Strong proficiency in SQL for data transformation, utilizing transformations tool such as DBT to create reusable data models.
+* Strong experience with designing dimensional models and defining clear source-of-truth metrics.
+* Experience in creating compelling reporting and data visualization solutions using 3rd dashboarding tools (e.g., Looker, Tableau, Metabase) or custom applications.
+* A self starter, comfort working in fast paced and evolving environments with a bias toward action.
+* Excellent communication skills and experience collaborating closely with product managers and business stakeholders.
+* Strong interpersonal skills, with the ability to build relationships and trust across functions and work collaboratively.
+* Strong attention to detail, structured thinking, and experience developing processes to reduce human error.
+
+### **Bonus (Nice to have):**
+
+* Experience working with document processing with unstructured data.
+* Experience working as a product software engineer.
+* Experience working in the legal domain.
+
+#LI-Hybrid
+
+**Benefits & Perks:**
+
+As part of our total rewards package, we offer attractive benefits and perks to our employees, including:
+
+* Choice of medical, dental, and vision insurance plans for you and your family.
+* Additional insurance coverage options for life, accident, or critical illness.
+* Flexible paid time off, sick leave, short-term and long-term disability.
+* 10 US observed holidays, and Canadian statutory holidays by province.
+* A home office stipend.
+* 401(k) for US-based employees and RRSP for Canada-based employees.
+* Paid parental leave.
+* A local in-person meet-up program.
+* Hubs in San Francisco and Toronto.
+
+*(Please note the above benefits & perks are for full-time employees)*
+
+***Notice to Candidates:***
+
+*To ensure fairness and proper consideration, we do not accept resumes or expressions of interest via email or social media messages. If you’re interested in a role, please submit your application directly through our* *careers page**.*
+
+*Please note that EvenUp may use AI notetakers and other recording devices in the recruiting process. If you interview with us, with your consent, we may record your conversations and summarize them into notes for internal use. Recording is optional, and declining will not affect your candidacy.*
+
+*EvenUp is an equal opportunity employer. We are committed to diversity and inclusion in our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.*
+
+Compensation Range: $150,984 - $235,750"
+f3b69e5967091d88,"Software Engineer I, Backend (Edge Traffic)",Affirm,"Toronto, ON, Canada",1,"CAD 101,000 - 151,000 /yearly",2026-12-08,"[""indeed""]",https://ca.indeed.com/viewjob?jk=a66440c833c39388,https://grnh.se/z27uq34z3us,66,"Free scorer: your resume shows 4 of 9 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Kubernetes"", ""Terraform"", ""Networking""]",new,2026-12-08T02:50:46+00:00,2026-12-08T02:51:11+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,junior,in-a66440c833c39388,indeed,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
+
+The Edge Traffic team owns the front door to Affirm, ensuring that users, partners, and the public endpoints shipped by our engineering teams are safely and reliably accessible across the US, Canada, UK, and EU.  
+  
+Our team is responsible for the CDN and edge layers running on Cloudflare and Fastly, global traffic routing and proxy infrastructure, rate limiting, web application firewalls, and failover capabilities that keep Affirm available when providers or regions experience disruptions. We're actively building a multi-CDN architecture, with exciting challenges in shifting traffic between providers, making production changes safely, and validating resilience ahead of peak events.  
+  
+You'll work alongside senior engineers and technical leads on production infrastructure that other Affirm engineers depend on every day. We value clear technical specifications, thoughtful feedback, blameless postmortems, and an engineering culture that balances reliability with delivery. We also embrace AI-assisted development tools and agentic workflows as part of our everyday engineering practices.
+
+**What You'll Do**
+------------------
+
+* With the support of your team, you will work on tasks that contribute to the team's projects and goals.
+* You will work collaboratively and proactively with your team and stakeholders, bringing them along for your work and helping to create visibility and dialog regarding the risks and trade-offs related to your work.
+* You will strike the right balance of speed and quality in your work, ensuring that we hit our business goals while protecting our systems from downtime.
+* You will contribute to a sense of community on your team by engaging in growth and development activities.
+
+**What We Look For**
+--------------------
+
+* You have previous work or internship experience designing, developing and launching backend systems at scale and are experienced using one of Python or Kotlin.
+* You are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.
+* You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.
+* You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.
+* Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.
+* You have strong verbal and written communication skills that support effective collaboration with our global engineering team.
+* You have experience with CDNs, DNS, TLS, HTTP, or edge networking technologies such as Cloudflare or Fastly, through professional work or a substantial personal project.
+* You have experience using infrastructure as code tools such as Terraform and understand the importance of making production changes safely through staged rollouts, testing, and rollback strategies.
+
+  
+
+Base Pay Grade - J  
+Equity Grade - 4
+
+Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.  
+  
+Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company).
+
+Base pay range per year: CAD $101,000 - $151,000.
+
+Location - Remote Canada . This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan
+
+#LI-Remote
+
+**Remote-first with flexibility built in**  
+Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.
+
+**Benefits designed for you**  
+Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:
+
+* Health coverage at no cost: We cover 100% of premiums for employees and their dependents.
+* Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.
+* Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.
+* Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.
+
+We're committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we're happy to help.
+
+For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.
+
+By clicking ""Submit Application,"" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described."
+df234381821b5c8c,Senior Big Data Engineer - Batch Processing & AI-Native Data Platform,Capgemini Engineering,"Toronto, ON, Canada",0,"CAD 83,951 - 156,310 /yearly",2026-12-07,"[""indeed""]",https://ca.indeed.com/viewjob?jk=a1d4e61fc4901dbc,https://www.capgemini.com/jobs/611267-en_US_SAPBTP/,56,"Free scorer: your resume shows 4 of 15 listed skills (Python, LLM, AWS, Distributed Systems).","[""Java"", ""SQL"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Data Modeling"", ""Machine Learning"", ""MLOps"", ""Kubernetes"", ""CI/CD""]",new,2026-12-08T02:50:43+00:00,2026-12-08T02:51:11+00:00,"[""Python"", ""LLM"", ""AWS"", ""Distributed Systems""]",,senior,in-a1d4e61fc4901dbc,indeed,"At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world’s most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the same.
+
+  
+
+**Location:** Remote in Canada
+
+**About the role you're considering**
+
+  
+
+We are seeking a highly skilled Senior Big Data Engineer to support the development and evolution of large-scale batch processing platforms for one of the world's leading advertising and social media companies, serving 600+ million monthly active users.
+
+In this role, you will design, build, and optimize next-generation data platforms powering advertising systems, analytics, machine learning, recommendation engines, and business intelligence workloads. You will leverage modern AI-assisted development practices, Agentic Engineering workflows, and cloud-native technologies to accelerate platform delivery and operational excellence.
+
+**Your Role**
+
+  
+
+* Architect and optimize large-scale batch data processing platforms and ETL/ELT frameworks supporting analytics, machine learning, and advertising workloads.
+* Build cloud-native data workflows capable of processing billions of events and petabyte-scale datasets.
+* Develop and optimize high-performance Apache Spark and Flink applications for large-scale distributed systems.
+* Troubleshoot production bottlenecks and implement observability, monitoring, and data quality frameworks.
+* Leverage AI-assisted development tools such as Claude Code, GitHub Copilot, and Cursor to improve software delivery and engineering productivity.
+* Apply Agentic Development practices for code generation, testing, refactoring, documentation, and operational automation.
+* Contribute to GenAI-enabled SDLC practices through AI-driven code reviews, testing, documentation generation, and workflow automation.
+* Design and implement AI-native integrations, MCP-enabled services, and APIs supporting agentic workflows and LLM-powered applications.
+* Develop and deploy cloud-native applications on AWS using Infrastructure as Code, CI/CD, Kubernetes, and platform reliability best practices.
+
+**Your skills and experience**
+
+* 8+ years of experience in Software Engineering, Data Engineering, Platform Engineering, or related fields.
+* Bachelor’s degree in computer science, Engineering, Information Technology, or equivalent experience.
+* Strong hands-on expertise in Apache Spark (PySpark/SparkSQL), Apache Flink, distributed computing architectures, and large-scale batch processing systems.
+* Strong experience with relational databases, SQL performance tuning, data modeling, and data warehousing concepts.
+* Strong programming skills in Java and Python.
+* Experience with AWS, Kubernetes, CI/CD pipelines, Infrastructure as Code, and monitoring/observability solutions.
+* Hands-on experience with Claude Code, GitHub Copilot, Cursor, or similar AI-assisted development tools.
+* Experience with LLMs, RAG, AI Agents, Agentic Workflows, MCP, and Prompt Engineering.
+* Good communication and collaboration skills.
+* Preferred Qualifications: Experience supporting large-scale AdTech, recommendation systems, social media, and consumer internet platforms, with expertise in processing billions of events and petabyte-scale datasets, as well as exposure to MLOps, feature stores, AI/ML infrastructure, developer productivity tools, and AI agent, copilot, and GenAI adoption initiatives.
+
+The base compensation range for this role in the posted location is: $83,951- $156,310/year
+
+Capgemini provides compensation range information in accordance with applicable national, state, provincial, and local pay transparency laws. The base compensation range listed for this position reflects the minimum and maximum target compensation Capgemini, in good faith, believes it may pay for the role at the time of this posting. This range may be subject to change as permitted by law.
+
+The actual compensation offered to any candidate may fall outside of the posted range and will be determined based on multiple factors legally permitted in the applicable jurisdiction.
+
+These may include, but are not limited to: Geographic location, Education and qualifications, Certifications and licenses, Relevant experience and skills, Seniority and performance, Market and business consideration, Internal pay equity.
+
+It is not typical for candidates to be hired at or near the top of the posted compensation range.
+
+In addition to base salary, this role may be eligible for additional compensation such as variable incentives, bonuses, or commissions, depending on the position and applicable laws.
+
+Capgemini offers a comprehensive, non-negotiable benefits package to all regular, full-time employees. In the U.S. and Canada, available benefits are determined by local policy and eligibility and may include:
+
+* Paid time off based on employee grade (A-F), defined by policy: Vacation: 12-25 days, depending on grade, Company paid holidays, Personal Days, Sick Leave
+
+* Medical, dental, and vision coverage (or provincial healthcare coordination in Canada)
+
+* Retirement savings plans (e.g., 401(k) in the U.S., RRSP in Canada)
+
+* Life and disability insurance
+
+* Employee assistance programs
+
+* Other benefits as provided by local policy and eligibility
+
+Important Notice: Compensation (including bonuses, commissions, or other forms of incentive pay) is not considered earned, vested, or payable until it becomes due under the terms of applicable plans or agreements and is subject to Capgemini’s discretion, consistent with applicable laws. The Company reserves the right to amend or withdraw compensation programs at any time, within the limits of applicable legislation.
+
+Disclaimers
+
+Capgemini is an Equal Opportunity Employer encouraging inclusion in the workplace. Capgemini also participates in the Partnership Accreditation in Indigenous Relations (PAIR) program which supports meaningful engagement with Indigenous communities across Canada by promoting fairness, accessibility, inclusion and respect. We value the rich cultural heritage and contributions of Indigenous Peoples and actively work to create a welcoming and respectful environment. All qualified applicants will receive consideration for employment without regard to race, national origin, gender identity/expression, age, religion, disability, sexual orientation, genetics, veteran status, marital status or any other characteristic protected by law.
+
+This is a general description of the Duties, Responsibilities and Qualifications required for this position. Physical, mental, sensory or environmental demands may be referenced in an attempt to communicate the manner in which this position traditionally is performed. Whenever necessary to provide individuals with disabilities an equal employment opportunity, Capgemini will consider reasonable accommodations that might involve varying job requirements and/or changing the way this job is performed, provided that such accommodation does not pose an undue hardship. Capgemini is committed to providing reasonable accommodation during our recruitment process. If you need assistance or accommodation, please reach out to your recruiting contact.
+
+Please be aware that Capgemini may capture your image (video or screenshot) during the interview process and that image may be used for verification, including during the hiring and onboarding process.
+
+Click the following link for more information on your rights as an Applicant in the United States. http://www.capgemini.com/resources/equal-employment-opportunity-is-the-law
+
+Capgemini is a global business and technology transformation partner, helping organizations to accelerate their dual transition to a digital and sustainable world, while creating tangible impact for enterprises and society. It is a responsible and diverse group of 340,000 team members in more than 50 countries. With its strong over 55-year heritage, Capgemini is trusted by its clients to unlock the value of technology to address the entire breadth of their business needs. It delivers end-to-end services and solutions leveraging strengths from strategy and design to engineering, all fueled by its market leading capabilities in AI, generative AI, cloud and data, combined with its deep industry expertise and partner ecosystem."
+d6182748ec84d11d,Senior Data & Analytics Platform Engineer,Waste Solutions Canada,"London, ON, Canada",1,"CAD 110,000 - 130,000 /yearly",2026-12-08,"[""indeed""]",https://ca.indeed.com/viewjob?jk=f00c24e11864a3f2,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=38cbb708-0ab7-441d-b4a6-32a4800bf98c&ccId=19000101_000001&jobId=601168&source=IN&lang=en_CA,56,"Free scorer: your resume shows 3 of 11 listed skills (Python, Docker, Linux).","[""SQL"", ""Snowflake"", ""dbt"", ""Machine Learning"", ""Azure"", ""Kubernetes"", ""CI/CD"", ""Security""]",new,2026-12-08T02:50:40+00:00,2026-12-08T02:51:12+00:00,"[""Python"", ""Docker"", ""Linux""]",,senior,in-f00c24e11864a3f2,indeed,"**Senior Data & Analytics Platform Engineer**
+
+*Anywhere in Ontario | Remote*
+
+**Are you the engineer who keeps a data platform dependable, secure and fast?**
+
+If you love running a live data platform and making it better every week, we’d like to talk to you. You don’t need a waste or recycling background: we’ll teach you our business. What we can’t teach is calm judgement, a habit of building things that last, and clear communication.
+
+**About Waste Solutions Canada**
+
+We’re one of Canada’s largest independent waste and recycling management companies, and a leader in smart waste technology from coast to coast. We’ve been named to the Globe and Mail’s list of Canada’s Fastest Growing Companies six years in a row, we’ve been Great Place to Work® certified for five consecutive years, and in 2025 we were recognized as one of the Best Workplaces for Mental Wellness and Inclusion in Canada.
+
+**The Role**
+
+You’ll join our Technology team, reporting to the Manager, Data & Analytics Platform Engineering & Operations. You’ll own the reliability, security and cost of our production data platform (Snowflake, Airbyte, dbt and Azure) and be its technical lead. You’ll work with data, software, IT and Finance colleagues, plus vendor support teams. Our tools include Snowflake, Airbyte, dbt, Azure DevOps, Python, Streamlit and Claude Code. Success means a platform the whole company can count on every day.
+
+**What You’ll Do**
+
+* Administer and secure Snowflake, from access control (including row access and masking policies) and user access reviews to cost and performance, with configuration kept as code.
+* Run our self-hosted Airbyte and build custom connectors where needed.
+* Lead our dbt project design and set standards for code review and testing.
+* Run end-to-end orchestration, CI/CD and monitoring, from ingestion to report refresh, across development, test and production.
+* Lead incident response, post-incident reviews and runbooks.
+* Write automated tests for platform tools, and run regular checks that keep access and objects clean and secure.
+* Build and govern Snowflake apps (including apps that let business users maintain data), semantic views, AI agents, AI document extraction and machine learning models.
+* Lead design reviews and set technical standards, back up the Manager on operations, and help the team use Claude Code well.
+* Back up the Manager on our internal reporting site, analyst self-serve tools, reference data and the onboarding of acquired companies’ data.
+
+**Who You Are**
+
+You might come from data engineering, analytics engineering or data platform work, in fields like financial services, software, retail or healthcare. You’re likely a good fit if you:
+
+* Stay calm under pressure and know when to escalate.
+* Make sound technical decisions on your own.
+* Choose long-term maintainability over quick fixes.
+* Explain trade-offs clearly to technical and non-technical people.
+* Treat confidential data and credentials with care and discretion.
+
+**What You’ll Need**
+
+* 6+ years in data engineering or data platform engineering, including 3+ as senior or lead on a production platform.
+* 3+ years each of production Snowflake administration, dbt and Python, plus expert SQL.
+* 2+ years running Airbyte in production, including custom connectors, plus pipeline orchestration and CI/CD experience.
+* Working knowledge of Docker, Kubernetes basics and Linux for self-hosted tools.
+* Daily use of Claude Code or a similar AI coding agent, with good judgement about checking its output.
+* Occasional out-of-hours work for platform incidents or planned maintenance.
+
+**Nice to Have (but not required)**
+
+* Snowflake masking and row access policies, semantic views, Snowflake App Runtime or Streamlit in Snowflake, AI agents or ML.
+* Azure experience (Key Vault, managed identities, virtual machines, Static Web Apps).
+* Experience with financial data.
+* SnowPro Advanced, dbt Certified Developer or Azure Data Engineer Associate certification.
+* A degree or diploma in computer science or a related field.
+
+**How We’ll Set You Up for Success**
+
+You’ll follow an onboarding plan to get up to speed, with support from an experienced team that’s happy to help you learn.
+
+**What We Offer**
+
+* $110k to $130k salary with company bonus
+* Fully remote work from anywhere in Canada
+* Group benefits plan and RRSP matching
+* Practical benefits like a day off for your birthday, a wellness benefit, paid volunteer hours, and company events
+* A supportive team and a culture that’s been recognized year after year
+
+**Position Type:** Existing vacancy
+
+*We use AI tools to enhance our recruitment process, helping us identify qualified candidates efficiently and fairly. Every application is reviewed by our hiring team to ensure equitable, people-focused decisions.*
+
+*Waste Solutions Canada is an equal opportunity employer and will make accommodations available to applicants with disabilities upon request and throughout the entire recruitment process. Please reach out to HR@waste.solutions to inquire about accommodations.*"
+062b4f0e8cd71861,Associate Data Engineer – Healthcare & AI,Tido Inc.,"Remote, Canada",1,CAD 38 - 50 /hourly,2026-12-07,"[""indeed""]",https://ca.indeed.com/viewjob?jk=8c65bbf0d12fb757,,68,"Free scorer: your resume shows 5 of 10 listed skills (Python, REST, Docker, Git).","[""Java"", ""JavaScript"", ""C#"", ""SQL"", ""ETL""]",new,2026-12-08T02:50:40+00:00,2026-12-08T02:51:12+00:00,"[""Python"", ""REST"", ""Docker"", ""Git"", ""Linux""]",,junior,in-8c65bbf0d12fb757,indeed,"**Early Career / New Graduates Welcome**
+
+About the opportunity
+
+How do hospitals exchange millions of pieces of clinical information reliably? How can disconnected healthcare systems work together? How can AI and automation improve the way healthcare organizations operate?
+
+At Tido, we solve these challenges.
+
+We are a growing healthcare technology company working with hospitals and healthcare organizations across North America to solve complex data, integration and automation challenges.
+
+We are looking for a curious, technically strong individual who enjoys programming, solving complex problems and learning new technologies.
+
+Whether you are a recent computer science graduate or an early-career developer looking to accelerate your career, this is an opportunity to work on meaningful, real-world technology projects alongside experienced healthcare technology professionals.
+
+**Previous healthcare experience is not required. We will teach you the industry.**
+
+What you will do
+
+* Develop and maintain data pipelines, system integrations and data transformation workflows.
+* Write scripts and applications using JavaScript, Python, SQL and other programming languages.
+* Work with APIs, databases and enterprise healthcare systems.
+* Participate in large-scale data migration and integration modernization projects.
+* Investigate complex technical problems, analyze data and develop reliable solutions.
+* Develop automation tools that improve operational efficiency and reduce manual processes.
+* Contribute to AI-enabled solutions and emerging healthcare data technologies as project opportunities arise.
+* Collaborate with experienced developers, technical architects and healthcare technology teams.
+* Test, document and support solutions used in real-world healthcare environments.
+
+What we are looking for
+
+* A degree in Computer Science, Software Engineering, Computer Engineering, Data Science or a related discipline, or equivalent demonstrated technical ability.
+* Strong programming fundamentals and proficiency in at least one programming language.
+* Understanding of databases, SQL and data structures.
+* Strong analytical, logical reasoning and problem-solving skills.
+* Ability to independently investigate unfamiliar technical challenges.
+* Excellent attention to detail and communication skills.
+* Genuine curiosity about technology and a desire to continuously learn.
+
+We welcome recent graduates and candidates with up to three years of professional experience. Co-op placements, internships, academic projects and personal software projects are all valuable.
+
+Nice to have
+
+* Experience with Python, JavaScript, Java or C#.
+* Familiarity with REST APIs, JSON and XML.
+* Exposure to Linux, Docker, Git or cloud technologies.
+* Experience building data pipelines or working with large datasets.
+* Interest in artificial intelligence, automation or healthcare technology.
+
+You do not need to know all these technologies to apply.
+
+Why join Tido?
+
+* Work on meaningful technology projects that support hospitals and healthcare organizations.
+* Learn directly from experienced technology professionals.
+* Gain practical experience across software development, data engineering, healthcare interoperability and automation.
+* Develop expertise in a specialized and evolving technology sector.
+* Work in a growing company where your contributions are visible and your responsibilities can expand as you develop.
+* Build a career with opportunities to grow into senior technical and architecture roles.
+
+\*
+
+Ingénieur de données junior – Technologies de la santé et intelligence artificielle
+
+**Début de carrière | Nouveaux diplômés bienvenus**
+
+À propos de cette opportunité
+
+Comment les hôpitaux peuvent-ils échanger des millions de données cliniques de manière fiable et sécurisée? Comment faire communiquer des systèmes informatiques indépendants? Comment l’intelligence artificielle et l’automatisation peuvent-elles améliorer le fonctionnement des établissements de santé?
+
+Chez Tido, nous relevons ces défis.
+
+Nous sommes une entreprise technologique en pleine croissance qui accompagne les hôpitaux et les organisations de santé partout en Amérique du Nord dans la résolution de défis complexes liés aux données, à l’intégration des systèmes et à l’automatisation.
+
+Nous recherchons une personne curieuse, dotée de solides compétences techniques, qui aime programmer, résoudre des problèmes complexes et découvrir de nouvelles technologies.
+
+Que vous soyez récemment diplômé en informatique ou en début de carrière dans le développement logiciel, cette opportunité vous permettra de travailler sur des projets technologiques concrets et stimulants, aux côtés de professionnels expérimentés.
+
+**Aucune expérience préalable dans le secteur de la santé n’est requise. Nous vous formerons aux particularités du domaine.**
+
+Vos responsabilités
+
+* Développer et maintenir des pipelines de données, des intégrations de systèmes et des processus de transformation de données.
+* Concevoir des scripts et des applications à l’aide de JavaScript, Python, SQL et d’autres langages de programmation.
+* Travailler avec des API, des bases de données et des systèmes d’information de santé.
+* Participer à des projets d’envergure de migration de données et de modernisation des systèmes d’intégration.
+* Analyser des données, résoudre des problèmes techniques complexes et développer des solutions fiables.
+* Développer des outils d’automatisation visant à améliorer l’efficacité opérationnelle et à réduire les tâches manuelles.
+* Contribuer au développement de solutions utilisant l’intelligence artificielle et les technologies émergentes, selon les projets.
+* Collaborer avec des développeurs expérimentés, des architectes techniques et des équipes informatiques du secteur de la santé.
+* Tester, documenter et assurer le soutien de solutions utilisées dans des environnements hospitaliers réels.
+
+Profil recherché
+
+* Diplôme universitaire en informatique, génie logiciel, génie informatique, science des données ou dans un domaine connexe, ou compétences techniques équivalentes.
+* Solides bases en programmation et maîtrise d’au moins un langage de programmation.
+* Bonne compréhension des bases de données, du langage SQL et des structures de données.
+* Excellentes capacités d’analyse, de raisonnement logique et de résolution de problèmes.
+* Capacité à explorer de manière autonome des problématiques techniques nouvelles.
+* Rigueur, souci du détail et bonnes aptitudes en communication.
+* Curiosité intellectuelle, intérêt marqué pour les technologies et volonté d’apprendre continuellement.
+
+Nous encourageons les candidatures de nouveaux diplômés ainsi que de personnes possédant jusqu’à trois ans d’expérience professionnelle. Les stages, les programmes coopératifs, les projets universitaires et les projets personnels de développement logiciel sont valorisés.
+
+Atouts supplémentaires
+
+* Expérience avec Python, JavaScript, Java ou C#.
+* Connaissance des API REST et des formats JSON et XML.
+* Familiarité avec Linux, Docker, Git ou les technologies infonuagiques (cloud).
+* Expérience dans la création de pipelines de données ou le traitement de grands volumes de données.
+* Intérêt pour l’intelligence artificielle, l’automatisation ou les technologies de la santé.
+
+Il n’est pas nécessaire de maîtriser l’ensemble de ces technologies pour postuler.
+
+Pourquoi rejoindre Tido?
+
+* Participer à des projets technologiques concrets qui contribuent au fonctionnement des hôpitaux et des organisations de santé.
+* Bénéficier d’un accompagnement direct par des professionnels expérimentés.
+* Acquérir une expérience pratique en développement logiciel, en ingénierie des données, en interopérabilité des systèmes de santé et en automatisation.
+* Développer une expertise recherchée dans un secteur technologique spécialisé et en constante évolution.
+* Évoluer au sein d’une entreprise en croissance où vos contributions sont reconnues et où vos responsabilités progressent avec vos compétences.
+* Construire votre carrière avec des perspectives d’évolution vers des postes techniques avancés et d’architecture de solutions.
+
+Pay: $38.00-$50.00 per hour
+
+Expected hours: 35.0 – 40.0 per week
+
+Work Location: Remote"
+c2a9a1564d3fc31f,Python & GCP Developer,Insight Global,"Toronto, Ontario, Canada",0,,2026-12-07,"[""linkedin""]",https://www.linkedin.com/jobs/view/4498628449,,68,"Free scorer: your resume shows 1 of 2 listed skills (Python); there's no job description, so this is a rough guess.","[""GCP""]",new,2026-12-08T02:50:30+00:00,2026-12-08T02:51:12+00:00,"[""Python""]",,mid,li-4498628449,linkedin,
 9e806506ee74ba3b,Data Engineer,KUMARAN SYSTEMS,"Toronto, ON, Canada",0,,2026-12-03,"[""indeed""]",https://ca.indeed.com/viewjob?jk=d7c52fc21643ce45,https://careers.kumaran.com/jobs/Careers/31840000022577453/Data-Engineer?source=CareerSite,49,"Free scorer: your resume shows 2 of 13 listed skills (Python, Git).","[""SQL"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""CI/CD"", ""Agile"", ""Security"", ""Networking""]",new,2026-12-05T21:11:56+00:00,2026-12-05T21:12:12+00:00,"[""Python"", ""Git""]",,mid,in-d7c52fc21643ce45,indeed,"**Job Information**
 -------------------
 
@@ -5867,7 +6317,25 @@ Pay: $100,000.00-$120,000.00 per year
 
 Work Location: Remote"
 878bb776ae671181,Python Developer,MSR Technology Group,"Toronto, Ontario, Canada",0,,2026-11-23,"[""linkedin""]",https://www.linkedin.com/jobs/view/4493794323,,73,"Free scorer: your resume shows 1 of 1 listed skills (Python); there's no job description, so this is a rough guess.",[],new,2026-11-24T00:39:14+00:00,2026-11-24T00:40:28+00:00,"[""Python""]",,mid,li-4493794323,linkedin,
-4c9cba4e97a9166b,Python Developer,TekStaff IT Solutions,"Toronto, Ontario, Canada",0,,2026-11-23,"[""linkedin""]",https://www.linkedin.com/jobs/view/4493909483,,73,"Free scorer: your resume shows 1 of 1 listed skills (Python); there's no job description, so this is a rough guess.",[],new,2026-11-24T00:39:14+00:00,2026-11-24T00:40:28+00:00,"[""Python""]",,mid,li-4493909483,linkedin,
+4c9cba4e97a9166b,Python Developer,TekStaff IT Solutions,"Toronto, Ontario, Canada",0,,2026-11-23,"[""linkedin""]",https://www.linkedin.com/jobs/view/4493909483,,73,"Free scorer: your resume shows 1 of 1 listed skills (Python); there's no job description, so this is a rough guess.",[],new,2026-11-24T00:39:14+00:00,2026-11-24T00:40:28+00:00,"[""Python""]",,mid,li-4493909483,linkedin,"TekStaff's Client has a current vacancy for ""Python Developer
+
+Candidate Requirements/Must Have Skills:
+
+1) 4+ years of experience as a Software Engineer delivering applications through the full software development lifecycle
+
+2) 3+ years of professional Python development experience
+
+3) Strong understanding of software architecture, engineering design patterns, libraries, and technical trade-off analysis
+
+Nice-To-Have Skills:1) Public cloud experience (GCP, Azure, or AWS)
+
+2) Proficiency with Pandas
+
+3) Proficiency with SQL
+
+Strong communication and stakeholder engagement skills.
+
+TekStaff may use artificial intelligence (AI) tools as part of the applicant screening process. However, applications will also be reviewed by a member of our Recruitment team to ensure a fair and thorough assessment."
 f51c0e3679b3a00b,Senior Data Engineer,Ipsos in Canada,"Toronto, Ontario, Canada",0,"CAD 100,000 - 110,000 /yearly",2026-11-20,"[""linkedin""]",https://www.linkedin.com/jobs/view/4492940666,,68,"Free scorer: your resume shows 4 of 8 listed skills (Python, LLM, AWS, Git).","[""SQL"", ""BigQuery"", ""GCP"", ""Serverless""]",new,2026-11-22T20:13:17+00:00,2026-11-22T20:13:48+00:00,"[""Python"", ""LLM"", ""AWS"", ""Git""]",,senior,li-4492940666,linkedin,"**Job Description**
 
 **Title: Senior Data Engineer**
