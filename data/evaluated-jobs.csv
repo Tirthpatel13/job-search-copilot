@@ -1,4 +1,378 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+007054791b11ea1f,Data Engineer,Compass Group,"Toronto, ON, Canada",0,"CAD 100,000 - 120,000 /yearly",2026-12-10,"[""indeed""]",https://ca.indeed.com/viewjob?jk=840321b689119b21,https://recruiting.ultipro.ca/COM5100CGCL/JobBoard/297cbed2-82d8-4cf8-9048-555724b8f66a/OpportunityDetail?opportunityId=97fdde34-5f27-4d9c-8395-635a19ed6d85&postingId=b0322e9e-3616-4800-ade1-97160c885434,58,"Free scorer: your resume shows 4 of 14 listed skills (Python, AWS, Lambda, Docker).","[""SQL"", ""Snowflake"", ""Kafka"", ""Spark"", ""Airflow"", ""ETL"", ""ELT"", ""Kubernetes"", ""CI/CD"", ""Datadog""]",new,2026-12-11T06:28:38+00:00,2026-12-11T06:28:53+00:00,"[""Python"", ""AWS"", ""Lambda"", ""Docker""]",,mid,in-840321b689119b21,indeed,"**THE ROLE**
+
+We are looking for a **Data Engineer** to join our Data Technology team and help build and maintain scalable data pipelines and APIs. You’ll work with a modern technology stack and collaborate closely with internal and external stakeholders, Data Scientists, and Analytic Engineers to deliver reliable, scalable data solutions.
+
+**WHAT YOU'LL DO**
+
+* Design, build, and maintain scalable ETL/ELT data pipelines using Python, SQL, Airflow, Spark that hosted in AWS environment.
+
+* Build and maintain Airflow DAGs, ensuring pipeline reliability and performance.
+
+* Develop and maintain data APIs and integrations across a variety of data sources.
+
+* Work with EMR, Iceberg, and Snowflake to support modern data processing and analytics.
+
+* Ensure data quality, observability, and monitoring across pipelines using tools such as Secoda.
+
+* Implement data quality checks and monitoring to identify and resolve data issues proactively.
+
+* Prototype and evaluate new technologies that unlock innovative data-driven consumer experiences.
+
+* Support stakeholders with data-related technical issues and needs.
+
+* Experience with Docker, Kubernetes, Spark, Snowflake, CI/CD a bonus
+
+  
+
+**WHAT YOU'LL BRING**
+
+* **3–5 years of experience in Data Engineering or a similar role.**
+
+* Strong programming skills in **Python and SQL**.
+
+* Hands-on experience with **AWS, Lambda, Airflow, and Spark**.
+
+* Experience with **Iceberg, EMR, and Snowflake** is preferred.
+
+* Strong understanding of data pipelines, data quality, monitoring, and scalable data architectures.
+
+* Bachelor's degree or equivalent experience in **Computer Science, Computer Engineering, Information Systems**, or a related field.
+
+* Strong communication skills, a collaborative mindset, and a willingness to learn.
+
+  
+
+**GOOD TO HAVE**
+
+* **Experience with** Docker and Kubernetes**.**
+
+* **Experience with** real-time/streaming technologies**, such as Kafka, Kinesis**
+
+* **Experience with** data observability and quality tools**, such as Secoda, Data Dog.**
+
+* **Experience with** CI/CD **and modern software development practices.**
+
+  
+
+ROLE DETAILS:
+
+* Full Time Permanent
+* 4 in Office Days a Week
+* Salary: 100,000.00 - 120,000.00
+* Perks: Bonus, Benefits as of Day 1, 4 weeks of vacation, RRSP Match and more!
+* Location: 1 Prologis Blvd, Mississauga / 72 Fraser Avenue, Toronto"
+e6acea6a7f573cc5,Senior Data Engineer,Samsara,"Kitchener, ON, Canada",1,"CAD 110,500 - 130,000 /yearly",2026-12-10,"[""indeed""]",https://ca.indeed.com/viewjob?jk=4f670f32bd496c30,https://grnh.se/ior747111us,56,"Free scorer: your resume shows 4 of 15 listed skills (Python, REST, AWS, Git).","[""SQL"", ""Databricks"", ""Spark"", ""PySpark"", ""Airflow"", ""Dagster"", ""Prefect"", ""ETL"", ""Statistics"", ""Azure"", ""GCP""]",new,2026-12-11T06:28:34+00:00,2026-12-11T06:28:53+00:00,"[""Python"", ""REST"", ""AWS"", ""Git""]",,senior,in-4f670f32bd496c30,indeed,"**Who we are**
+
+Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.
+
+Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term.
+
+**About the role:**
+
+Samsara is seeking a Senior Data Engineer to join our Data team, comprising both Data Scientists, Data Analysts, and Data Engineers. Our team is at the forefront of enhancing data analysis efficiency and effectiveness. Our data engineers develop and maintain data pipelines integral to our analytics data model.
+
+As a Senior Data Engineer, your primary responsibility will be designing and maintaining data pipelines, primarily utilizing SparkSQL and Pyspark, within our central data lake. These pipelines are crucial for ingesting and transforming source data from our IOT devices and software products into our core data model, facilitating statistical analysis, model training, and dashboard creation.
+
+This is a remote position open to candidates residing in Canada except in the Toronto, Vancouver, Calgary, Edmonton, and Montreal metro areas. Relocation assistance will not be provided for this role.
+
+**You should apply if:**
+
+* **You want to impact the industries that run our world:** The software, firmware, and hardware you build will result in real-world impact – helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely.
+* **You are a life-long learner:** We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go.
+* **You believe customers are more than a number:** Samsara engineers enjoy a rare closeness to the end user and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes.
+* **You are a team player:** Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win – together.
+
+**In this role, you will:**
+
+* Build and maintain highly reliable computed tables, incorporating data from various sources, including unstructured data like video and audio, Samsara sensor & product data, and customer metadata.
+* Access, manipulate, and integrate external datasets with internal data.
+* Deliver high-quality data with strong uptime and reliability requirements, including customer-facing data sets.
+* Collaborate closely with cross-functional teams such as Data Science & Analytics, AI/ML, and other Data Engineers to ensure high-quality data for diverse purposes from causal inference, model training, and dashboarding.
+* Champion, role model, and embed Samsara's cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset, Be Inclusive, Win as a Team) as we scale globally and across new offices.
+
+**Minimum requirements for the role:**
+
+* BA / MS degree in Computer Science, Statistics, or a related discipline.
+* 4+ years experience in a data engineering-focused role.
+* Demonstrated experience in designing data models at scale.
+* Proficiency in building ETL pipelines to handle large volumes of data.
+* Experience with Spark-based data platforms.
+* Strong command of at least one data orchestration tool (e.g Airflow, Dagster, or Prefect).
+* Expertise in SQL, Python, and working with REST APIs.
+* Familiarity with software engineering fundamentals and reading backend development code.
+* Experience with version control systems such as Git/GitHub.
+
+**An ideal candidate also has:**
+
+* Familiarity with time series data and late-arriving data.
+* Knowledge of Databricks, Delta Lakes, and Dagster.
+* Previous experience working in a public cloud (e.g AWS, GCP, Azure).
+* Exposure working on a data model for a product's first-party data.
+* Exposure to complex data, including ML outputs and/or client-side signals.
+
+**Total Rewards**
+
+At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why our rewards are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time.
+
+Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you're ready to build for the long term and own the outcome, your journey starts here.
+
+**Flexible Working**
+
+At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual's ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable.
+
+**Belonging at Samsara**
+
+At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact.
+
+**Accommodations**
+
+Samsara is an inclusive work environment, and we are committed to ensuring equal opportunity in employment for qualified persons with disabilities. Please email accessibleinterviewing@samsara.com or click here if you require any reasonable accommodations throughout the recruiting process.
+
+**Our Commitment to Authenticity**
+
+We use Tofu, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara's Candidate Privacy Notice for more information.
+
+**Fraudulent Employment Offers**
+
+Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here."
+a14be41510e98ae6,Data Engineer,Synpulse,"Toronto, Ontario, Canada",0,,2026-12-10,"[""linkedin""]",https://www.linkedin.com/jobs/view/4501056089,,57,"Free scorer: your resume shows 8 of 28 listed skills (Python, PostgreSQL, LLM, AWS).","[""Java"", ""Scala"", ""SQL"", ""MySQL"", ""DynamoDB"", ""Snowflake"", ""Databricks"", ""Spark"", ""PySpark"", ""Airflow"", ""ETL"", ""ELT"", ""Data Modeling"", ""Azure"", ""GCP"", ""Kubernetes"", ""Terraform"", ""CI/CD"", ""Jenkins"", ""CloudFormation""]",new,2026-12-11T06:28:22+00:00,2026-12-11T06:28:53+00:00,"[""Python"", ""PostgreSQL"", ""LLM"", ""AWS"", ""Lambda"", ""S3""]",,mid,li-4501056089,linkedin,"**Job Description**
+**Your Growth Unleashed
+  
+  
+Where your journey begins and your potential shines**
+At Synpulse, we don’t just consult – we transform. As a leading global management and technology consultancy with Swiss roots, we empower financial institutions to navigate change and seize new opportunities. Since 1996, we've been shaping the future of financial services by delivering cutting-edge expertise in strategy, operations, and technology to banks and insurers worldwide.
+  
+  
+What sets us apart is our people. At Synpulse, we cultivate a collaborative, high-impact culture where initiative and creativity are valued. With 21 offices across Europe, the Americas, and Asia-Pacific, we bring together diverse perspectives and talents. We believe innovation thrives where everyone feels they belong and can contribute.
+  
+  
+Our core values –
+**Embrace, Drive, Achieve**
+– shape how we work and evolve. We don’t just offer jobs – we offer the chance to develop, make an impact, and be part of a team that’s redefining the future of financial services.
+  
+  
+Are you excited about transforming the way we bank by using the latest technology? We are too!
+  
+  
+**Note: The selection process will involve in-person interviews.**
+As a Data Engineer, you’ll play a pivotal role in designing, building, and optimizing data pipelines and infrastructure for our financial services clients. You’ll work closely with consultants and client stakeholders to enable scalable, secure, and high-performance data solutions that power strategic decision-making, while thriving in a dynamic, multi-project environment where initiative and ownership are key.
+  
+  
+**Job Requirements**
+About You:
+  
+  
+
+* 5+ years of professional experience in data engineering, with a strong focus on designing, developing, and optimizing scalable data pipelines, ETL/ELT workflows, and data integration solutions.
+* Proficiency in SQL and Python; knowledge of Spark, PySpark, Scala, or Java is a strong asset.
+* Hands-on experience with cloud platforms (AWS, Azure, or GCP) and cloud-native data tools (e.g., Snowflake, Databricks, Airflow, AWS Glue, EMR, AWS Lambda).
+* Experience working with ML Models, LLM frameworks and deploying GenAI pipelines (prompt chains, embeddings etc.)
+* Experience with containerization (Docker) and orchestration (Kubernetes) in cloud environments.
+* Familiarity with data mesh architecture principles and decentralized data ownership models.
+* Experience with relational and NoSQL databases (PostgreSQL, Sybase, MySQL, DynamoDB) and storage/integration systems (S3, SFTP).
+* Experience with scheduling and orchestration tools (CRON, Apache Airflow, AWS Step Functions).
+* Strong understanding of data modeling, warehousing concepts, and real-time processing architectures.
+* Experience with version control (Git/Bitbucket) and CI/CD practices using tools such as Jenkins; familiarity with Infrastructure as Code solutions like Terraform and CloudFormation.
+* Knowledge of observability, monitoring, and data lineage frameworks to ensure pipeline transparency.
+* Experience in financial services data domains (risk, compliance, trading, wealth/asset management, customer analytics).
+* Excellent communication skills and ability to work with both technical and non-technical stakeholders.
+
+**Job Responsibilities**
+About the job:
+  
+  
+
+* Develop ETL/ELT workflows to enable seamless extraction, transformation, and loading of data from diverse sources into warehouses, data lakes, and client-facing applications.
+* Contribute to full-stack platform projects and infrastructure initiatives, adapting to new technologies and platforms as needed to deliver comprehensive solutions that meet diverse client requirements across consulting engagements.
+* Build and maintain data assets and models to support analytics, reporting, visualization and operational use cases.
+* Architect and implement data mesh patterns to enable domain-oriented data ownership.
+* Collaborate with business teams, consultants, and analysts to gather and understand requirements, ensuring alignment with client objectives and data needs.
+* Implement observability, monitoring, lineage, and compliance best practices for transparency and regulatory alignment.
+* Contribute to migration projects from legacy platforms to modern data ecosystems (e.g., Snowflake, AWS).
+* Build and maintain CI/CD pipelines for data applications, ensuring automated testing, deployment, and rollback capabilities in containerized environments.
+* Collaborate with QA and Support teams to troubleshoot and resolve production issues, ensuring data quality and stability.
+* Participate in client workshops, solution design sessions, and the preparation of technical documentation.
+
+**Job Benefits**
+Why us:
+  
+  
+
+* Global transformation company with expertise in the financial space and the latest technologies
+* A comprehensive onboarding program that offers you time and resources to broaden your skillset and orientate yourself to Synpulse’s values and methods
+* Continual and comprehensive learning and development through our Global Academy Program
+* Internal and external events to drive our DE&I mission “Free To Be Me”
+* Opportunities to transfer between practices and to our locations across the world
+* Hybrid working environment
+
+Alongside a competitive salary, you'll get lots of other great benefits too:
+  
+  
+
+* 20 days annual leave plus public holidays
+* Contribution to retirement account
+* Health and Life insurance coverage from day 1
+* Employee Assistance Program with with 24/7 mental health support
+* Extensive Perks Program
+
+**Your Documents To Start The Process**
+
+* Resume
+
+The salary range in Toronto for this role is $70,000 - $120,000
+  
+  
+Do you approach your tasks with commitment and enjoyment and are you convinced that teamwork achieves better results than working alone? Are you proactive and willing to go the extra mile for your clients? Are you motivated not only to design solutions but also to implement them? As a flexible and goal-oriented person, you will quickly assume entrepreneurial responsibility with us.
+  
+  
+Do you appreciate the spirit of a growing international company with Swiss roots and a strong corporate culture?
+  
+  
+Then we look forward to receiving your online application at Synpulse Careers."
+9e2f616e3de85602,Senior Software Engineer - Data Platform,Samsara,"Kitchener, ON, Canada",1,"CAD 126,225 - 148,500 /yearly",2026-12-10,"[""indeed""]",https://ca.indeed.com/viewjob?jk=694cbce69f93a7d2,https://grnh.se/qk0f55og1us,56,"Free scorer: your resume shows 6 of 22 listed skills (Python, AWS, Lambda, S3).","[""Java"", ""Go"", ""Scala"", ""SQL"", ""DynamoDB"", ""Databricks"", ""SQS"", ""Spark"", ""Airflow"", ""Dagster"", ""Prefect"", ""ETL"", ""Kubernetes"", ""Terraform"", ""CloudFormation"", ""Security""]",new,2026-12-11T06:28:22+00:00,2026-12-11T06:28:54+00:00,"[""Python"", ""AWS"", ""Lambda"", ""S3"", ""Docker"", ""Distributed Systems""]",,senior,in-694cbce69f93a7d2,indeed,"**Who we are**
+
+Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.
+
+Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term.
+
+**About the role:**
+
+Samsara is looking for a **Software Engineer to join our Data Platform team**, which owns and develops the core analytical platform across Samsara. This team builds and maintains the infrastructure that powers Samsara's data lake, distributed compute platform, and the systems that move data from our production data stores into our lakehouse.
+
+As a Software Engineer on Data Platform, you will design, build, and operate reliable, scalable, and secure infrastructure for ingesting, processing, cataloging, and accessing petabytes of data. You will work on the foundational systems that enable engineers, data scientists, analysts, and product teams across Samsara to build customer-facing features, train models, develop operational insights, and support the company's long-term AI and analytics roadmap.
+
+This is a specialized software engineering role focused on data infrastructure. You will work on systems such as Spark and Databricks infrastructure, Delta Lake on S3, data replication from primary data stores such as RDS and DynamoDB, orchestration and metadata services, internal data libraries, and infrastructure tooling across the big data ecosystem.
+
+This role is not an analytics or business data engineering role. If your experience is primarily focused on SQL modeling, BI dashboards, ETL tools, or building business-facing data marts, this role is likely not the right fit. The ideal candidate is a software engineer with deep experience building and operating production data platforms, distributed systems, or large-scale ingestion infrastructure.
+
+**This is a remote position open to candidates residing in Canada except in the Toronto, Vancouver, Calgary, Edmonton, and Montreal metro areas. Relocation assistance will not be provided for this role.**
+
+**You should apply if:**
+
+* **You want to impact the industries that run our world:** The software, firmware, and hardware you build will result in real-world impact – helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely.
+* **You are a life-long learner:** We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go.
+* **You believe customers are more than a number:** Samsara engineers enjoy a rare closeness to the end user and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes.
+* **You are a team player:** Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win – together.
+
+#### **In this role, you will:**
+
+* Design, build, and operate high-scale data ingestion and replication systems from Samsara's primary production data stores, including RDS, DynamoDB, internal APIs, and event-driven systems, into our data lakehouse.
+* Build and maintain reliable, scalable, and modern data platform infrastructure capable of handling petabytes of data across Samsara's analytics, AI, product, and operational use cases.
+* Improve the reliability, observability, scalability, security, and developer experience of Samsara's Spark and Databricks-based data processing platform.
+* Develop internal libraries, APIs, frameworks, and tooling in languages such as Go and Python to help teams across Samsara move, process, discover, and access data safely and efficiently.
+* Work on foundational data lake and lakehouse technologies, including Delta Lake on S3, data catalogs, metadata services, orchestration systems, and platform automation.
+* Collaborate closely with infrastructure, product engineering, data science, analytics, security, and data engineering teams to understand platform needs and deliver durable, scalable solutions.
+* Stay connected to modern data platform technologies and help shape Samsara's long-term data infrastructure roadmap, including support for AI, privacy, security, global scale, and customer-facing data products.
+* Champion, role model, and embed Samsara's cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset, Be Inclusive, Win as a Team) as we scale globally and across new offices
+
+**Minimum requirements for the role:**
+
+* 4+ years of professional software engineering experience in production environments.
+* 4+ years of experience building or maintaining large-scale production data infrastructure, data platforms, distributed systems, or data lake systems.
+* Strong experience with Apache Spark or similar distributed data processing systems.
+* Experience operating production infrastructure in AWS, including services such as S3, RDS, DynamoDB, SQS, Kinesis, Lambda, or similar.
+* Experience designing, building, and operating reliable systems with strong ownership of scalability, observability, security, and operational excellence.
+* Proficiency in at least one production programming language such as Go, Python, Scala, or Java.
+* Ability to collaborate effectively with cross-functional partners, including software engineers, data scientists, analysts, security teams, and product stakeholders.
+
+**An ideal candidate also has:**
+
+* Experience with Databricks, Delta Lake, or similar lakehouse technologies such as Iceberg or Hudi.
+* Experience building data replication or ingestion systems from OLTP data stores into a data lake or lakehouse.
+* Experience with Infrastructure-as-Code tools such as Terraform or CloudFormation.
+* Familiarity with data catalogs, metadata systems, and data discovery tools such as Unity Catalog, Hive Metastore, DataHub, or Amundsen.
+* Experience with orchestration systems such as Airflow, Dagster, or Prefect.
+* Experience with streaming data, event-driven architectures, or systems that handle late-arriving or mutable data.
+* Familiarity with containerization or orchestration technologies such as Docker, Kubernetes, ECS, or Fargate.
+* Experience building internal platforms, libraries, or developer tooling used by other engineering teams.
+* Experience contributing to data infrastructure roadmaps, evaluating new technologies, and driving improvements that create leverage for internal and external customers.
+
+**Total Rewards**
+
+At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why our rewards are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time.
+
+Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you're ready to build for the long term and own the outcome, your journey starts here.
+
+**Flexible Working**
+
+At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual's ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable.
+
+**Belonging at Samsara**
+
+At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact.
+
+**Accommodations**
+
+Samsara is an inclusive work environment, and we are committed to ensuring equal opportunity in employment for qualified persons with disabilities. Please email accessibleinterviewing@samsara.com or click here if you require any reasonable accommodations throughout the recruiting process.
+
+**Our Commitment to Authenticity**
+
+We use Tofu, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara's Candidate Privacy Notice for more information.
+
+**Fraudulent Employment Offers**
+
+Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our blog post here."
+6ff79d58b5d0b4ee,Python Developer,ScreenTal,"Toronto, Ontario, Canada",0,,2026-12-10,"[""linkedin""]",https://www.linkedin.com/jobs/view/4500851393,,73,"Free scorer: your resume shows 1 of 1 listed skills (Python); there's no job description, so this is a rough guess.",[],new,2026-12-11T06:27:50+00:00,2026-12-11T06:28:54+00:00,"[""Python""]",,mid,li-4500851393,linkedin,
+0408a077ac9a5f63,Python and Talend ETL Developer,Tekshapers,"Toronto, Ontario, Canada",0,,2026-12-10,"[""linkedin""]",https://www.linkedin.com/jobs/view/4498773774,,65,"Free scorer: your resume shows 5 of 12 listed skills (Python, REST, PostgreSQL, Git).","[""SQL"", ""SQL Server"", ""Oracle"", ""ETL"", ""ELT"", ""CI/CD"", ""Security""]",new,2026-12-11T06:27:50+00:00,2026-12-11T06:28:54+00:00,"[""Python"", ""REST"", ""PostgreSQL"", ""Git"", ""Linux""]",,mid,li-4498773774,linkedin,"Python & Talend ETL Developer
+
+Location: Toronto,ON
+
+Job Description:
+
+Core Skills
+
+Strong hands-on Python development for data processing, automation, scripting, and APIs
+
+Strong hands-on Talend Data Integration / Talend Open Studio
+
+Advanced SQL, including complex queries, stored procedures, and performance optimization
+
+ETL/ELT, data mapping, transformation, migration, data quality, and reconciliation
+
+Experience with Oracle, SQL Server, or PostgreSQL
+
+Batch processing and file-based integrations
+
+REST APIs, JSON, XML, CSV, SFTP
+
+Linux/Unix, Git, CI/CD and production deployments
+
+Production troubleshooting, RCA, and SLA-driven support
+
+Key Responsibilities
+
+Develop and maintain Python applications, scripts, automation, and data-processing solutions.
+
+Design and support Talend ETL/ELT jobs and data pipelines.
+
+Handle large-volume data integration and migration using SQL and relational databases.
+
+Develop batch, API, SFTP, and file-based integrations across banking systems.
+
+Perform data validation, reconciliation, exception handling, and performance tuning.
+
+Troubleshoot critical production batch/interface failures and perform root-cause analysis.
+
+Coordinate with application, database, infrastructure, business, and data teams.
+
+Follow banking requirements for security, auditability, change management, and production releases.
+
+Must-have screening criteria
+
+For sourcing, I would prioritize these 6 areas:
+
+Python: Strong hands-on coding, not just basic scripting
+
+Talend: Actual ETL job development experience
+
+SQL: Complex queries, stored procedures, optimization
+
+ETL/Data Integration: Mapping, transformation, quality, reconciliation
+
+Integration: REST APIs + JSON/XML/CSV + SFTP/file processing
+
+Production Support: Linux/Unix, Git/CI-CD, troubleshooting and RCA"
 44035df8fcec37f4,Data Engineer,Tarion,"Toronto, ON, Canada",0,"CAD 75,910 - 115,380 /yearly",2026-12-09,"[""indeed""]",https://ca.indeed.com/viewjob?jk=a088dabce4186260,https://tarion.breezy.hr/p/e8d701b64ab5-data-engineer?source=indeed,50,"Free scorer: your resume shows 2 of 12 listed skills (Python, Git).","[""SQL"", ""SQL Server"", ""PySpark"", ""ETL"", ""ELT"", ""Data Warehouse"", ""Power BI"", ""Azure"", ""CI/CD"", ""Security""]",new,2026-12-10T03:59:09+00:00,2026-12-10T03:59:24+00:00,"[""Python"", ""Git""]",,mid,in-a088dabce4186260,indeed,"**Data Engineer, DE112726**
 
 **Department:** Information Systems
@@ -26852,9 +27226,23 @@ As a Data Engineer, you will help drive the direction of our Enterprise Data War
 * Familiarity with data visualization tools (e.g. Tableau)
 * Experience with managing data lakes with open-source file formats (e.g. Iceberg)
 
-The base pay range for this position is $125,000-$170,000/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience.
+*The base salary range for this position is $125,000 CAD - $170,000 CAD per year, in addition to a comprehensive range of health, financial and other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience.*
 
-Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.
+**Why Join Movable Ink?**
+
+One of the best things about working at Movable Ink is our amazing company culture, built on our values of curiosity, empathy and grit. We are very proud to say we've been named one of Inc. Magazine's Best Workplaces (2019–2026) and Built In's ""Best Places to Work"" (2019–2026), plus many more award recognitions. We offer:
+
+* 🚀 Meaningful work with real visibility - you'll see your impact in the products used by some of the world's most recognized brands across retail, travel, finance, and more
+* 💰 Competitive compensation with a profit sharing program and regular performance review cycles to support your growth
+* 🌎 Flexible work model -  remote and hybrid options globally, with offices in NYC, Toronto, and London and collaboration hubs in Munich, Waltham, and San Jose
+* 🌴 Generous PTO + sick days for providing you the time to recharge
+* 🌈 Multiple Employee Resource Groups to enrich diversity, learning and connection
+* 🍎 Comprehensive benefits including medical, dental, and vision coverage
+* 🍼 Robust parental leave program including top-up programs, family and fertility support via Carrot, Milk Stork travel program, and wellness & mother's rooms in our offices
+
+*Benefits and perks may vary based on location and local regulations.*
+
+Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the above mentioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.
 
 We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer."
 9534342c80ac1492,Data Engineer,Rivago Infotech Inc,"Toronto, Ontario, Canada",0,,2026-10-06,"[""linkedin""]",https://www.linkedin.com/jobs/view/4474090143,,68,"Free scorer: the posting lists no skills the free scorer recognises; there's no job description, so this is a rough guess.",[],new,2026-10-06T22:17:16+00:00,2026-10-29T00:46:57+00:00,[],,,,linkedin,
