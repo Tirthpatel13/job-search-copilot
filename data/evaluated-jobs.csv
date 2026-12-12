@@ -1,4 +1,160 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+e84f6cd99ab91b34,Senior Data Engineer (DBX),Munich Re,"Greater Toronto Area, Canada",0,,2026-12-10,"[""linkedin""]",https://www.linkedin.com/jobs/view/4500862540,,52,Free scorer: your resume shows 1 of 5 listed skills (Python).,"[""Scala"", ""SQL"", ""CI/CD"", ""Security""]",new,2026-12-12T06:26:02+00:00,2026-12-12T06:26:33+00:00,"[""Python""]",,senior,li-4500862540,linkedin,"Location: Toronto, Ontario
+  
+  
+
+* Successful candidates must relocate to the specified location and will be employed under the hiring entity’s terms.
+
+**Position Overview**
+Munich Re is a global market leader in re-insurance, global specialty insurance and digital solutions. New technologies are disrupting the insurance value chain. Our innovative minds in IT spearhead the transformation and make change happen. We support clients with a comprehensive range of insurance and risk management products. Our goal is to become even more digital through the expertise of our IT & Tech specialists, and by leveraging data and insights to support innovation and client service. We are therefore making targeted IT investments and helping our insurance clients and partners to tackle problems in the modern digital world with innovative and forward-looking solutions.
+  
+  
+As a Senior Data Engineer (DBX), you will design and deliver scalable data solutions for high-volume, complex data. You will lead technical design, build reliable data flows, and establish engineering standards across the data lifecycle.
+  
+  
+
+* Please note that the internal job title for this position is Senior Application Developer.
+
+**Your Role**
+
+* Design scalable lakehouse and big-data architectures on DBX.
+* Build and optimize batch and streaming data flows using distributed data processing frameworks, Delta Lake, and SQL.
+* Lead solution design from source ingestion through transformation, storage, and consumption.
+* Establish standards for data quality, security, observability, performance, and cost.
+* Guide engineers through design reviews, development practices, testing, and deployment.
+* Partner with architects, product owners, and business teams to translate requirements into durable data products.
+
+**Your Profile**
+
+* University degree in Computer Science, Engineering, Data, or a related field, or equivalent experience.
+* 10+ years of data engineering experience, including senior technical ownership.
+* Deep hands-on experience with DBX, distributed data processing frameworks, Delta Lake, and SQL.
+* Proven experience designing big-data and Lakehouse architectures at scale.
+* Experience building reliable batch and streaming pipelines and complex data flows.
+* Strong Python or Scala engineering skills, including reusable frameworks and performance tuning.
+* Expertise in dimensional modelling, data contracts, schema evolution, and data quality controls.
+* Experience with orchestration, CI/CD, version control, automated testing, and infrastructure as code.
+* Knowledge of cloud data services, identity, access control, encryption, and secrets management.
+* Experience implementing monitoring, lineage, auditability, and production support practices.
+* Ability to assess trade-offs and communicate architecture decisions clearly.
+* Demonstrated technical leadership, mentoring, and stakeholder management.
+* Experience working with distributed teams across locations and time zones.
+
+**About Munich Re**
+*Together, we engage with everything we have and are, to help humankind act braver and better.*
+As the world’s leading reinsurance company with more than 40,000 employees in over 50 locations around the globe, Munich Re introduces a paradigm shift in the way you think about insurance. By turning uncertainty into manageable risk, we enable fundamental change. We recognize Diversity, Inclusion, and Belonging as a key priority with a culture that welcomes different thoughts and opinions. We dare to think big and are continuously innovating on behalf of our clients.
+  
+  
+Our data, our technology, and our teams place us in a unique position to drive transformative change in the life insurance industry. We invest strategically in our world class talent, offering our employees a work experience that promotes professional development, innovation, and rewards high performance.
+  
+  
+**What Can We Offer You?**
+**Benefits**
+We are pleased to offer our employees great benefits and resources to support their mental, physical and financial wellbeing. These include:
+  
+  
+
+* An engaging and collaborative environment that promotes continuous learning and development
+* A hybrid work environment that combines weekly in-office and remote days
+* A great compensation package including annual company bonus
+* Market leading company-paid flexible health and dental benefits, starting on your first day
+* Flexible dollars provided by the company to put towards Health Spending Account and/or Wellness Spending Account
+* Immediate participation in DC Pension Plan with an automatic employer contribution, plus optional company match
+* Generous time off including vacation, personal days, unplanned time, Statutory Holidays and company-wide early closure half-days
+* Learning and development programs and resources, including unlimited access to LinkedIn Learning, Education Assistance Program and reimbursement for professional fees
+* Maternity, Parental & Adoption Leave top-up program
+* Employee Referral Program, Recognition & Rewards Platform
+
+Our base salary range for this role is between
+**$135,000**
+**and $160,000 per year**
+, plus an opportunity for an annual company bonus based upon a percentage of eligible pay. The salary estimate displayed represents the typical salary range for candidates hired in this position. Factors that may be used to determine your actual salary include your specific skills, how many years of experience you have and comparison to internal equity.
+  
+  
+This role is located in our
+**Toronto office on 390 Bay St**
+, and we operate in a
+**hybrid work model.**
+This job posting is for a new vacancy.
+  
+  
+We do not use AI in our recruitment process - applications are reviewed by our team to ensure a fair and personalized experience.
+  
+  
+Please note that only candidates who are selected for interview will be contacted directly. We thank all candidates for their interest.
+  
+  
+Munich Re is committed to providing a work environment that is inclusive and free of employment barriers and discrimination. Accommodations will be made for qualified applicants with a disability throughout the recruitment process. If you receive a request for an interview and you have a disability which will require an accommodation to support your participation, please contact AODARequestHR@munichre.ca as soon as practical so that suitable accommodations can be arranged."
+b8976acdefdb7f0d,Senior Python Software Developer *Remote*,"BAE Systems, Inc.","Fort Bliss, TX, USA",1,,2026-12-11,"[""linkedin""]",https://www.linkedin.com/jobs/view/4474416445,,53,"Free scorer: your resume shows 2 of 9 listed skills (Python, REST).","[""C#"", ""SQL"", ""CI/CD"", ""Agile"", ""Scrum"", ""Unit Testing"", ""Security""]",new,2026-12-12T06:25:14+00:00,2026-12-12T06:26:34+00:00,"[""Python"", ""REST""]",,senior,li-4474416445,linkedin,"**Job Description**
+This role can be remote.
+  
+  
+As a Senior Applications Developer, you will play a key role in developing our PLM and Digital Engineering applications that support our customers’ mission-critical objectives. This role combines deep technical expertise and cross-functional leadership.
+  
+  
+  
+  
+**What You’ll Do**
+
+* Lead, assist, and collaborate with other application developers, business analysts, system administrators, and others in conceptualizing and developing new software programs and applications as well as maintaining existing applications.
+* Collaborate with specialists from a wide variety of expertise including mechanical engineering, material science, optical engineering, digital engineering, systems engineering, and other information technology team members.
+* Plan phases of the software development life cycle (SDLC) for a variety of projects.
+* Assist in the preparation and documentation of software requirements and specifications.
+* Research and document requirements of software users.
+* Conduct research on emerging application development best practices, languages, and standards in support of development efforts.
+* Partner with business representatives to ensure requirements are well understood and documented to achieve successful delivery.
+* Actively work with the software development manager and architecture managers to align to a consistent technology vision and drive application development standards.
+* Facilitate peer-programming and design sessions/reviews with team members.
+* Participate in code reviews.
+* Foster and be a leader of a collaborative and team-oriented environment.
+* Ensure development quality is being tracked and improved using techniques like automated testing and peer code review.
+* Take the lead on solving and implementing difficult technology challenges and drive our team to successful delivery.
+* Consistently write, translate, code, and test software program and applications according to specifications.
+* Establish and maintain effective working relationships within the department, the Strategic Business Units, Strategic Support Units, and the Company.
+* Interact appropriately with others to maintain a positive and productive work environment.
+
+**Required Education, Experience, & Skills**
+
+* Bachelor’s degree in computer science or related technical field and at least 4 or more years of related experience, or equivalent combination of education and experience.
+* Must have 4 or more years of experience in application development with Python.
+* Strong understanding of object-oriented design, data structures, algorithms, and common software design patterns.
+* Experience utilizing Agile/Scrum Methodologies.
+* Demonstrated knowledge of Web API REST services, and application integrations.
+* Experience with source control, code reviews, testing, debugging, and the Software Development Lifecycle.
+* Experience with relational databases preferably Microsoft SQL.
+* Strong analytical, problem solving, and collaborative skills.
+* Familiarity with Unit Testing/Test Driven Development/Behavior Driven Design.
+* Experience with Entity Framework or equivalent ORMs.
+* US Citizenship required.
+
+**Preferred Education, Experience, & Skills**
+
+* Experience with PLM and manufacturing applications, including implementation and software development.
+* Familiarity with Aras Innovator or other PLM systems.
+* Experience developing using C# and .Net.
+* Experience with UX design.
+* Experience with CI/CD pipelines and automated deployments.
+
+**Pay Information**
+Full-Time Salary Range: $79370 - $134929
+  
+  
+Please note: This range is based on our market pay structures. However, individual salaries are determined by a variety of factors including, but not limited to: business considerations, local market conditions, and internal equity, as well as candidate qualifications, such as skills, education, and experience.
+  
+  
+Employee Benefits: At BAE Systems, we support our employees in all aspects of their life, including their health and financial well-being. Regular employees scheduled to work 20+ hours per week are offered: health, dental, and vision insurance; health savings accounts; a 401(k) savings plan; disability coverage; and life and accident insurance. We also have an employee assistance program, a legal plan, and other perks including discounts on things like home, auto, and pet insurance. Our leave programs include paid time off, paid holidays, as well as other types of leave, including paid parental, military, bereavement, and any applicable federal and state sick leave. Employees may participate in the company recognition program to receive monetary or non-monetary recognition awards. Other incentives may be available based on position level and/or job specifics.
+  
+  
+  
+  
+**About BAE Systems, Inc.**
+BAE Systems, Inc. is a defense, aerospace, and security company headquartered in Falls Church, Virginia, with more than 40,000 employees worldwide. We serve, supply, and protect those who protect us. As one of the most geographically diverse international defense companies, we deliver a full range of products and services spanning air, land, maritime, space, and cyber, including advanced electronics, intelligence solutions, and dedicated customer support.
+  
+  
+Our culture is performance-driven and values-led, built on curiosity, creativity, and collaboration. Purpose isn't a tagline here. It's what drives us. We're developing breakthrough technologies that defend national security and make a lasting impact on our communities and our planet. When you join BAE Systems, you're not just building a career. You're contributing to a mission that truly matters.
+  
+  
+This position will be posted for at least 5 calendar days. The posting will remain active until the position is filled, or a qualified pool of candidates is identified."
 007054791b11ea1f,Data Engineer,Compass Group,"Toronto, ON, Canada",0,"CAD 100,000 - 120,000 /yearly",2026-12-10,"[""indeed""]",https://ca.indeed.com/viewjob?jk=840321b689119b21,https://recruiting.ultipro.ca/COM5100CGCL/JobBoard/297cbed2-82d8-4cf8-9048-555724b8f66a/OpportunityDetail?opportunityId=97fdde34-5f27-4d9c-8395-635a19ed6d85&postingId=b0322e9e-3616-4800-ade1-97160c885434,58,"Free scorer: your resume shows 4 of 14 listed skills (Python, AWS, Lambda, Docker).","[""SQL"", ""Snowflake"", ""Kafka"", ""Spark"", ""Airflow"", ""ETL"", ""ELT"", ""Kubernetes"", ""CI/CD"", ""Datadog""]",new,2026-12-11T06:28:38+00:00,2026-12-11T06:28:53+00:00,"[""Python"", ""AWS"", ""Lambda"", ""Docker""]",,mid,in-840321b689119b21,indeed,"**THE ROLE**
 
 We are looking for a **Data Engineer** to join our Data Technology team and help build and maintain scalable data pipelines and APIs. You’ll work with a modern technology stack and collaborate closely with internal and external stakeholders, Data Scientists, and Analytic Engineers to deliver reliable, scalable data solutions.
@@ -967,7 +1123,7 @@ Flexible working hours* Benefits above the law
 * You'll have access to mentorship and tons of opportunities to learn and level up.
 
 **Ready to embark on this journey with us? If you're feeling the excitement, go ahead and apply!**"
-88627af7646e7713,Back-End Software Engineer,Morningstar,"Toronto, ON, Canada",0,"CAD 73,791 - 108,225 /yearly",2026-12-10,"[""indeed""]",https://ca.indeed.com/viewjob?jk=c6c07992974d93e5,https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Toronto/Back-End-Software-Engineer_REQ-055287,63,"Free scorer: your resume shows 5 of 13 listed skills (Python, AWS, Lambda, EC2).","[""Snowflake"", ""Redshift"", ""Databricks"", ""SQS"", ""Data Warehouse"", ""Agile"", ""Scrum"", ""Security""]",new,2026-12-10T03:58:57+00:00,2026-12-10T03:59:26+00:00,"[""Python"", ""AWS"", ""Lambda"", ""EC2"", ""S3""]",,mid,in-c6c07992974d93e5,indeed,"**The Role:**
+88627af7646e7713,Back-End Software Engineer,Morningstar,"Toronto, ON, Canada",0,"CAD 73,791 - 108,225 /yearly",2026-12-10,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=c6c07992974d93e5,https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Toronto/Back-End-Software-Engineer_REQ-055287,63,"Free scorer: your resume shows 5 of 13 listed skills (Python, AWS, Lambda, EC2).","[""Snowflake"", ""Redshift"", ""Databricks"", ""SQS"", ""Data Warehouse"", ""Agile"", ""Scrum"", ""Security""]",new,2026-12-10T03:58:57+00:00,2026-12-10T03:59:26+00:00,"[""Python"", ""AWS"", ""Lambda"", ""EC2"", ""S3""]",,mid,in-c6c07992974d93e5,indeed,"**The Role:**
 -------------
 
 At Morningstar, helping investors is what brings us together and drives our work. The EDP team is looking for a smart, energetic Software Engineer to join our Toronto Data Platform Squad.
@@ -2278,21 +2434,24 @@ We're committed to providing an inclusive interview process, including accommoda
 For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.
 
 By clicking ""Submit Application,"" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described."
-b1cfe24c44096d9c,"Software Engineer I, Backend",Affirm,"Toronto, ON, Canada",1,"CAD 101,000 - 151,000 /yearly",2026-12-04,"[""indeed""]",https://ca.indeed.com/viewjob?jk=4fea882c1c3d0e27,https://grnh.se/vyhjsf6h3us,73,"Free scorer: your resume shows 4 of 7 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Kubernetes""]",new,2026-12-04T21:25:24+00:00,2026-12-04T21:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,junior,in-4fea882c1c3d0e27,indeed,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
-
-The Engineering team builds systems that power Affirm's mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we're enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.
-
+b1cfe24c44096d9c,"Software Engineer I, Backend",Affirm,"Toronto, ON, Canada",1,"CAD 101,000 - 151,000 /yearly",2026-12-04,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=4fea882c1c3d0e27,https://grnh.se/vyhjsf6h3us,73,"Free scorer: your resume shows 4 of 7 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Kubernetes""]",new,2026-12-04T21:25:24+00:00,2026-12-04T21:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,junior,in-4fea882c1c3d0e27,indeed,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
+  
+  
+The Engineering team builds systems that power Affirm’s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we’re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.
+  
+  
 You will be matched with a team after completing the interview evaluation process. Your recruiter will work closely with you throughout the process to understand your interests and experience to find the strongest team fit.
-
-### **What you'll do**
+  
+  
+**What You’ll Do**
 
 * With the support of your team, you will work on tasks that contribute to the team's projects and goals.
 * You will work collaboratively and proactively with your team and stakeholders, bringing them along for your work and helping to create visibility and dialog regarding the risks and trade-offs related to your work.
 * You will strike the right balance of speed and quality in your work, ensuring that we hit our business goals while protecting our systems from downtime.
 * You will contribute to a sense of community on your team by engaging in growth and development activities.
-* You will support the operations and availability of your team's artifacts by creating and monitoring metrics, escalating when needed, and supporting ""keep the lights on"" & on-call efforts.
+* You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” & on-call efforts.
 
-### **What we look for**
+**What We Look For**
 
 * You have previous work or internship experience designing, developing and launching backend systems at scale and are experienced using one of Python or Kotlin.
 * You are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.
@@ -2301,40 +2460,46 @@ You will be matched with a team after completing the interview evaluation proces
 * Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.
 * You have strong verbal and written communication skills that support effective collaboration with our global engineering team.
 
-  
-
 This posting is for an existing vacancy.
-
+  
+  
 **Base Pay Grade - J**
-
 **Equity Grade - 4**
-
-Employees new to Affirm *typically come in at the start of the pay range*. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.
-
+Employees new to Affirm
+*typically come in at the start of the pay range*
+. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.
+  
+  
 Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)
-
+  
+  
 CAN base pay range per year: $101,000 - $151,000 CAD
-
-**Location - Remote Canada**  
+  
+  
+**Location - Remote Canada**
 This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan.
-
-**#LI-Remote**
-
-**Remote-first with flexibility built in**  
+  
+  
+**Remote-first with flexibility built in**
 Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.
-
-**Benefits designed for you**  
+  
+  
+**Benefits Designed For You**
 Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:
+  
+  
 
 * Health coverage at no cost: We cover 100% of premiums for employees and their dependents.
 * Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.
 * Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.
 * Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.
 
-We're committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we're happy to help.
-
+We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.
+  
+  
 For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.
-
+  
+  
 By clicking ""Submit Application,"" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described."
 c6423e0605d25354,"Senior Software Engineer, Backend (Batch Infra)",Affirm,"Vancouver, BC, Canada",1,"CAD 169,000 - 240,000 /yearly",2026-12-03,"[""indeed""]",https://ca.indeed.com/viewjob?jk=ec4afdba28fe060a,https://grnh.se/3xi44x4k3us,63,"Free scorer: your resume shows 4 of 10 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Spark"", ""Airflow"", ""Prefect"", ""Kubernetes""]",new,2026-12-04T21:25:24+00:00,2026-12-04T21:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,senior,in-ec4afdba28fe060a,indeed,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
 
