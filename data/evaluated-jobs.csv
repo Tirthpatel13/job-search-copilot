@@ -1,4 +1,400 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+d96bab23ef6c4945,Data Operations Engineer,CI Financial,"Toronto, ON, Canada",0,"CAD 69,500 - 119,500 /yearly",2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=9719cd95825846c4,https://ci.wd3.myworkdayjobs.com/en-US/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Toronto-ON/Data-Operations-Engineer_JR6800,53,"Free scorer: your resume shows 4 of 19 listed skills (Python, AWS, Docker, Git).","[""SQL"", ""Snowflake"", ""Airflow"", ""dbt"", ""Prefect"", ""ETL"", ""ELT"", ""Machine Learning"", ""Azure"", ""GCP"", ""Kubernetes"", ""CI/CD"", ""Jenkins"", ""GitLab"", ""Security""]",new,2026-12-15T10:39:48+00:00,2026-12-15T10:40:03+00:00,"[""Python"", ""AWS"", ""Docker"", ""Git""]",,mid,in-9719cd95825846c4,indeed,"At CI, we see a great place to work as one that is a safe place for everyone to have a voice, where people are empowered to take ownership over meaningful work, where there is an opportunity to grow through stretching themselves, where they can work on innovative products and projects, and where employees are supported and engaged in doing so.
+
+At CI, we see a great place to work as one that is a safe place for everyone to have a voice, where people are empowered to take ownership over meaningful work, where there is an opportunity to grow through stretching themselves, where they can work on innovative products and projects, and where employees are supported and engaged in doing so.
+  
+  
+CI Financial is seeking a skilled Data Operations Engineer to join our Data, AI & Analytics (DNA) team. In this role, you will optimize data pipelines and manage the Snowflake platform to ensure efficiency, scalability, and reliability. You’ll integrate Snowflake with CI/CD practices for seamless data pipeline delivery, while automating workflows, troubleshooting issues, and optimizing architecture for performance and scalability. Your contributions will drive efficient collaboration and continuous improvement across teams.
+
+**KEY RESPONSIBILITIES:**
+
+* **Snowflake Expertise:** Leverage Snowflake as the central platform for data storage, transformation, and analysis. Ensure best practices for schema design, platform setup and performance optimization.
+* **Airflow Orchestration:** Design, implement, and maintain data pipeline orchestration using Apache Airflow to ensure the scheduling, monitoring, and execution of tasks across various stages of the data pipeline **.**
+* **Monitoring & Troubleshooting:** Monitor the performance of Snowflake queries, data pipelines, and CI/CD workflows, identifying performance bottlenecks and resolving data quality or deployment issues.
+* **Pipeline Automation:** Design, implement, and maintain automated data pipelines using Snowflake, ETL/ELT tools, and orchestration tools (e.g., Apache Airflow).
+* **Optimizing Data Architecture:** Help design and optimize Snowflake's architecture, ensuring efficient data storage, query performance, clustering, and partitioning strategies.
+* **Testing & Quality Assurance:** Implement testing strategies for data accuracy, consistency, and reliability. Automate testing and validation within the CI/CD pipeline to ensure high-quality deployments.
+* **Documentation:** Maintain thorough documentation of data workflows, Snowflake architecture, CI/CD configurations, and processes for team transparency and knowledge sharing.
+* **CI/CD Pipeline Management:** Maintain CI/CD processes for data pipelines and Snowflake-related workflows to streamline deployment and minimize downtime.
+* **Collaboration:** Work closely with data engineers, data scientists, and other stakeholders to implement data management best practices that leverage Snowflake’s capabilities and ensure continuous delivery through CI/CD pipelines.
+
+**Qualifications:**
+
+* Bachelor's degree in Computer Science, Information Systems, Engineering, or a related field (or equivalent experience).
+* 3+ years of experience in data engineering, DevOps, or DataOps, with strong expertise in **Snowflake** and **CI/CD** pipeline development.
+* Extensive experience with Snowflake, including schema design, platform capabilities, performance tuning, and query optimization.
+* Proven experience with CI/CD tools and practices (e.g., Jenkins, GitLab CI, etc.) to automate the deployment of data pipelines and infrastructure.
+* Expertise in data pipeline orchestration tools (e.g., Apache Airflow, Prefect, or similar).
+* Proficiency in SQL, Python, or other programming languages used in data manipulation, pipeline automation, and CI/CD processes.
+* Familiarity with cloud platforms (e.g., AWS, GCP, Azure) and their integration with Snowflake.
+* Experience with version control systems (e.g., Git) and containerization tools (Docker, Kubernetes) is a plus.
+* Knowledge of ETL/ELT processes and tools, particularly those that integrate with Snowflake.
+* Strong understanding of data security, privacy, and compliance regulations in the context of cloud data platforms.
+Excellent problem-solving, troubleshooting, and communication skills.  
+
+**Preferred Qualifications:**
+
+* Knowledge of asset management, financial services, or wealth management industries
+* Snowflake certifications (e.g., Snowflake Data Engineer or Architect).
+* Familiarity with data science and machine learning workflows.
+Experience with other cloud-based data tools (e.g., dbt, Airflow, Matillion).  
+
+  
+
+This role follows our in‑office work model and requires employees to be onsite four days per week to support collaboration and business needs.
+
+This opportunity is for an existing vacancy with the company. The anticipated base salary range for this position is $69,500 to $119,500. Exact salary depends on several factors such as experience, skills, education, and budget. Salary range may vary based on geographic location. In addition to base salary, this position is eligible for participation in a bonus program. In addition, The Company offers a variety of benefits to eligible employees, including health insurance coverage, wellness programs, life and disability insurance, retirement savings plans, paid leave programs, education-related programs, paid holidays and vacation time, and many others. Many of these benefits are subsidized or fully paid for by the company.
+
+CI Financial is an independent company offering global wealth management and asset management advisory services through diverse financial services firms. Since 1965, we have consistently anticipated and responded to the changing needs of investors. We are driven by a commitment to provide individuals and institutions with the highest-quality investments and advice. Our commitment to the highest levels of performance means that whatever their position, CI employees must be comfortable in a fast-paced environment that will stretch them to tap into their highest potential. Employees with a healthy dose of ambition, a desire to commit to a curious mindset for continuous learning, and a willingness to go the extra mile thrive at CI.
+
+**A Supportive Environment for Success**
+
+We offer an in-office environment, competitive benefits, and a supportive workplace to help our employees thrive both personally and professionally.
+
+**WHAT WE OFFER**
+
+* Modern HQ location within walking distance from Union Station
+* Training Reimbursement
+* Paid Professional Designations
+* Employee Savings Plan (ESP)
+* Corporate Discount Program
+* Enhanced group benefits
+* Parental Leave Top–up program
+* Paid time off for Volunteering
+
+We are focused on building a diverse and inclusive workforce. If you are excited about this role and are not confident you meet all the qualification requirements, we encourage you to apply to investigate the opportunity further.
+
+Only qualified candidates selected for an interview will be contacted. CI Financial Corp. and all of our affiliates (“CI”) are committed to fair and accessible employment practices and provide reasonable accommodations for persons with disabilities. If you require accommodations in order to apply for any job opportunities, require this posting in an additional format, or require accommodation at any stage of the recruitment process please contact us at accessible.recruitment@ci.com, or call 416-364-1145 ext. 4747."
+f2582263cc025895,"Data Engineer, Graduate Opportunity",Avanade,"Toronto, ON, Canada",0,CAD 31 - 37 /hourly,2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=70da4f957baa0251,https://www.avanade.com/en/career/job-details/R00381289,49,Free scorer: your resume shows 1 of 7 listed skills (Python).,"[""SQL"", ""Databricks"", ""Spark"", ""Power BI"", ""Azure"", ""Agile""]",new,2026-12-15T10:39:48+00:00,2026-12-15T10:40:04+00:00,"[""Python""]",,junior,in-70da4f957baa0251,indeed,"Job Description
+
+  
+
+At Avanade, we're looking for Data Engineers who are passionate about technology, data, AI, and solving real business challenges. As an entry-level Data Engineer, you'll work alongside experienced engineers, architects, and consultants to develop innovative solutions using Microsoft technologies, including Azure, Microsoft Fabric, and Azure Databricks. You'll gain hands-on experience building data pipelines, writing code, integrating enterprise data, and contributing to AI-enabled solutions. We're looking for graduates with strong technical foundations, curiosity, and a willingness to learn.
+
+  
+
+**As you develop your technical expertise, business understanding, and client engagement skills, you'll have the opportunity to train and grow your career toward Forward Deployed Engineering (FDE).**
+
+**What You'll Do**
+
+* Build, test, and maintain data pipelines using Python, SQL, and Microsoft data technologies.
+* Support data integration, transformation, and preparation for analytics and AI applications.
+* Contribute to AI-enabled solutions, including generative AI and emerging AI technologies.
+* Write, test, debug, and document code following software engineering best practices.
+* Collaborate with engineers and consultants to understand business challenges and develop technical solutions.
+* Participate in Agile development, code reviews, and technical demonstrations.
+* Develop your technical and consulting skills through structured training, mentoring, and client project experience.
+
+  
+
+Qualification
+
+  
+
+**Skills for Success**
+
+We're looking for candidates with foundational technical knowledge and the potential to develop advanced engineering capabilities.
+
+* **Programming:** Foundational experience with Python or a similar language and basic SQL knowledge.
+* **Data Engineering:** Understanding of databases, data structures, and data processing concepts.
+* **Software Development:** Familiarity with coding, debugging, testing, and version control.
+* **Cloud & AI:** Interest in Microsoft Azure, Microsoft Fabric, Databricks, and emerging AI technologies.
+* **Problem-Solving:** Strong analytical thinking and the ability to approach challenges logically.
+* **Business Curiosity:** Interest in understanding business problems and how technology can solve them.
+* **Collaboration:** Strong communication, teamwork, and willingness to learn.
+
+Note: Prior experience with Microsoft Fabric, Azure Databricks, or Azure AI is not required. Training will be provided.
+
+  
+
+**Qualifications**
+
+**Required**
+
+* Bachelor's, master's, or doctoral degree in Computer Science, Software Engineering, Data Science, AI, or a related technical field, completed by December 2026.
+* Foundational programming skills and the ability to demonstrate technical knowledge through academic, co-op, internship, or personal projects.
+* At least one technical project you can explain, including your contributions and approach.
+* Professional working proficiency in English.
+* Ability to work in a hybrid arrangement from Toronto.
+* Permanent authorization to work in Canada without current or future sponsorship.
+* Eligibility to obtain Government of Canada Reliability Status.
+
+**Nice to Have**
+
+* Co-op or internship experience in software engineering, data, or AI.
+* Exposure to Microsoft Azure, Fabric, Databricks, Spark, or Power BI.
+* Experience with cloud technologies, APIs, or data pipelines.
+* Business coursework, entrepreneurship, or client-facing experience.
+* Microsoft or Databricks certifications.
+* French-language proficiency.
+  
+
+**What Avanade Offers**
+
+**Structured Graduate Training**  
+Start with a Data & AI Engineering Fundamentals bootcamp covering Microsoft technologies, software engineering, AI, and consulting fundamentals.
+
+  
+
+**Mentorship & Collaboration**  
+Join a graduate cohort and learn from experienced engineers, architects, and consultants.
+
+  
+
+**Meaningful Client Experience**  
+Contribute to real projects supporting leading Canadian organizations, with responsibilities that grow as your skills develop.
+
+  
+
+**Long-Term Career Growth**  
+Build your career in Data & AI, with opportunities to develop toward advanced engineering, consulting, and Forward Deployed Engineering.
+
+  
+  
+
+Compensation at Avanade varies depending on a wide array of factors, which may include but are not limited to the specific office location, role, skill set, and level of experience. As required by local law, Avanade provides a reasonable range of compensation, based on full-time employment, for roles that may be hired as set forth below.
+
+The recruiting efforts for this position are intended to fill a brand new position.
+
+The base pay range shown below is intended as a guideline to reflect the majority of offers for this role.
+
+It does not represent a maximum limit — in some cases, actual compensation may exceed the range where appropriate.
+
+  
+
+See more information on our benefits here: Canada Employee Benefits | Avanade
+
+**Role Location Annual Salary Range**
+
+British Columbia/Ontario/ New Brunswick $31 to $37 per hr"
+c72801d6aa0944f7,Data Engineer With AEP,LatentView Analytics,"Toronto, ON, Canada",0,"CAD 121,500 - 148,500 /yearly",2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=c679f4a98b376f3c,https://latentview.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6afdb2eb2afd1,58,Free scorer: your resume shows 1 of 4 listed skills (Python).,"[""SQL"", ""Databricks"", ""PySpark""]",new,2026-12-15T10:39:48+00:00,2026-12-15T10:40:04+00:00,"[""Python""]",,mid,in-c679f4a98b376f3c,indeed,"**Designation : Consultant / Data Engineer with AEP**
+
+**Location : Toronto, Ontario , Canada**
+
+**About LatentView**
+
+LatentView Analytics is a global data analytics and AI solutions company that partners with Fortune 500 and high-growth clients to turn data into competitive advantage. Our teams combine deep technical expertise with business context to ship measurable outcomes — not just models and dashboards — across industries.
+
+  
+  
+
+**Job Role** :
+
+We are seeking a Data Engineer with 5+ years of data engineering experience, strong hands-on Databricks expertise, and practical experience integrating Adobe Experience Platform (AEP) with Databricks. The ideal candidate understands marketing technology (MarTech) and marketing data use cases and can quickly take ownership of existing pipelines to ensure continuity during the coverage period.
+
+**Responsibilities** :
+
+  
+
+* Build, maintain, and troubleshoot data pipelines connecting Databricks and AEP using appropriate APIs, supported connectors, and cloud storage integration patterns.
+  
+* Develop scalable ingestion and transformation workflows using Python, SQL, PySpark, and Delta Lake.
+  
+* Map and transform customer, behavioral, transactional, and campaign data into AEP Experience Data Model (XDM) schemas.
+  
+* Support batch and, where applicable, streaming data movement between enterprise data platforms and AEP.
+  
+* Collaborate with marketing, analytics, and technology teams to support customer profiles, audience segmentation, personalization, and campaign activation.
+  
+* Monitor pipeline performance, data quality, reliability, and freshness; investigate and resolve production issues.
+  
+* Follow data governance, privacy, consent, and access-control requirements when handling customer data.
+  
+* Maintain documentation and support knowledge transfer to ensure a smooth handover.
+  
+
+**Required skills** :
+
+  
+
+* Adobe Experience Platform, Databricks, MarTech, PySpark, SQL, Python
+  
+
+**Base pay range**: CAD $121,500 – CAD $ 148,500 annually. This range reflects Base salary only — it excludes Incentive and benefits — and is a good-faith estimate for this level and location that may vary based on experience, skills, and where the role is performed.
+
+**Communication**: This role requires fluent spoken and written English to communicate directly with client stakeholders — a job-related requirement of the client-facing work itself, not of any candidate's background or origin.
+
+  
+
+Job Snapshot
+
+Updated Date
+
+09-12-2026
+
+Job ID
+
+J\_6405
+
+Location
+
+Toronto, Ontario, Canada
+
+Experience
+
+5 - 10 Years
+
+Employee Type
+
+Contract"
+d533b41007433790,Data Engineer,Novita AI,"Toronto, ON, Canada",0,,2026-12-14,"[""indeed""]",https://ca.indeed.com/viewjob?jk=605049c27148a5f6,https://jobs.ashbyhq.com/novita-ai/99f4daf0-8b69-47ab-b041-067edd8bb663?utm_source=nkz5Q5Begq,50,"Free scorer: your resume shows 2 of 13 listed skills (Python, AWS).","[""Java"", ""Scala"", ""SQL"", ""Kafka"", ""Spark"", ""Hadoop"", ""ETL"", ""Data Modeling"", ""Data Warehouse"", ""Azure"", ""GCP""]",new,2026-12-15T10:39:48+00:00,2026-12-15T10:40:04+00:00,"[""Python"", ""AWS""]",,mid,in-605049c27148a5f6,indeed,"### **About the Role**
+
+You will build our company-wide data platform, providing trusted data for billing, customer operations, cost accounting, and product decisions.
+
+### **What You'll Do**
+
+* Model core data for usage, billing, cost, and customers, and standardize metric definitions, ensuring data is accurate and reconcilable.
+* Build and maintain real-time and batch data pipelines, ensuring usage and billing data are available in real time or near real time.
+* Build data services and query capabilities so business, product, and customer-facing teams can self-serve the data they need.
+* Own data quality monitoring, alerting and responding promptly to pipeline outages, delays, or metric anomalies.
+* Optimize data storage and compute resources to continuously reduce data costs.
+
+### **What We're Looking For**
+
+* Bachelor's degree or higher in Computer Science, Software Engineering, Data Science, or a related field.
+* Familiarity with real-time data processing (Kafka, Flink, etc.), with hands-on experience in Flink SQL or similar stream processing.
+* Proficiency with MPP data warehouses such as Apache Doris or ClickHouse, and strong analytical SQL skills.
+* Understanding of mainstream data warehouse architectures, data modeling, and ETL development.
+* Strong proficiency in one or more of Java, Scala, or Python.
+* Strong teamwork, logical thinking, and problem-solving skills.
+
+### **Nice to Have**
+
+* Experience with billing or reconciliation data systems.
+* Familiarity with the Hadoop ecosystem (Hadoop, Hive, Spark, etc.).
+* Experience with containerized big-data deployments, or with data solutions on AWS, GCP, or Azure.
+* Contributions to open-source big-data projects.
+* Working proficiency in Mandarin Chinese.
+
+**Vacancy:** This posting is not for an existing vacancy.  
+**Use of AI:** We do not use artificial intelligence to screen, assess, or select applicants for this position.
+
+Novita AI is an equal opportunity employer and welcomes applications from all qualified individuals. Accommodations are available on request for candidates with disabilities in all parts of the recruitment process."
+05b8144f94c31ea2,Data Security Engineer,CIBC,"Toronto, ON, Canada",0,,2026-12-14,"[""indeed""]",https://ca.indeed.com/viewjob?jk=3c5b4e4c222a773e,https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Data-Security-Engineer_2625263,54,"Free scorer: your resume shows 3 of 13 listed skills (Python, GitHub Actions, Linux).","[""Java"", ""SQL"", ""Bash"", ""Node.js"", ""Express"", ""Oracle"", ""Azure"", ""Agile"", ""Unit Testing"", ""Security""]",new,2026-12-15T10:39:48+00:00,2026-12-15T10:40:04+00:00,"[""Python"", ""GitHub Actions"", ""Linux""]",,mid,in-3c5b4e4c222a773e,indeed,"We’re building a relationship-oriented bank for the modern world. We need talented, passionate professionals who are dedicated to doing what’s right for our clients.
+
+At CIBC, we embrace your strengths and your ambitions, so you are empowered at work. Our team members have what they need to make a meaningful impact and are truly valued for who they are and what they contribute.
+
+To learn more about CIBC, please visit CIBC.com
+
+**What you'll be doing**
+
+  
+
+You will be joing the DELP and TDaaS Enablement team, within Cybersecurity, Third Party and Resilience Technology within CIBC and builds and supports enterprise data protection solutions that help protect sensitive information across CIBC. As a Data Security Engineer, you’ll contribute to the design, development, integration, and ongoing support of data protection services used by internal application teams and business partners. You’ll work across multiple platforms to help implement secure, scalable solutions, support automated deployments, and troubleshoot issues throughout the solution lifecycle. You’ll also help strengthen onboarding for new service consumers by developing practical processes, documentation, and playbooks that improve consistency and ease of adoption. Working in an Agile environment, you’ll collaborate with application teams, operations partners, and vendors to move work from solution design through delivery while keeping security, regulatory, and operational standards front and centre.
+
+  
+  
+
+*At CIBC we enable the work environment most optimal for you to thrive in your role. To successfully perform the work, you’ll be on-site full-time.* *You’ll have the flexibility to manage your work activities within a hybrid work arrangement where you’ll spend 1-3 days per week on-site, while other days will be remote.*
+
+  
+
+**How you'll succeed**
+
+* **Development & integration -** Contribute to the technical design, development, unit testing, deployment, and integration of multi-platform application systems that support enterprise data protection capabilities.
+* **Operational excellence -** Maintain strong runbook documentation, support change management activities, and help ensure applications are reliable, supportable, and aligned to operational standards.
+* **Security & compliance -** Apply information security, data protection, and regulatory requirements in all aspects of application development, integration, and ongoing management.
+* **Onboarding & enablement** - Develop and maintain a standardized onboarding process, including clear procedures and practical playbooks, to help new service consumers adopt data protection services effectively and consistently.
+* **Collaboration & delivery -** Partner with application teams, business stakeholders, operations teams, and vendor partners to provide technical guidance, share delivery updates, and support work through all stages from solutioning to implementation.
+* **Troubleshooting & continuous improvement -** Investigate issues, communicate findings clearly, coordinate remediation with technical partners, and adopt evolving tools and practices to improve development quality and speed.
+  
+
+  
+
+**Who you are**
+
+* **You can demonstrate 2-3 years of experience** in Java or Python or Node.js, Oracle SQL or PL/SQL, Linux-based development, Bash scripting, GitHub, Artifactory, and **application integration** in enterprise environments. It’s an asset if you have experience with GitHub Actions, Microsoft Azure services, AutoSys Scheduler, and HashiCorp tools and technologies. You have a degree/diploma in Computer Science or a related field.
+* **You give meaning to data.** You enjoy investigating complex problems and making sense of information. You communicate detailed information in a meaningful way.
+* **You're motivated by collective success.** You know that teamwork can transform a good idea into a great one. You know that an inclusive team that enjoys working together can bring a vision to life.
+* **You know that details matter.** You notice things that others don't. Your critical thinking skills help to inform your decision making.
+* **You act like an owner.** You thrive when you're empowered to take initiative, go above and beyond, and deliver results.
+* **You live your values.** You bring high standards, genuine care to your relationships, and want to grow with an employer that shares your values and brings out your best.
+  
+
+  
+
+#LI-TA
+
+**What CIBC Offers**
+
+At CIBC, your goals are a priority. We start with your strengths and ambitions as an employee and strive to create opportunities to tap into your potential. We aspire to give you a career, rather than just a paycheck.
+
+* We work to recognize you in meaningful, personalized ways including a competitive salary, incentive pay, banking benefits, a benefits program\*, defined benefit pension plan\*, an employee share purchase plan, a vacation offering, wellbeing support, and MomentMakers, our social, points-based recognition program.
+* Our spaces and technological toolkit will make it simple to bring together great minds to create innovative solutions that make a difference for our clients.
+* We cultivate a culture where you can express your ambition through initiatives like Purpose Day; a paid day off dedicated for you to use to invest in your growth and development.
+
+* Subject to plan and program terms and conditions
+
+**What you need to know**
+
+* CIBC is committed to creating an inclusive environment where all team members and clients feel like they belong. We seek applicants with a wide range of abilities and we provide an accessible candidate experience. If you need accommodation, please contact Mailbox.careers-carrieres@cibc.com
+* CIBC is committed to clarity in our hiring process. All roles posted are opportunities we’re actively recruiting for, unless stated otherwise.
+* You need to be legally eligible to work at the location(s) specified above and, where applicable, must have a valid work or study permit.
+* We may ask you to complete an attribute-based assessment and other skills test (such as simulation, coding, French proficiency).
+* We use artificial intelligence tools during the recruitment process. Our goal for the application process is to get to know more about you, all that you have to offer, and give you the opportunity to learn more about us."
+ace1bb7d990378ba,Senior Python Developer,MZI Consulting Inc.,"Toronto, ON, Canada",0,CAD 70 - 80 /hourly,2026-12-14,"[""indeed""]",https://ca.indeed.com/viewjob?jk=9ed4eb2abfe640c7,,61,"Free scorer: your resume shows 6 of 17 listed skills (Python, REST, PostgreSQL, AWS).","[""JavaScript"", ""SQL"", ""HTML"", ""CSS"", ""Microservices"", ""MongoDB"", ""Azure"", ""CI/CD"", ""Agile"", ""Scrum"", ""Unit Testing""]",new,2026-12-15T10:39:36+00:00,2026-12-15T10:40:04+00:00,"[""Python"", ""REST"", ""PostgreSQL"", ""AWS"", ""Git"", ""Linux""]",,senior,in-9ed4eb2abfe640c7,indeed,"**Job Overview**
+
+We are seeking two highly skilled Senior Python Developers with 8–10+ years of strong hands-on Python development experience to join our client's technology team.
+
+The successful candidates will be responsible for designing, developing, and maintaining robust software applications, APIs, and data processing solutions. The role requires extensive experience in Python application development, large-scale data processing, transformation, validation, and integration across multiple data sources.
+
+Candidates should have a strong understanding of software architecture, logical data layers, business rule implementation, database integrations, and enterprise application development. Experience working within banking or financial services environments is highly desirable.
+
+Key Responsibilities
+
+* Design, develop, and maintain Python-based applications, REST APIs, and backend services.
+* Perform complex data processing, transformation, extraction, and validation across large datasets.
+* Develop and maintain logical data layers and implement business rules and data processing logic.
+* Integrate and consolidate data from multiple internal and external sources.
+* Design and maintain database integrations using SQL, PostgreSQL, and MongoDB.
+* Write, optimize, and troubleshoot complex SQL queries for data retrieval, manipulation, and reconciliation.
+* Apply object-oriented programming (OOP), MVC, and microservices architecture patterns where appropriate.
+* Develop and enhance application features, collaborating on front-end development using JavaScript, HTML, and CSS as required.
+* Perform data quality checks, validation, and reconciliation to ensure data accuracy and consistency.
+* Debug, troubleshoot, and resolve complex application and data-related issues.
+* Develop and execute unit tests and follow software development best practices.
+* Use Git/GitHub and CI/CD workflows to maintain code quality and support reliable deployments.
+* Work collaboratively with business analysts, data engineers, architects, and other technical stakeholders.
+* Participate in Agile/Scrum development processes and contribute to continuous improvement initiatives.
+
+Required Skills & Qualifications
+
+* **8–10+ years of strong hands-on Python development experience.**
+* Extensive experience developing Python applications, backend services, and data processing solutions.
+* Strong expertise in data extraction, transformation, processing, and validation of large datasets.
+* Experience developing logical data layers and implementing complex business rules.
+* Hands-on experience integrating data from multiple sources and systems.
+* Strong proficiency in SQL, including complex queries, database integration, and data reconciliation.
+* Experience developing and integrating REST APIs and web services.
+* Strong understanding of object-oriented programming (OOP) and application development principles.
+* Experience with debugging, troubleshooting, unit testing, and writing maintainable code.
+* Practical experience working in Linux environments and Git-based development workflows.
+* Strong analytical, problem-solving, and communication skills.
+
+**Preferred Skills & Qualifications**
+
+* Previous experience in banking, financial services, or other enterprise environments.
+* Experience with PostgreSQL and MongoDB.
+* Familiarity with microservices architecture and enterprise application development.
+* Experience with AWS or Microsoft Azure cloud platforms.
+* Knowledge of CI/CD pipelines and automated deployment practices.
+* Familiarity with Agile/Scrum methodologies.
+* Working knowledge of JavaScript, HTML, and CSS.
+* Exposure to SOAP, XML, and other enterprise integration technologies.
+
+**Ideal Candidate**
+
+The ideal candidate is a highly technical, hands-on Python Developer with extensive experience building enterprise-grade applications and data processing solutions.
+
+They should be comfortable working with large and complex datasets, developing backend services and APIs, implementing business logic, integrating multiple databases and systems, and ensuring data accuracy, reliability, and application performance.
+
+Candidates with strong Python development fundamentals and previous experience in banking or financial services will be given preference.
+
+Pay: $70.00-$80.00 per hour
+
+Expected hours: 40.0 per week
+
+Work Location: Hybrid remote in Toronto, ON (Toronto District)"
 e84f6cd99ab91b34,Senior Data Engineer (DBX),Munich Re,"Greater Toronto Area, Canada",0,,2026-12-10,"[""linkedin""]",https://www.linkedin.com/jobs/view/4500862540,,52,Free scorer: your resume shows 1 of 5 listed skills (Python).,"[""Scala"", ""SQL"", ""CI/CD"", ""Security""]",new,2026-12-12T06:26:02+00:00,2026-12-12T06:26:33+00:00,"[""Python""]",,senior,li-4500862540,linkedin,"Location: Toronto, Ontario
   
   
