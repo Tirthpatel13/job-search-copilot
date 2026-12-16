@@ -1,4 +1,322 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+f7257b57306697c7,Data Engineer,BMO Financial Group,"Toronto, ON, Canada",0,"CAD 55,500 - 120,000 /yearly",2026-12-16,"[""indeed""]",https://ca.indeed.com/viewjob?jk=13997937d7e2e301,https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Engineer_R260033941-1,50,"Free scorer: your resume shows 2 of 12 listed skills (Python, AWS).","[""Scala"", ""SQL"", ""Spark"", ""PySpark"", ""Hadoop"", ""ETL"", ""ELT"", ""Data Modeling"", ""Azure"", ""Agile""]",new,2026-12-16T21:34:54+00:00,2026-12-16T21:35:09+00:00,"[""Python"", ""AWS""]",,mid,in-13997937d7e2e301,indeed,"Application Deadline:
+
+01/30/2027
+
+Address:
+
+4100 Gordon Baker Road
+
+Job Family Group:
+
+Technology
+
+Hybrid (minimum 2 days per week in office)
+
+**About the team**
+
+Data and AI Technology (DAT) Engineering supports BMO's Digital-First, risk, regulatory and compliance requirements by building data and AI products that provide timely actionable insights to drive desired business outcomes and value. DAT Engineering collaborates with multiple groups across the bank deliver hundreds of initiatives every year to help our partners solve problems and make smarter data-driven decisions.
+
+We are a very diverse organization with plenty of exciting opportunities to apply your unique skills to solve complex business problems. If you love data, complex challenges, cutting-edge technologies, and opportunities to learn, then this is the team you want to be in.
+
+**What will you do**
+
+* Contribute to the planning, design, development, testing, implementation, documentation, and support of data and AI products.
+* Partner with business stakeholders in translating business requirements (functional and non-functional) into data and AI products
+* Contribute input on technical designs and ensure alignment with standards and roadmaps
+* Accelerate development by building frameworks, automation scripts, and reusable code
+* Identify, track, and perform regression testing on defects found
+* Support production issues, including completion of root-cause analysis
+* Participate in process improvement opportunities to improve delivery and deployment capabilities
+
+**What do you need to succeed**
+
+* 2 - 5 years of relevant experience and IT education and/or certification(s)
+* Hands on experience with ETL/ELT development/testing and data warehousing concepts
+* Hands on experience with SQL, NoSQL, Python , Spark/PySpark, Scala
+* Hands on experience with SSIS, Glue, Cloud storage and computing services (e.g. AWS, Azure), Hadoop, Netezza
+* Experience with structured, semi structured and unstructured datasets in batch and streaming
+* Experience with data analysis, data modeling, data mapping and data profiling
+
+**Nice to have**
+
+* Experience with AI concepts, GenAI, prompt engineering, retrieval-augmented generation (RAG), AI-powered tools in SDLC etc...
+* Knowledge of technical/business environment and processes
+* Experience with Agile delivery, including usage of JIRA
+
+**Salary** **:**
+
+$55,500.00 - $120,000.00
+
+**Pay Type:**
+
+Salaried
+
+The above represents BMO Financial Group’s pay range and type.
+
+Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.
+
+BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit: https://jobs.bmo.com/global/en/Total-Rewards
+
+**About Us**
+
+At BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life. It calls on us to create lasting, positive change for our customers, our communities and our people. By working together, innovating and pushing boundaries, we transform lives and businesses, and power economic growth around the world.
+
+As a member of the BMO team you are valued, respected and heard, and you have more ways to grow and make an impact. We strive to help you make an impact from day one – for yourself and our customers. We’ll support you with the tools and resources you need to reach new milestones, as you help our customers reach theirs. From in-depth training and coaching, to manager support and network-building opportunities, we’ll help you gain valuable experience, and broaden your skillset.
+
+To find out more visit us at https://jobs.bmo.com/ca/en .
+
+BMO is committed to an inclusive, equitable and accessible workplace. By learning from each other’s differences, we gain strength through our people and our perspectives. Accommodations are available on request for candidates taking part in all aspects of the selection process. To request accommodation, please contact your recruiter.
+
+Note to Recruiters: BMO does not accept unsolicited resumes from any source other than directly from a candidate. Any unsolicited resumes sent to BMO, directly or indirectly, will be considered BMO property. BMO will not pay a fee for any placement resulting from the receipt of an unsolicited resume. A recruiting agency must first have a valid, written and fully executed agency agreement contract for service to submit resumes."
+4cd11f24d1e80a3d,Senior Data Platform Engineer,RBC,"Toronto, ON, Canada",0,,2026-12-16,"[""indeed""]",https://ca.indeed.com/viewjob?jk=dccd0dfc92b814da,https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195018&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195018%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D09c8b4de-f8e9-11f1-adb0-cba0f9986c8d%26rx_job%3DR-0000195018%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261216T200439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic,53,"Free scorer: your resume shows 3 of 14 listed skills (Python, AWS, Linux).","[""SQL"", ""Express"", ""Snowflake"", ""Kafka"", ""Pub/Sub"", ""ETL"", ""MLOps"", ""Azure"", ""Terraform"", ""CI/CD"", ""Security""]",new,2026-12-16T21:34:54+00:00,2026-12-16T21:35:09+00:00,"[""Python"", ""AWS"", ""Linux""]",,senior,in-dccd0dfc92b814da,indeed,"**Job Description**
+
+**WHAT IS THE OPPORTUNITY?**
+
+We are seeking a Senior Data Platform Engineer in Toronto to administer and automate the enterprise data platform (Snowflake and supporting cloud tools) and build data and AI applications on it.
+
+This role is accountable for platform availability, security, cost management and optimization, and risk and controls.
+
+The ideal candidate combines strong Snowflake and cloud administration with Python, SQL, and AI & ML skills in a regulated banking environment.
+
+**WHAT WILL YOU DO?**
+
+* Administer Snowflake and supporting cloud tools, ensuring high availability, monitoring, and L3 support; manage capacity, upgrades, disaster recovery, and platform SLAs.
+* Manage RBAC, authentication, network policies, masking, and least-privilege access.
+* Secure Cortex AI and ML capabilities with guardrails and audit logging.
+* Optimize compute, storage, and AI spend through resource monitors, warehouse right-sizing, and budgets.
+* Build dashboards and alerts for usage and cost visibility.
+* Implement and evidence controls: access reviews, separation of duties, change management, and audit logging.
+* Support audits and risk reviews and remediate findings.
+* Automate provisioning, access, and monitoring using Python, SQL, shell, Terraform, and CI/CD.
+* Build data and AI apps with Streamlit in Snowflake, Snowpark, Native Apps, and GenAI solutions.
+* Build Python and real-time pub/sub applications outside Snowflake.
+
+**WHAT DO YOU NEED TO SUCCEED?**
+
+**Must have:**
+
+* 5+ years of experience in data platform administration, data engineering, or application development.
+* Strong Snowflake administration: RBAC, warehouses, resource monitors, security, and cost management.
+* Experience administering cloud platforms (AWS or Azure) that support the data platform.
+* Experience with security, cost optimization, and risk and controls in a regulated environment.
+* Strong Python, SQL, and shell skills, with automation using infrastructure-as-code and CI/CD; strong Unix/Linux.
+* Hands-on AI & ML experience, including Snowflake Cortex AI and GenAI with RAG, LangChain, and LangGraph.
+* Experience with Snowpark, Streamlit in Snowflake, and Snowflake Native Apps.
+* Experience building Python applications outside Snowflake.
+
+**Nice-to-have:**
+
+* Experience with Kafka or cloud pub/sub, and Informatica Cloud (IICS).
+* Experience with vector databases, MLOps, and cloud AI services.
+* Experience with FinOps and observability tools.
+* Experience in financial services or another regulated industry.
+
+**What's in it for you?**
+
+We thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. We care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual.
+
+* A comprehensive Total Rewards Program including bonuses and flexible benefits, competitive compensation, commissions, and stock where applicable
+* Leaders who support your development through coaching and managing opportunities
+* Ability to make a difference and lasting impact
+* Work in a dynamic, collaborative, progressive, and high-performing team
+* Opportunities to do challenging work
+* Opportunities to take on progressively greater accountabilities
+* Access to a variety of job opportunities across business
+
+#LI-POST
+
+#TechPJ
+
+**Job Skills**
+
+Big Data Management, Cloud Computing, Database Development, Data Mining, Data Warehousing (DW), ETL Processing, Group Problem Solving, Quality Management, Requirements Analysis
+
+**Additional Job Details**
+
+**Address:**
+
+180 WELLINGTON ST W:TORONTO
+
+**City:**
+
+Toronto
+
+**Country:**
+
+Canada
+
+**Work hours/week:**
+
+37.5
+
+**Employment Type:**
+
+Full time
+
+**Platform:**
+
+TECHNOLOGY AND OPERATIONS
+
+**Job Type:**
+
+Regular
+
+**Pay Type:**
+
+Salaried
+
+**Posted Date:**
+
+2026-12-15
+
+**Application Deadline:**
+
+2027-01-29
+
+**Note****:** *Applications will be accepted until 11:59 PM on the day prior to the application deadline date above*
+
+**Our Employment Opportunities**
+
+At RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all.
+
+**Join our Talent Community**  
+  
+Stay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you.  
+  
+Expand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com.
+
+RBC is presently inviting candidates to apply for this existing vacancy. Applying to this posting allows you to express your interest in this current career opportunity at RBC. Qualified applicants may be contacted to review their resume in more detail."
+ad55d0d5eed40f0e,Senior Specialist - Data Engineering,LTM Limited,"Toronto, ON, Canada",0,"CAD 120,000 - 130,000 /yearly",2026-12-14,"[""indeed""]",https://ca.indeed.com/viewjob?jk=1ffdb52784674a4f,https://ltm.ripplehire.com/candidate/?token=7s6hWQixfXkWFhLW84SL&lang=en&source=INDEED&ref=INDEED#detail/job/913577,50,"Free scorer: your resume shows 2 of 13 listed skills (Python, Git).","[""SQL"", ""SQL Server"", ""Snowflake"", ""Spark"", ""PySpark"", ""Data Modeling"", ""Data Warehouse"", ""Power BI"", ""Azure"", ""CI/CD"", ""Security""]",new,2026-12-16T21:34:42+00:00,2026-12-16T21:35:10+00:00,"[""Python"", ""Git""]",,senior,in-1ffdb52784674a4f,indeed,"**Role description**
+
+Microsoft Fabric Engineer Senior Data Engineer
+
+1 Job Summary
+
+We are looking for an experienced Microsoft Fabric Engineer P4 Grade with strong expertise in designing developing and implementing enterpriselevel data engineering and analytics solutions using Microsoft Fabric  
+The candidate should have handson experience with Fabric Data Factory Lakehouse Data Warehouse Data Pipelines Spark Notebooks OneLake and Power BI  
+The role involves developing scalable data pipelines optimizing data processing implementing data governance and collaborating with business and technical teams to deliver modern data solutions
+
+2 Key Responsibilities  
+Microsoft Fabric Development  
+Design develop and maintain data engineering solutions using Microsoft Fabric  
+Build and manage Lakehouse and Data Warehouse architectures  
+Implement data ingestion transformation and orchestration using Fabric Data Factory  
+Develop and optimize ETLELT pipelines  
+Work with One Lake for centralized data storage and management  
+Implement Medallion Architecture Bronze Silver Gold layers  
+Data Engineering  
+Develop data transformation logic using PySpark Python and SQL  
+Build scalable data pipelines using Fabric Notebooks  
+Integrate data from multiple sources including SQL Server Azure Data Lake APIs and enterprise applications  
+Implement incremental data loading and change data capture CDC patterns  
+Optimize Spark workloads and data processing performance  
+Implement data quality checks and validation frameworks  
+Data Warehousing Analytics  
+Design dimensional data models including Star and Snowflake schemas  
+Develop and optimize SQL queries and stored procedures where supported  
+Build enterprise data warehouse solutions using Fabric Warehouse  
+Develop semantic models for Power BI reporting  
+Support Direct Lake and Import storage modes  
+Optimize datasets and analytical workloads  
+Performance Optimization  
+Monitor and troubleshoot Fabric pipelines and Spark jobs  
+Optimize data processing and query performance  
+Implement efficient partitioning and data storage strategies  
+Monitor Fabric capacity utilization  
+Identify opportunities for cost and performance optimization  
+Security Governance  
+Implement rolebased access control RBAC  
+Configure workspace security and access permissions  
+Support data governance lineage and compliance requirements  
+Integrate with Microsoft Purview where applicable  
+Ensure adherence to enterprise data security standards  
+Collaboration Delivery  
+Work closely with architects business analysts Power BI developers and data engineers  
+Participate in solution design and technical discussions  
+Conduct code reviews and ensure development standards  
+Support CICD implementation using Git integration and deployment pipelines  
+Troubleshoot production issues and provide technical support  
+Mentor junior developers and contribute to knowledge sharing
+
+ **Skills**  
+**Mandatory Skills :** Microsoft Fabric  
+**Good to Have Skills :** Data Modeling  
+**Benefits**  
+Compensation range: $120,000.00 to $130,000.00 per year  
+**About LTM**  
+LTM is an AI-centric global technology services company and the Business Creativity partner to the world’s largest and most disruptive enterprises. We bring human insights and intelligent systems together to help clients create greater value at the intersection of technology and domain expertise. Our capabilities span integrated operations, transformation, and business AI — enabling new ways of working, new productivity paradigms, and new roads to value. Together with over 87,000 employees across 40 countries and our global network of partners, LTM — a Larsen & Toubro company — owns business outcomes for our clients, helping them not just outperform the market, but to Outcreate it. Please also note that neither LTM nor any of its authorized recruitment agencies/partners charge any candidate registration fee or any other fees from talent (candidates) towards appearing for an interview or securing employment/internship. Candidates shall be solely responsible for verifying the credentials of any agency/consultant that claims to be working with LTM for recruitment. Please note that anyone who relies on the representations made by fraudulent employment agencies does so at their own risk, and LTM disclaims any liability in case of loss or damage suffered as a consequence of the same. Recruitment Fraud Alert - https://www.ltm.com/careers/recruitment-fraud-alert"
+d2494f4765e9b89d,Senior Data Quality Engineer,nesto,"Remote, Canada",1,,2026-12-16,"[""indeed""]",https://ca.indeed.com/viewjob?jk=040dd45284554bb7,https://ats.rippling.com/nesto/jobs/2a0bfdc4-f85e-4847-9b5d-9b43743a2028?jobSite=Indeed,49,"Free scorer: your resume shows 2 of 13 listed skills (Python, Git).","[""SQL"", ""BigQuery"", ""Airflow"", ""dbt"", ""ETL"", ""ELT"", ""Data Modeling"", ""Power BI"", ""GCP"", ""Terraform"", ""CI/CD""]",new,2026-12-16T21:34:39+00:00,2026-12-16T21:35:10+00:00,"[""Python"", ""Git""]",,senior,in-040dd45284554bb7,indeed,"**The bright side of mortgages**
+
+nesto is Canada’s leading digital residential mortgage lender, offering Canadians the lowest rates from the get-go — with total transparency and no haggling.
+
+### **About Us**
+
+As Canada's pioneer in online mortgage lending, nesto is transforming the way Canadians finance their homes. Our mission is to offer a positive, empowering, and transparent property financing experience, simplified from start to finish.
+
+Borrowers benefit from rates that are often lower than those offered by the big banks, along with an exceptional end-to-end mortgage experience powered by best-in-class AI technology. Fast, simple, and fully digital, nesto has been recognized as **CLA Lender of the Year** for three consecutive years. That's the bright side of mortgages.
+
+### **Nesto Group**
+
+Nesto Group is Canada's leading provider of mortgage technology and financing solutions, with more than CAD $80 billion in residential and commercial mortgages under administration. Trusted by many of the country's leading financial institutions, we combine over 50 years of mortgage expertise with proprietary cloud and AI technology to transform the future of lending.
+
+Powered by our proprietary cloud and AI technology, nesto has become one of Canada's fastest-growing mortgage lenders, gaining market share across direct-to-consumer (D2C) residential lending, the broker channel, and multi-family commercial lending. Recognized as one of **Deloitte's Fast 50** companies for three consecutive years, we continue to push the industry forward through innovation, technology, and customer-focused solutions.
+
+Operating through our family of brands—**CMLS****,** **nesto****, and** **Nesto Cloud**—our mission is to build Canada's mortgage ecosystem of the future and create a true Canadian champion in lending technology and financial services. Learn more at: https://nestogroup.ca/
+
+### **Life at nesto**
+
+At nesto, we're passionate about challenging the status quo and building a better mortgage experience and saving money on their mortgages for Canadians. We foster a culture of collaboration, transparency, and creativity where every team member is empowered to take ownership, make an impact, and grow. If you're looking to solve meaningful problems alongside ambitious, supportive teammates, you'll feel right at home here.
+
+### **About the Team**
+
+Our Data team is the backbone of Nesto Cloud, managing the flow of data that powers Canada’s most advanced mortgage platform. As a **Senior Data Quality Engineer**, you won't just be ""checking results""; you will be a specialized engineer focused on the integrity, reliability, and scalability of our data pipelines. You will collaborate closely with Data Developers to ensure our BigQuery environments, Airflow DAGs, DBT Models, and ETL processes are bulletproof.
+
+### **What you’ll be doing**
+
+* **Architect Data Quality Frameworks:** Design and build robust, automated testing suites for data pipelines using Python and SQL to validate data integrity, schema consistency, and transformation logic.
+* **Shift Left in Data:** Partner with Data Developers and Product Managers during the design phase to define data contracts, quality gates, and acceptance criteria before code is even written.
+* **Automate Everything:** Develop automated ""Data-SLA"" monitors and observability signals (e.g., Great Expectations, Monte Carlo, or custom Python tools) to catch anomalies in BigQuery and Airflow before they hit downstream reporting.
+* **Complex Validation:** Perform deep-dive validation on complex ELT/ETL processes, ensuring high-performance datasets optimized for Power BI and internal analytics are accurate and secure.
+* **CI/CD Integration:** Implement and maintain data-specific testing within our Git-based CI/CD workflows (using Pulumi/Terraform), ensuring every deployment is backed by automated regression.
+* **Continuous Improvement:** Take ownership of broader data quality outcomes, improving documentation, data governance, and team workflows to make our development flow smoother and more reliable.
+
+### **Who we’re looking for**
+
+* **Experience:** 5+ years of experience in Data Reliability or Data QA, with a focus on testing complex SaaS/cloud data environments.
+* **Technical Mastery:** Strong **Python** and **SQL** skills. You approach QA and reliability with a software engineering mindset, writing clean, maintainable automation code.
+* **Modern Data Stack:** Hands-on experience with **GCP (BigQuery)** and orchestration tools like **Airflow**.
+* **Infra-as-Code:** Familiarity with **Pulumi** or **Terraform** is a significant asset.
+* **Analytical Rigor:** Deep understanding of data modeling, dimensional design, and the ability to diagnose performance bottlenecks in SQL execution plans.
+* **Startup Mindset:** You are self-driven, thrive in fast-paced environments, and are comfortable with the occasional uncertainty of a hypergrowth startup.
+* **Education:** B.S. or M.S. in Computer Science, Software Engineering, or a related technical field.
+
+**Why You'll Love Working Here**
+================================
+
+We believe great people do their best work when they're supported professionally, personally, and financially. That's why we offer a comprehensive rewards package designed to help you thrive at every stage of your career.
+
+* **Competitive Rewards** — Competitive compensation, performance incentives (where applicable), and recognition for your contributions.
+* **Health & Wellness** — Comprehensive medical, dental, and vision coverage, Health & Wellness Spending Accounts (where applicable), telemedicine, Employee Assistance Programs, and mental health support for you and your family.
+* **Time to Recharge** — Generous vacation (4 weeks), floater days, and statutory holidays to help you recharge.
+* **Planning for the Future** — RRSP matching to support your long-term financial wellbeing.
+* **Family Support** — Enhanced maternity and parental leave top-up programs.
+* **Learning & Growth** — Education assistance, mentorship, training, and opportunities to build your career across Nesto Group.
+* **Tools for Success** — Modern technology, collaborative teams, and the resources you need to do your best work.
+
+**Diversity, Equity & Inclusion**
+
+At Nesto Group, we believe diverse perspectives make us stronger. We are committed to fostering an inclusive workplace where everyone feels respected, supported, and empowered to succeed.
+
+We welcome applications from people of all backgrounds, including Indigenous Peoples (First Nations, Inuit, and Métis), persons with disabilities, members of racialized communities, women, and members of the 2SLGBTQIA+ community.
+
+If you require accommodation during any stage of the recruitment process, we are committed to working with you to meet your needs.  
+  
+#LI-Remote  
+  
+#nestoposition
+
+#nestocloud"
 d70a13ac3eec0b5d,Data Engineer,Eli Lilly,"Toronto, ON, Canada",0,"CAD 83,250 - 128,700 /yearly",2026-12-16,"[""indeed""]",https://ca.indeed.com/viewjob?jk=ad27f82e634f1b51,https://careers.lilly.com/us/en/job/R-116856,58,"Free scorer: your resume shows 5 of 16 listed skills (Python, PostgreSQL, LLM, AWS).","[""SQL"", ""Redshift"", ""Databricks"", ""Spark"", ""ETL"", ""ELT"", ""Data Modeling"", ""CI/CD"", ""Jenkins"", ""Agile"", ""Security""]",new,2026-12-16T06:24:03+00:00,2026-12-16T06:24:19+00:00,"[""Python"", ""PostgreSQL"", ""LLM"", ""AWS"", ""GitHub Actions""]",,mid,in-ad27f82e634f1b51,indeed,"At Lilly, the work is demanding because patients are waiting. We unite caring with discovery to help make life better for people around the world, knowing that every decision, every detail, and every day matters. Headquartered in Indianapolis, Indiana, our over 50,000 employees around the globe take on complex challenges to discover and deliver life-changing medicines, strengthen how health is understood and managed, and support the communities we serve. This is hard, urgent, selfless work—but it’s work worth doing. If you’re driven by purpose and ready to bring your best to work that truly matters for patients, we invite you to join us.
   
   
@@ -23741,118 +24059,123 @@ To provide you the best experience, we can support with accommodations or adjust
 To learn more about our culture and hiring process, visit **go.atlassian.com/crh****.**
 
 In line with local law, identity verification (which may include use of biometric data) is a condition of employment with Atlassian for employment fraud purposes."
-6b1a7c2eb06e653f,Senior Data Engineer,RBC,"Toronto, Ontario, Canada",0,,2026-10-23,"[""linkedin""]",https://www.linkedin.com/jobs/view/4454037879,,50,"Free scorer: your resume shows 2 of 13 listed skills (Python, Git).","[""SQL"", ""Express"", ""Snowflake"", ""Databricks"", ""Airflow"", ""dbt"", ""ETL"", ""ELT"", ""Data Modeling"", ""CI/CD"", ""Agile""]",new,2026-10-23T16:28:16+00:00,2026-10-29T00:46:53+00:00,"[""Python"", ""Git""]",,senior,li-4454037879,linkedin,"**Job Description**
-**What is the opportunity?**
-We are seeking a Data Engineer to build and maintain scalable data pipelines supporting enterprise analytics and reporting. The role will focus on developing ETL/ELT pipelines using Informatica and dbt, ensuring reliable and efficient data integration across multiple enterprise systems. The Data Engineer works with department and lines of business subject matter expert (SMEs) across the enterprise to meet departmental and organizational objectives. The engineer will follow end-to-end process standards and guidelines to ensure accurate and efficient build out of data pipeline architecture within project timeframes.
-  
-  
-**What will you do?**
+6b1a7c2eb06e653f,Senior Data Engineer,RBC,"Toronto, Ontario, Canada",0,,2026-10-23,"[""linkedin"", ""indeed""]",https://www.linkedin.com/jobs/view/4454037879,https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195020&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195020%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D09c8cc2f-f8e9-11f1-b290-cba0f9986c8d%26rx_job%3DR-0000195020%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261216T200439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic,50,"Free scorer: your resume shows 2 of 13 listed skills (Python, Git).","[""SQL"", ""Express"", ""Snowflake"", ""Databricks"", ""Airflow"", ""dbt"", ""ETL"", ""ELT"", ""Data Modeling"", ""CI/CD"", ""Agile""]",new,2026-10-23T16:28:16+00:00,2026-10-29T00:46:53+00:00,"[""Python"", ""Git""]",,senior,li-4454037879,linkedin,"**Job Description**
 
-* Design and implement data ingestion and transformation pipelines.
-* Develop ETL workflows using Informatica IICS.
-* Build transformation models and data pipelines using dbt.
-* Develop optimized SQL transformations for large datasets.
-* Implement data quality checks and validation logic within ETL pipelines.
-* Monitor data pipelines and troubleshoot production issues.
-* Collaborate with data analysts and architects to design scalable data models.
-* Document data lineage, transformations, and technical architecture.
-* Participate in Agile development processes and code reviews.
+**WHAT IS THE OPPORTUNITY?**
 
-**What do you need to succeed?**
+We are seeking a Senior Data Engineer in Toronto to build and operate trusted, governed data solutions on Snowflake using dbt, Python, and SQL.
+
+This role owns the data engineering lifecycle from ingestion to production support, serves as the dbt subject-matter expert, and applies the AI-Driven Development Lifecycle (AIDLC) to accelerate delivery.
+
+The ideal candidate combines deep dbt and Snowflake expertise with orchestration and Unix skills in a regulated banking environment.
+
+**WHAT WILL YOU DO?**
+
+* Build and maintain scalable pipelines and transformations on Snowflake using dbt, Python, and SQL.
+* Turn requirements and source-to-target specifications into staging, intermediate, and consumption layers.
+* Guide teams on dbt project structure, modeling patterns, testing, documentation, and code review.
+* Develop reusable macros, incremental models, and snapshots.
+* Implement dbt tests and controls, and resolve data issues at the root cause.
+* Maintain documentation, metadata, and lineage for governed, reusable data products.
+* Orchestrate and schedule pipelines using Airflow, Dagster, or CAWA; monitor pipelines, resolve incidents, and maintain runbooks.
+* Manage code through Git and CI/CD with controlled promotion across environments.
+* Apply AIDLC: AI agents generate dbt code, tests, and documentation from DDL and source-to-target specs, with independent review and human-governed deployment.
+* Mentor engineers and partner with analysts, data scientists, and product owners.
+
+**WHAT DO YOU NEED TO SUCCEED?**
+
 **Must have:**
 
-* Bachelor’s degree in a related field (e.g., Computer Science, Business, Engineering) or equivalent experience.
-* 3–6 years’ experience in data engineering or ETL development.
-* Hands-on experience with Informatica ETL tools.
-* Experience with dbt and ELT-based transformation frameworks.
-* Strong SQL skills and understanding of data modeling concepts.
-* Experience working with enterprise data warehouses or cloud platforms.
-* Experience with source control (Git), testing frameworks, and CI/CD pipelines.
-* Experience working in Agile engineering environments.
+* 5+ years of experience in data engineering or analytics engineering.
+* Hands-on experience building production dbt projects, including models, tests, macros, and documentation.
+* Proven ability to consult on dbt best practices and mentor engineers.
+* Strong Python proficiency for data pipelines and automation.
+* Hands-on experience with orchestration tools such as Airflow, Dagster, or CAWA.
+* Strong Unix/Linux and shell scripting skills.
+* Strong SQL skills and practical Snowflake experience.
+* Experience with Git, CI/CD, and AI-assisted engineering (AIDLC).
 
-**Nice to have**
-:
-  
-  
+**Nice-to-have:**
 
-* Experience with Snowflake, Databricks, or cloud data platforms.
-* Experience with Python.
-* Familiarity with data orchestration tools (Airflow, Control-M).
-* Experience in banking or financial services data environments.
+* Experience with real-time data processing, including pub/sub and CDC, and Informatica Cloud (IICS).
+* Snowflake streams and tasks, masking policies, and Snowpark.
+* Experience with data observability and lineage tools.
+* Experience in financial services or another regulated industry.
 
-**What’s in it for you?**
+**What's in it for you?**
+
 We thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. We care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual.
-  
-  
 
-* A comprehensive Total Rewards Program including bonuses and flexible benefits, competitive compensation, commissions, and stock where applicable.
-* Leaders who support your development through coaching and managing opportunities.
-* Ability to make a difference and lasting impact.
-* Work in a dynamic, collaborative, progressive, and high-performing team.
-* A world-class training program in financial services.
+* A comprehensive Total Rewards Program including bonuses and flexible benefits, competitive compensation, commissions, and stock where applicable
+* Leaders who support your development through coaching and managing opportunities
+* Ability to make a difference and lasting impact
+* Work in a dynamic, collaborative, progressive, and high-performing team
+* Opportunities to do challenging work
+* Opportunities to take on progressively greater accountabilities
+* Access to a variety of job opportunities across business
 
-#TECHPJ
-  
-  
+#LI-POST
+
+#TechPJ
+
 **Job Skills**
-Application Development, Application Integrations, Application Maintenance, Applications Architecture, Detail-Oriented, Enterprise Application Delivery, Group Problem Solving, Programming Languages, Software Development Life Cycle (SDLC), System Applications
-  
-  
+
+Big Data Management, Cloud Computing, Database Development, Data Mining, Data Warehousing (DW), ETL Processing, Group Problem Solving, Quality Management, Requirements Analysis
+
 **Additional Job Details**
+
 **Address:**
+
 180 WELLINGTON ST W:TORONTO
-  
-  
+
 **City:**
+
 Toronto
-  
-  
+
 **Country:**
+
 Canada
-  
-  
+
 **Work hours/week:**
+
 37.5
-  
-  
+
 **Employment Type:**
+
 Full time
-  
-  
+
 **Platform:**
+
 TECHNOLOGY AND OPERATIONS
-  
-  
+
 **Job Type:**
+
 Regular
-  
-  
+
 **Pay Type:**
+
 Salaried
-  
-  
+
 **Posted Date:**
-2026-03-20
-  
-  
+
+2026-12-15
+
 **Application Deadline:**
-2026-10-29
-  
-  
-**Note**
-**:**
-*Applications will be accepted until 11:59 PM on the day prior to the application deadline date above*
+
+2027-01-30
+
+**Note****:** *Applications will be accepted until 11:59 PM on the day prior to the application deadline date above*
+
 **Our Employment Opportunities**
+
 At RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all.
+
+**Join our Talent Community**  
   
+Stay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you.  
   
-**Join our Talent Community**
-Stay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you.
-  
-  
-Expand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com</a/span>
-  
-  
+Expand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com.
+
 RBC is presently inviting candidates to apply for this existing vacancy. Applying to this posting allows you to express your interest in this current career opportunity at RBC. Qualified applicants may be contacted to review their resume in more detail."
 d2855579e4c134e8,Senior Data Engineer - Microsoft Data & AI,TTEC Digital,"Toronto, Ontario, Canada",0,,2026-10-23,"[""linkedin""]",https://www.linkedin.com/jobs/view/4474305401,,47,Free scorer: your resume shows 1 of 9 listed skills (Python).,"[""SQL"", ""Databricks"", ""PySpark"", ""Data Modeling"", ""Statistics"", ""Azure"", ""CI/CD"", ""Security""]",new,2026-10-23T16:28:16+00:00,2026-10-29T00:46:54+00:00,"[""Python""]",,senior,li-4474305401,linkedin,"At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive.
   
