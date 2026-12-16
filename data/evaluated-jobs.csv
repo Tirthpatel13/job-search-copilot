@@ -1,4 +1,1006 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+d70a13ac3eec0b5d,Data Engineer,Eli Lilly,"Toronto, ON, Canada",0,"CAD 83,250 - 128,700 /yearly",2026-12-16,"[""indeed""]",https://ca.indeed.com/viewjob?jk=ad27f82e634f1b51,https://careers.lilly.com/us/en/job/R-116856,58,"Free scorer: your resume shows 5 of 16 listed skills (Python, PostgreSQL, LLM, AWS).","[""SQL"", ""Redshift"", ""Databricks"", ""Spark"", ""ETL"", ""ELT"", ""Data Modeling"", ""CI/CD"", ""Jenkins"", ""Agile"", ""Security""]",new,2026-12-16T06:24:03+00:00,2026-12-16T06:24:19+00:00,"[""Python"", ""PostgreSQL"", ""LLM"", ""AWS"", ""GitHub Actions""]",,mid,in-ad27f82e634f1b51,indeed,"At Lilly, the work is demanding because patients are waiting. We unite caring with discovery to help make life better for people around the world, knowing that every decision, every detail, and every day matters. Headquartered in Indianapolis, Indiana, our over 50,000 employees around the globe take on complex challenges to discover and deliver life-changing medicines, strengthen how health is understood and managed, and support the communities we serve. This is hard, urgent, selfless work—but it’s work worth doing. If you’re driven by purpose and ready to bring your best to work that truly matters for patients, we invite you to join us.
+  
+  
+Technical Data Engineer
+  
+**Tech@Lilly | Eli Lilly and Company | Job Family:** Data Engineering | Location: Lilly Canada office, Toronto, Ontario (office-based)
+  
+  
+Position Summary
+  
+  
+The Technical Data Engineer is responsible for designing, developing, and maintaining scalable data solutions that ensure the availability, quality, and accessibility of data for analytics and business operations at Lilly Canada. This role plays a critical part in transforming raw data into curated, analytics-ready datasets including AI data readiness that support decision-making across the Commercial, Medical, Supply Chain, Patient Support, and PRA teams. Working closely with data scientists, analysts, data architects, and business stakeholders, the Technical Data Engineer builds and operates the data infrastructure that powers reporting, advanced analytics, and AI initiatives—ensuring data is reliable, well-governed, and delivered at scale.
+  
+  
+This is a hybrid role based out of our Toronto office, with an expectation of at least 10 days per month on-site, as agreed with your manager.
+  
+  
+At Lilly Canada, we have multiple levels for this position based on the candidate’s experience, background, and qualifications. The expected compensation is:
+  
+  
+
+* Level 1: $83,250 - $121,100
+* Level 2: $87,750 - $128,700
+
+This role is eligible for additional forms of compensation, such as participation in the Lilly Bonus Program.
+  
+  
+This posting is for an existing vacancy.
+  
+  
+Key Responsibilities
+  
+  
+
+* Design, develop, and maintain scalable data pipelines and ETL/ELT workflows that ingest, transform, and deliver data from diverse sources to analytics and operational platforms.
+* Leverage agents and AI to evaluate and build out data products for Commercial, Medical, Supply Chain, Patient Support, and PRA teams.
+* Build and optimize data models—including conceptual, logical, physical, dimensional, and semantic graph designs—to support business intelligence, reporting, and advanced analytics use cases.
+* Select, configure, and manage database systems and storage solutions, optimizing schemas, indexing strategies, and query performance for large-scale datasets.
+* Clean, validate, and transform raw data from Commercial, Medical, Supply Chain, Patient Support, and PRA sources into curated, reusable datasets, enforcing data quality standards and ensuring consistency across systems and consumers.
+* Implement and maintain data security measures including access controls, encryption, masking, and audit logging in alignment with organizational policies and Canadian privacy requirements, including PIPEDA.
+* Collaborate with data scientists, analysts, data architects, and business stakeholders to understand data needs and translate them into reliable, scalable technical solutions.
+* Provide technical support for local AI tools, including ELA and LARA, by managing their data, resolving data and integration issues, and partnering with the Canada AI program team.
+* Support cloud data platform engineering on AWS, including all data solutions maintain cloud-native architectures and modern data ingestion patterns.
+* Apply data governance practices including metadata management, data lineage tracking, master data management, and data catalog maintenance to ensure data trustworthiness across the enterprise.
+* Troubleshoot and resolve issues in data pipelines, storage systems, and integration layers, diagnosing root causes and implementing durable fixes.
+* Develop and maintain technical documentation for data processes, pipeline designs, data models, and system configurations to support operational continuity and knowledge sharing.
+* Evaluate and recommend design patterns, performance optimizations, and deployment strategies, applying engineering best practices including CI/CD, version control, and automated testing.
+* Partner with Canada business intelligence, data governance, and global data teams to align local data work with enterprise standards.
+
+Basic Qualifications
+  
+  
+
+* Bachelor’s degree in Computer Science, Data Science, Engineering, or a STEM-related field.
+* 5 years of experience in data engineering, with demonstrated proficiency in statistical methods, ETL/ELT development, data modeling, and relational schema design.
+* Legally authorized to work in Canada and able to work on-site at the Lilly Canada office in Toronto, Ontario.
+
+Preferred Qualifications
+  
+  
+
+* Experience designing large-scale data models, with deeper expertise in ontology development, semantic graphs, and advanced schema design patterns.
+* Strong proficiency in SQL and experience with multiple database technologies (e.g., PostgreSQL, Redshift, Aurora, Athena, or equivalent).
+* Demonstrated experience designing large-scale data models across conceptual, logical, physical, and dimensional representations using tools such as ER/Studio, Erwin, or equivalent.
+* Experience with modern data architecture patterns including data lakehouse, data warehousing, and big data platforms.
+* Familiarity with cloud platforms (AWS) and experience supporting cloud data.
+* Understanding of data governance, master data management, data quality frameworks, and business intelligence principles.
+* Strong communication skills with the ability to collaborate effectively across geographically dispersed, cross-functional teams.
+* Proficiency in Python and distributed data processing frameworks such as Apache Spark for large-scale data transformation and pipeline development.
+* Experience with modern lakehouse platforms such as Databricks, Delta Lake, or Apache Iceberg.
+* Familiarity with Agile development practices, CI/CD tooling (Jenkins, GitHub Actions), and infrastructure automation platforms.
+* Experience in a regulated industry such as pharmaceutical, biotech, or healthcare, with knowledge of GxP, Health Canada requirements, PIPEDA, or equivalent data compliance standards.
+* Experience with data cataloging and lineage tools (e.g., Collibra, Alation, Apache Atlas) and implementing enterprise-wide metadata management solutions.
+* AWS Solutions Architect certification, or equivalent cloud data platform credential.
+* Prior experience working within or alongside a formal data governance or data architecture function.
+* Experience supporting AI-enabled tools, including LLM or agent-based solutions, in production.
+* Experience with Canadian Commercial, Medical, Supply Chain, or Patient Support data in a pharmaceutical or healthcare setting.
+
+Lilly is dedicated to helping individuals with disabilities to actively engage in the workforce, ensuring equal opportunities when vying for positions. If you require accommodation to submit a resume for a position at Lilly, please complete the accommodation request form (https://careers.lilly.com/us/en/workplace-accommodation) for further assistance. Please note this is for individuals to request an accommodation as part of the application process and any other correspondence will not receive a response.
+  
+  
+Lilly does not discriminate on the basis of age, race, color, religion, gender, sexual orientation, gender identity, gender expression, national origin, protected veteran status, disability or any other legally protected status.
+  
+  
+Actual compensation will depend on a candidate’s education, experience, skills, and geographic location. The anticipated wage for this position is
+  
+$83,250 - $128,700 — Canada
+  
+Full-time equivalent employees may also be eligible for a company bonus (depending, in part, on company and individual performance). In addition, Lilly offers a comprehensive benefit program to eligible employees, including eligibility to participate in a pension plan; vacation benefits; eligibility for healthcare benefits; flexible benefits (if applicable) life insurance and death benefits; certain time off and leave of absence benefits; and well-being benefits (e.g., employee assistance program, fitness benefits, and employee clubs and activities). Lilly reserves the right to amend, modify, or terminate its compensation and benefit programs in its sole discretion and Lilly’s compensation practices and guidelines will apply regarding the details of any promotion or transfer of Lilly employees.
+  
+  
+#WeAreLilly"
+f3813d9a0dd0a0ae,Forward Deployed - Data Engineer,ShyftLabs,"Toronto, ON, Canada",0,"CAD 120,000 - 140,000 /yearly",2026-12-16,"[""indeed""]",https://ca.indeed.com/viewjob?jk=43454d67139b2044,https://jobs.lever.co/shyftlabs/212be621-c703-464e-a7dc-58111f6d02a5?lever-source=Indeed,60,"Free scorer: your resume shows 4 of 12 listed skills (Python, AWS, Lambda, S3).","[""SQL"", ""Redshift"", ""Databricks"", ""Spark"", ""Airflow"", ""ETL"", ""ELT"", ""CI/CD""]",new,2026-12-16T06:24:03+00:00,2026-12-16T06:24:19+00:00,"[""Python"", ""AWS"", ""Lambda"", ""S3""]",,mid,in-43454d67139b2044,indeed,"### **About ShyftLabs**
+
+At ShyftLabs, we live and breathe data. Since 2020, we’ve been helping Fortune 500 companies unlock growth with cutting-edge digital solutions that transform industries and create measurable business impact. We’re growing fast and we’re looking for passionate problem-solvers who are ready to turn big ideas into real outcomes.
+
+### **The Opportunity**
+
+We are seeking a Data Engineer to join a client-focused engagement, with responsibilities split evenly between production support and technical/development work. This role requires 2–4 years of hands-on experience in data engineering, strong proficiency in Python, SQL, and Spark, and prior exposure to client-based project environments. The ideal candidate will be comfortable balancing operational support duties with building and optimizing data pipeline.
+
+### **What You'll Be Doing**
+
+* Provide day-to-day support (50%) for existing data pipelines, jobs, and platforms monitoring, troubleshooting, and resolving issues to ensure smooth operations
+* Design, build, and maintain (50%) scalable data pipelines and ETL/ELT workflows using Python, SQL, and Spark
+* Collaborate with cross-functional and client teams to understand data requirements and translate them into technical solutions
+* Perform root-cause analysis on data/pipeline issues and implement fixes with minimal downtime
+* Optimize existing data workflows for performance, reliability, and cost-efficiency
+* Document processes, pipeline architecture, and support runbooks for knowledge continuity
+* Participate in on-call/support rotations as needed for the client engagement
+* Work with Databricks and/or AWS cloud environments where applicable to build or support data solutions
+
+### **What You'll Bring**
+
+* 2–4 years of experience in a Data Engineering role
+* Strong proficiency in Python and SQL
+* Hands-on experience with Apache Spark
+* Prior experience working on client-based projects (mandatory)
+* Ability to work across both support and development responsibilities
+* Strong problem-solving and communication skills for client-facing situations
+
+### **Nice to Have**
+
+* Experience working with Databricks
+* Familiarity with AWS Cloud services (e.g., S3, Glue, EMR, Lambda, Redshift)
+* Exposure to CI/CD pipelines for data engineering workflows
+* Experience with workflow orchestration tools (e.g., Airflow)
+
+### **Salary Range**
+
+* $120,000 - $140,000 (CAD)
+
+Why You’ll Love Working at ShyftLabs
+
+At ShyftLabs, your work matters. We’re a growing data product company making a big impact with Fortune 500 clients and as we scale, you’ll have the chance to shape solutions, influence strategy, and grow your career alongside us.
+
+Here’s what you can expect when you join our team:
+
+* Hybrid Flexibility: Enjoy a hybrid model with three days per week in our Toronto office.
+
+* Downtown Toronto Office: Work in the heart of the city.
+
+* Growth & Learning: Access extensive learning and development resources to keep leveling up your skills.
+
+Inclusion at ShyftLabs
+
+We’re building something big, and we want you on the journey with us. If you’re ready to use data and innovation to make an impact, apply today and let’s grow together.
+
+ShyftLabs is an equal-opportunity employer committed to creating a safe, diverse, and inclusive environment. We encourage applicants of all backgrounds including ethnicity, religion, disability status, gender identity, sexual orientation, family status, age, and nationality to apply. If you require accommodation during the interview process, let us know and we’ll be happy to support you."
+1d6ab9a84c47c14b,"Data Engineer - Parental Leave 18-Month Contract - Toronto, ON",Flight Centre Travel Group,"Toronto, ON, Canada",0,"CAD 115,000 - 120,000 /yearly",2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=2cc96a002c9a78dd,https://careers.pageuppeople.com/889/cw/en/job/533898/data-engineer-parental-leave-18month-contract-toronto-on,46,Free scorer: your resume shows 1 of 10 listed skills (Python).,"[""SQL"", ""SQL Server"", ""Spark"", ""PySpark"", ""Power BI"", ""Azure"", ""CI/CD"", ""Agile"", ""Security""]",new,2026-12-16T06:24:03+00:00,2026-12-16T06:24:19+00:00,"[""Python""]",,mid,in-2cc96a002c9a78dd,indeed,"**Job no:** 533898
+  
+**Brand:** Product and Technology
+  
+**Work type:** Fixed Term Contract
+  
+**Location:** Ontario
+  
+**Categories:** Digital and Technology
+
+**Data Engineer - Parental Leave 18-Month Contract**
+
+Flight Centre Travel Group (FCTG) is one of the world’s largest travel retailers and corporate travel managers. The company, which is headquartered in Brisbane, Australia has company-owned leisure and corporate travel business in 23 countries, spanning Australia, New Zealand, the Americas, Europe, the United Kingdom, South Africa, the United Arab Emirates and Asia. FCTG also operates a global corporate travel management network, which extends to more than 90 countries through company-owned businesses and independent licensees. The company opened its first leisure travel shop in Sydney, Australia in 1982 and listed on the Australian Securities Exchange in 1995. Our purpose is to “open up the world for those who want to see”. Every day, we give people all around the world the opportunity to experience something really amazing – travel!
+
+  
+
+To learn more about Flight Centre Travel Group please click HERE
+
+  
+
+**About The Opportunity**
+
+Ready to build the data solutions that power smarter business decisions? Join Flight Centre Travel Group as a Data Engineer II and help shape the future of our data platform.
+
+You'll design and optimize scalable data pipelines, leverage Microsoft Azure technologies, and play a key role in driving architectural decisions, performance, and security. Beyond hands-on engineering, you'll mentor fellow engineers and help establish technical standards that support innovation.
+
+You'll thrive in an open, Agile environment that combines a startup mindset with the stability of a leading global travel company.
+
+**Key Responsibilities**
+
+* Design, develop, and maintain scalable data pipelines that support business analytics and system integrations.
+* Build reliable, secure, and cost-efficient data storage and processing solutions using Microsoft Azure.
+* Optimize large-scale data transformations, improving processing performance, reliability, and cost efficiency.
+* Diagnose and resolve complex database and pipeline performance issues through root-cause analysis.
+* Establish and promote secure coding practices across the data platform.
+* Contribute to technical architecture, design decisions, and engineering standards.
+* Mentor mid-level engineers, sharing technical expertise and best practices.
+* Collaborate with cross-functional teams to translate business requirements into effective data solutions.
+* Participate in Agile ceremonies, including standups, sprint planning, and retrospectives.
+* Partner with documentation teams to develop clear, accurate technical documentation.
+* Contribute to a safe, inclusive, and accessible work environment where all Flighties feel welcomed, respected, and supported to thrive.
+* Other duties and tasks as assigned
+  
+
+**Experience & Qualifications**
+
+* 5+ years of professional data engineering experience.
+* 2+ years of hands-on experience with Apache Spark.
+* Demonstrated experience designing, developing, and optimizing large-scale data pipelines and transformations.
+* Deep understanding and practical experience with Lakehouse architecture.
+* Strong proficiency with Azure Synapse Analytics and Azure Data Factory.
+* Advanced Python programming skills, particularly PySpark.
+* Experience developing solutions using SQL Server.
+* Hands-on experience with Azure Data Lake and Azure Blob Storage.
+* Experience delivering technical solutions within Agile environments.
+* Strong troubleshooting, analytical, and problem-solving capabilities.
+* Ability to contribute to technical decisions and support the development of other engineers.
+
+**Preferred Qualifications**
+
+* Experience with Power BI and/or Microsoft Fabric.
+* Knowledge of compliance standards such as PCI, GDPR, or ISO.
+* Familiarity with DevOps practices and CI/CD pipelines.
+* Experience working with travel industry data and platforms.
+* Familiarity with AI-assisted and agentic coding tools, including the ability to critically evaluate generated outputs.
+  
+
+**Work Perks! - What’s in it for you:**
+
+FCTG is renowned internationally for having amazing perks and an even better culture. We understand that our people are our most valuable asset. It is the passion and dedication of our teams that keep the company on top of the industry ladder. It’s also why we offer some great employee benefits and perks outside of the norm.
+
+* **Have fun:** At the heart of everything we do at Flight Centre is a desire to have fun.
+* **Reward & Recognition:** Celebrate the success of yourself and others at our regular Buzz Nights and at the annual Global Gathering - You'll have to experience it to believe it!
+* **Use your smarts:** Our people use their quick thinking, expertise, and tenacity to always figure things out.
+* **Love for travel:** We were founded by people who wanted to travel and want others to do the same. That passion is something you can’t miss in our people or service.
+* **Personal connections:** We are a big business founded on personal relationships.
+* **Diversity, Equity & Inclusion**: Commitment to diversity, equity, and inclusion through initiatives like Diversity Day (paid leave to observe a holiday or cultural celebration of your choice) Employee Resource Groups (Racial Equity, Gender Equity, LGBTQ2IA+, Accessibility, Environmental Justice), DEI education initiatives, and equitable practices, including regular equity assessments and inclusive recruitment protocols.
+* **A career, not a job:** We offer genuine opportunities for people to grow and evolve
+* **We back our people all the way:** We are strongly committed to supporting every single employee in their professional and personal development.
+* **Giving Back:** Our Corporate Social Responsibility program supports nominated charities through volunteering and fundraising, complemented by our Office Environmental Program, LEED® Gold-certified office spaces, and 1 paid Volunteer Day per calendar year.
+  
+
+**Benefits Include:**
+
+* Generous paid time off policy
+* Travel perks/discounts
+* Health & Wellness Programs and Employee Financial Wellness Services
+* National/International Award Nights and Conferences
+* Group benefits including extended health care, dental and vision, gender affirming care, fertility care
+* Insurance including life, AD&D, critical illness, long term disability
+* Employee Assistance Program
+* RRSP/RPP with matching
+* Tuition Reimbursement Program
+* Employee Share Plan – Ability to purchase company stock on Australian Stock Exchange with partial company match, subject to terms and conditions
+* Global career opportunities in a network of brands and businesses
+  
+
+Location – Toronto, ON
+
+If this sounds like the opportunity you have been waiting for then .
+
+  
+
+For this position, we anticipate offering an annual salary of **$115,000 - $120,000.** Base salary is dependent on relevant factors, including experience, geographic location, and job requirements.
+
+This posting reflects an active vacancy that we are currently seeking to fill.
+
+We welcome applications from candidates with diverse experiences
+
+We thank all candidates for their interest; however, only those selected to continue in the process will be contacted.
+
+  
+
+As part of our recruitment process, we may use AI tools to assist in various stages, including the screening and assessment of applications. These tools support our evaluation of candidates based on role relevant qualifications, skills and experience. All decisions are made by our hiring team and stakeholders.
+
+  
+
+Our number one philosophy? Our people. Flight Centre Travel Group’s promise is to provide an environment with equality of respect, dignity and opportunity for all our employees. We value an inclusive and supportive workplace which truly reflects the diversity of our society.
+
+We are committed to providing a barrier-free pathway throughout our recruitment process. We welcome accommodation requests to make our hiring and onboarding experience as accessible as possible. Please advise us about accommodation needs at any point by contacting our Recruitment Team at fccareers@flightcentre.ca
+
+GBTA WINiT Top 50 Award Recipients (2018–2025)
+  
+CHHR: 5-Star DE&I Employer (2023, 2024, 2026)
+  
+Seramount, FCTG Mexico: Member of the Global Inclusion Index (2023–2025)
+  
+Newsweek: America’s Greatest Workplaces for Diversity (2024)
+  
+Benefits Canada: Health/Wellness Program and Mental Health Program (2023, 2025)
+  
+✈️ OutThere Awards: Inclusive Travel Finalist (2025)
+  
+Canadian HR Awards: Excellence in Diversity and Inclusion Awardee (2025)
+  
+2026 Disability Index®: *World’s Top Disability Inclusive Business*
+
+#LI-KB1#LI-Onsite
+
+**Applications close:** 15 Jan 2027 Eastern Standard Time"
+4ae382f40551d624,Senior Data Engineer,ZS Associates,"Toronto, ON, Canada",0,,2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=8e42736048784e30,https://jobs.zs.com/jobs/93723/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f,55,"Free scorer: your resume shows 3 of 12 listed skills (Python, AWS, Lambda).","[""SQL"", ""Snowflake"", ""Databricks"", ""Kafka"", ""Spark"", ""ETL"", ""ELT"", ""Data Modeling"", ""Azure""]",new,2026-12-16T06:24:03+00:00,2026-12-16T06:24:19+00:00,"[""Python"", ""AWS"", ""Lambda""]",,senior,in-8e42736048784e30,indeed,":
+
+**ZS** is a place where passion changes lives. As a management consulting and technology firm focused on improving life and how we live it, we transform ideas into impact by **bringing together data, science, technology** and **human ingenuity** to deliver better outcomes for all. Here you’ll work side-by-side with a powerful collective of thinkers and experts shaping life-changing solutions for patients, caregivers and consumers, worldwide. ZSers drive impact by bringing a **client-first mentality** to each and every engagement. We partner collaboratively with our clients to develop custom solutions and technology products that create value and deliver company results across critical areas of their business. Bring your curiosity for learning, bold ideas, courage and passion to drive life-changing impact to ZS.
+
+  
+:
+
+We're looking for a **S****enior Data Engineer** with **Biopharma****, Bio-Tech, or Life Sciences** experience to own the **design and delivery of enterprise data platforms**: the foundation our clients' analytics and AI solutions run on.
+
+**What You'll Do:**
+
+* Lead **end-to-end design, build, and deployment** of **scalable data platforms** and **warehouses on Databricks, AWS, and Azure****.**
+* Be the technical face of the program: **lead client discussions** and turn business needs into engineering decisions.
+* Stay hands-on while mentoring engineers and setting standards through design and technical reviews.
+* Design and optimize pipelines, ETL/ELT, integrations, and data models.
+* Help take GenAI and agentic solutions from prototype to production.
+
+**What** **You****’ll****B****ring:**
+
+* 10+ years of professional experience in data or software engineering.
+* Deep hands-on experience with **Databricks, SQL, Python, ETL/ELT, data modeling, and warehousing****.**
+* Led **enterprise data platform or warehouse deployment** led end to end (Snowflake / Databricks).
+* **AWS and/or Azure**, including cloud-native services like ECS and Lambda.
+* Strong client-facing communication.
+* Supply chain data domain experience, Spark/Kafka, agentic frameworks, AWS or Databricks certifications preferred.
+
+:
+
+**How you’ll grow:**
+
+* Cross-functional skills development & custom learning pathways
+* Milestone training programs aligned to career progression opportunities
+* Internal mobility paths that empower growth via s-curves, individual contribution and role expansions
+
+**Perks & Benefits:**
+
+At ZS, your growth matters. We offer a comprehensive total rewards package that supports your health and well‑being, financial future, time away, and professional development. With robust skills‑building programs, multiple career progression paths, internal mobility, and a deeply collaborative culture, you’ll have the opportunity to do meaningful work, expand your capabilities, and thrive as part of a global community. For details on total rewards in Canada, visit ZS Canada office locations | Where we work | ZS.
+
+**Hybrid working model:**
+
+We are committed to giving our employees a flexible and connected way of working. A flexible and connected ZS allows us to combine work from home and on-site presence at clients/ZS offices for the majority of our week. The magic of ZS culture and innovation thrives in both planned and spontaneous face-to-face connections.
+
+**Travel:**
+
+Travel is a requirement at ZS for client facing ZSers; business needs of your project and client are the priority. While some projects may be local, all client-facing ZSers should be prepared to travel as needed. Travel provides opportunities to strengthen client relationships, gain diverse experiences, and enhance professional growth by working in different environments and cultures.
+
+**Considering applying?**
+
+At ZS, we honor the visible and invisible elements of our identities, personal experiences, and belief systems—the ones that comprise us as individuals, shape who we are, and make us unique. We believe your personal interests, identities, and desire to learn are integral to your success here. We are committed to building a team that reflects a broad variety of backgrounds, perspectives, and experiences. Learn more about our inclusion and belonging efforts and the networks ZS supports to assist our ZSers in cultivating community spaces and obtaining the resources they need to thrive.
+
+If you’re eager to grow, contribute, and bring your unique self to our work, we encourage you to apply.  
+  
+ZS is an equal opportunity employer and is committed to providing equal employment and advancement opportunities without regard to any class protected by applicable law.  
+  
+To complete your application:  
+Candidates must possess or be able to obtain work authorization for their intended country of employment. An on-line application, including a full set of transcripts (official or unofficial), is required to be considered.  
+  
+NO AGENCY CALLS, PLEASE.  
+  
+Find Out More At:  
+www.zs.com"
+bef759bd622e82c8,Data Engineer,Heart & Stroke,"Remote, Canada",1,"CAD 67,000 - 82,500 /yearly",2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=ab564c3c4e5e2d68,https://heartandstroke.applytojob.com/apply/zSHGvpMrP6/Data-Engineer?source=INDE&~,59,"Free scorer: your resume shows 2 of 6 listed skills (Python, GitHub Actions).","[""SQL"", ""ETL"", ""Azure"", ""CI/CD""]",new,2026-12-16T06:24:00+00:00,2026-12-16T06:24:20+00:00,"[""Python"", ""GitHub Actions""]",,mid,in-ab564c3c4e5e2d68,indeed,"**Who we are**
+
+At Heart & Stroke our mission is to promote health, save lives and enhance recovery. We are committed to a culture that exemplifies our core values: champion health, practice humility, embrace change, drive impact, learn and grow and be heartfelt as we work together to beat heart disease and stroke.
+
+We believe in equity, diversity and inclusion ― it’s embedded in our values and core mission work to support all people in Canada to lead healthier lives. We are committed to applying this principle to cultivate a welcoming environment that embraces diversity among our employees. Candidates from diverse backgrounds, including but not limited to, Indigenous peoples, racialized communities, 2SLGBTQIA+ communities, women, and people living with disabilities are encouraged to apply.
+
+To learn more about our mission, values, commitment to EDI, and the difference Heart & Stroke makes in the lives of people in Canada at every age, please visit our website.
+
+**The opportunity**
+
+Please note, candidates can work from anywhere in Canada.
+
+The Data Engineer plays a vital role in supporting the organization’s data-driven initiatives by contributing to the design, development, and delivery of robust data engineering solutions. This position is responsible for implementing data pipelines, optimizing database architectures, and collaborating with cross-functional teams to translate business requirements into technical solutions.
+
+The role emphasizes hands-on technical work, adherence to best practices, and continuous improvement in data engineering processes. Role requires someone who is detail-oriented, analytical, and passionate about data technologies This role will work closely under the mentorship of the Data Architect and cross functionally with the PMO and other IT colleagues to ensure successful implementation of data engineering projects. They thrive in collaborative environments, adapt quickly to new tools and approaches, and communicate effectively with both technical and non-technical stakeholders.
+
+**How you will make an impact every day**
+
+Project Delivery and Solution Implementation
+
+* Lead or co-lead the end-to-end delivery of data engineering projects and solutions, ensuring quality and performance
+* Take ownership of key components in the design and development of technology solutions, proactively identifying and resolving technical challenges
+* Drive improvements in database architecture, integration solutions, and data governance initiatives
+* Oversee the transition of projects through discovery, delivery, onboarding, and transition to business-as-usual operations
+
+Data Engineering and Quality
+
+* Champion data engineering methodologies and processes, helping to refine and optimize workflows
+* Participate in code reviews and set standards for code quality, performance, and maintainability
+* Provide accurate project estimation and delivery timelines, leveraging experience to anticipate risks and dependencies
+
+Technical Leadership and Collaboration
+
+* Collaborate with cross-functional teams, acting as a technical lead on ETL projects and translating complex business requirements into scalable solutions.
+* Communicate technical deliverables to stakeholders, bridging gaps between technical and business teams
+* Negotiate with stakeholders to obtain agreement regarding requirements
+* Coach and mentor data analysts, sharing knowledge with the team and support skill development
+* Support Sr. Manager, Software development by providing feedback on data analyst performance at the end of a project.
+* Participate and contribute to Lessons Learned discussions.
+
+Platform and Solution Expertise
+
+* Optimize data pipelines using advanced SQL and scripting (Python or similar), ensuring performance and reliability
+* Integrate complex data sources (CRM, marketing automation, cloud platforms), and lead efforts in data migration
+* Execute the implementation of CI/CD pipelines, data governance, and monitoring tools across cloud environments
+
+**Who we need**
+
+Education
+
+* Post-secondary education (degree or diploma) in Computer Science or a related degree or diploma;
+
+Experience
+
+* 5+ years of professional experience in data engineering or a closely related field
+* Experience should include hands-on work with data pipelines, databases, and cloud technologies, as well as exposure to collaborative project delivery
+
+Skills
+
+* Strong SQL, including query optimization, and troubleshooting
+* Hands-on experience of ETL processes and data pipeline development
+* Proficiency in data engineering scripting (Python or similar)
+* Experience integrating and optimizing CRM platforms (Blackbaud CRM, Salesforce) and marketing automation platforms (Salesforce Marketing Cloud)
+* Ability to translate complex technical deliverables into business value and communicate with diverse stakeholders
+* Knowledge of cloud technologies and their application (Azure, Google)
+* Familiarity with CI/CD pipelines and automation tools (GitHub Actions)
+* Leadership in code reviews, mentoring, and process improvement
+* Ability to work in both a team environment and independently as required.
+* Excellent verbal, facilitation, and written communication skills
+* Perform well under pressure. Shows diplomacy, tact, and good judgment when conflict arises
+* Experience working in a collaborative development environment
+
+**What we offer**
+
+At Heart & Stroke, we make it a priority to foster a culture of caring by implementing practices and programs that foster respect, compassion, trust and attentiveness to our own and others’ health and well-being.
+
+This role offers a hiring range of $67,000 to $82,500, aligned with our compensation framework and your professional background. We believe that time off is integral to the personal health and wellness of our employees. We offer a generous paid time-off package including vacation days, personal days, wellness days, and paid company-wide closure between December 25 and January 1. We also provide competitive health, medical, dental and vision benefits, life insurance, disability benefits, an employee assistance program (EAP) and a defined contribution pension plan with employer matching. Our employees also enjoy a flexible working model and reimbursement for mobile phones and home office setup, as well as opportunities for professional development.
+
+**Apply now**
+
+If you want to join the fight to beat heart disease and stroke, please apply by sending your resume by December 29th at 12pm ET. Applicants must be currently residing in Canada and legally entitled to work in Canada.
+
+Only those candidates that qualify will be selected for an interview. Interviews may be conducted virtually or in-person. Selected candidates will be notified in advance if an in-person interview is required.
+
+**Accommodation**
+
+We are committed to fostering an inclusive, barrier-free and accessible environment. If you have been contacted for an interview and require accommodation to participate in the recruitment and selection process, please let us know and we will do our best to address your needs.
+
+zSHGvpMrP6"
+1a21d0b80ca703ac,Senior Data Engineer,Curinos,"Toronto, ON, Canada",1,"CAD 130,000 - 140,000 /yearly",2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=e2a277e2fde0ca96,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d6d36b1-bedf-4c57-88e7-3817e50bbf21&ccId=19000101_000001&jobId=619389&source=IN&lang=en_US,59,"Free scorer: your resume shows 5 of 15 listed skills (Python, AWS, Lambda, S3).","[""Java"", ""Scala"", ""SQL"", ""Bash"", ""Databricks"", ""Spark"", ""ETL"", ""ELT"", ""CI/CD"", ""Networking""]",new,2026-12-16T06:24:00+00:00,2026-12-16T06:24:20+00:00,"[""Python"", ""AWS"", ""Lambda"", ""S3"", ""Git""]",,senior,in-e2a277e2fde0ca96,indeed,"Curinos empowers financial institutions to put customers at the center of every decision. Our AI-first platform transforms proprietary data, advanced analytics and deep financial services expertise into timely recommendations - delivered right where teams work. The result: confident decisions, stronger customer relationships, and lasting, profitable growth.
+
+Curinos operates under a hybrid modality and has office locations in New York, Chicago, Boston, Toronto, and London. This role is open to hybrid/ remote candidates based in Canada
+
+**Job Description**
+
+Curinos is hiring a Sr. Data Engineer to join our Business and Wealth team. This team builds B2B SaaS applications that empower banks and broker-dealers to understand their customers and make intelligent decisions around pricing, product, and marketing. You’ll work with a diverse team of talented engineers, AI and ML scientists, and product managers to deliver data-driven and high-quality software solutions that draw on our proprietary data and metrics, all on a modern cloud-native stack.
+
+**Responsibilities**
+
+* Design, build, and maintain scalable and reliable Databricks-based data pipelines, including ingestion, storage, validation, governance, monitoring, and ELT patterns
+* Proactively identify opportunities and implement solutions to optimize pipeline operations, reduce cost, and eliminate manual work
+* Write clean, maintainable, efficient, modular, and portable code
+* Maintain and evangelize high standards in software and data engineering best practices (SDLC, testing, scaling, performance)
+* Work closely with product managers, data scientists, and software engineers to create and prepare datasets from disparate sources to support the development and delivery of cutting-edge ML models and interactive applications
+* Collaborate with analytics and product teams to translate business requirements, particularly in finance and pricing domains, into scalable data solutions
+* Conduct code reviews and provide feedback and guidance to peers
+* Contribute to documentation, data quality/observability, engineering standards, and best practices across the team.
+* Stay current with emerging technologies and industry best practices
+
+**Salary Range: $**130,000- $140,000 CAD (plus bonus)
+
+**Desired Skills & Expertise**
+
+Required
+
+* Advanced proficiency in Python and SQL, including query optimization.
+* Experience with Spark, including distributed computing and optimization.
+* Hands-on experience with Databricks building and managing production pipelines, working with Delta Lake and using workflow orchestration patterns.
+* Strong understanding of data engineering best practices (ETL/ELT, monitoring, observability, validations).
+* Working knowledge of core AWS data services, specifically S3[PS1] [SW2]
+* Strong analytical skills, including the ability to explore, interpret, and transform raw data into structured, high-quality datasets that support business decisions and advanced analytics
+* Minimum 3 years of professional experience.
+* Self-discipline, willingness to work independently, and eagerness to learn new skills, tools, and technologies.
+* Solid verbal and written communication skills.
+* Experience using Git and CI/CD processes to review, test, and deploy changes to data pipelines[PS3] [SW4]
+
+Nice-to-have
+
+* Bash scripting, comfort with shell scripting for pipeline automation and environment management[PS5] [SW6]
+* Experience working within banking and/or financial services
+* Basic knowledge of Scala and/or Java (or equivalent OO programming language)
+* Experience collaborating with BI or analytics teams to support reporting and/or metric delivery
+* Familiarity with other AWS tools and services (e.g., EKS, Lambda, Glue)
+
+**Why work at Curinos?**
+
+* Competitive benefits, including a range of Financial, Health and Lifestyle benefits to choose from
+* Flexible working options, including home working, flexible hours and part time options, depending on the role requirements – please ask!
+* Unlimited PTO policy, floating holidays, volunteering days and a day off for your birthday
+* Learning and development tools to assist with your career development
+* Work with industry leading Subject Matter Experts and specialist products
+* Regular social events and networking opportunities
+* Collaborative, supportive culture, including an active DE&I program
+* Employee Assistance Program which provides expert third-party advice on well-being, relationships, legal and financial matters, as well as access to counselling services
+
+**Applying**
+
+We know that sometimes the 'perfect candidate' doesn't exist, and that people can be put off applying for a job if they don't meet all the requirements. If you're excited about working for us and have relevant skills or experience, please go ahead and apply. You could be just what we need!
+
+If you need any adjustments to support your application, such as information in alternative formats, special requirements to access our buildings or adjusted interview formats please contact us at careers@curinos.com and we’ll do everything we can to help.
+
+**Inclusivity at Curinos**
+
+We believe strongly in the value of diversity and creating supportive, inclusive environments where our colleagues can succeed. As such, Curinos is proud to be an Equal Opportunity Employer. We do not discriminate on the basis of race, color, ancestry, national origin, religion, or religious creed, mental or physical disability, medical condition, genetic information, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity, gender expression, age, marital status, military or veteran status, citizenship, or other protected characteristics.
+
+[PS1]would this be required or nice to have?
+
+[SW2]S3 required, I’ll move other AWS to nice-to-have
+
+[PS3]Experience using Git and CI/CD practices to review, test, and deploy data engineering changes.
+
+[SW4]Added, thanks
+
+[PS5]Maybe experience working within banking/financial services domain can be a nice to have
+
+[SW6]I like it, added."
+0dd9f03e4d4b0bad,Senior Data Engineer,Heart & Stroke,"Remote, Canada",1,"CAD 80,000 - 110,000 /yearly",2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=7dae6cecf68b6062,https://heartandstroke.applytojob.com/apply/QarRbgIr8e/Senior-Data-Engineer?source=INDE&~,47,"Free scorer: your resume shows 2 of 19 listed skills (Python, Git).","[""SQL"", ""Snowflake"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Data Warehouse"", ""Tableau"", ""Power BI"", ""Machine Learning"", ""MLOps"", ""Statistics"", ""Azure"", ""CI/CD"", ""Unit Testing"", ""Security""]",new,2026-12-16T06:24:00+00:00,2026-12-16T06:24:21+00:00,"[""Python"", ""Git""]",,senior,in-7dae6cecf68b6062,indeed,"**Who we are**
+
+At Heart & Stroke our mission is to promote health, save lives and enhance recovery. We are committed to a culture that exemplifies our core values: champion health, practice humility, embrace change, drive impact, learn and grow and be heartfelt as we work together to beat heart disease and stroke.
+
+We believe in equity, diversity and inclusion ― it’s embedded in our values and core mission work to support all people in Canada to lead healthier lives. We are committed to applying this principle to cultivate a welcoming environment that embraces diversity among our employees. Candidates from diverse backgrounds, including but not limited to, Indigenous peoples, racialized communities, 2SLGBTQIA+ communities, women, and people living with disabilities are encouraged to apply.
+
+To learn more about our mission, values, commitment to EDI, and the difference Heart & Stroke makes in the lives of people in Canada at every age, please visit our website.
+
+**The opportunity**
+
+Please note, candidates can work from anywhere in Canada.
+
+The Senior Data Engineer is a hands-on technical leader responsible for the design, development, deployment, and operational support of secure, scalable, and high-performing enterprise data solutions.
+
+This position will play a key role in modernizing the organization’s data ecosystem, including migrating legacy data warehouse assets and integration processes to an enterprise Medallion Lakehouse architecture. The role requires deep practical experience with SQL, Python, PySpark, ETL/ELT frameworks, and enterprise code deployment using technologies such as Azure Data Factory, Azure Data Lake Storage Gen2, Azure Databricks, Azure Service Bus, and Delta Lake.
+
+The Senior Data Engineer will design and implement integrations between the enterprise data platform, fundraising, marketing automation, analytics, and reporting applications, including CRM and Salesforce Marketing Cloud. These integrations will enable trusted constituent and donor data products supporting segmentation, campaign activation, advanced analytics, and organizational reporting.
+
+Working closely with Data Architects, Data Scientists, Analytics and Reporting teams, Application Engineering, Infrastructure and Operations, Security, and business stakeholders, the Senior Data Engineer will translate conceptual designs and analytical prototypes into governed, automated, production-ready data products.
+
+The role requires strong technical ownership, attention to detail, sound engineering judgment, and the ability to communicate effectively with both technical and non-technical stakeholders. The successful candidate will also provide technical guidance and mentorship to other members of the data engineering team.
+
+**How you will make an impact every day**
+
+Enterprise Data Engineering and Lakehouse Migration
+
+* Lead or co-lead the end-to-end technical delivery of complex data engineering projects, from solution design and development through testing, deployment, operational transition, and production support
+* Design and implement scalable data pipelines within an enterprise Medallion Lakehouse architecture, including Bronze, Silver, and Gold data layers
+* Migrate legacy data warehouse assets, stored procedures, scripts, and manually operated processes to modern cloud-based data engineering frameworks
+* Develop batch, incremental, change-data-capture, file-based, API-based, and event-driven data integration solutions
+* Build and optimize production data pipelines using Azure Data Factory, ADLS Gen2, Azure Databricks, Azure Service Bus, Delta Lake, SQL, Python, and PySpark
+* Develop pipelines that support idempotency, replay, restartability, schema evolution, reconciliation, auditability, and controlled data reprocessing
+* Transform proof-of-concept code and analytical prototypes into modular, reusable, fault-tolerant, and supportable enterprise solutions
+* Participate in architecture, solution design, and technical review sessions, and provide recommendations related to integration patterns, scalability, security, performance, and operational readiness
+* Prepare accurate technical estimates and proactively identify delivery risks, dependencies, constraints, and potential operational impacts
+
+Data Quality, Deployment, and Operational Excellence
+
+* Establish and promote data engineering standards for coding, source control, testing, documentation, deployment, monitoring, and production support
+* Implement Git-based CI/CD development workflows, pull requests, peer reviews, automated testing, release approvals, and controlled code promotion across development, test, staging, and production environments
+* Develop and maintain unit testing, integration, regression, reconciliation, and data-quality tests for data pipelines and transformation logic
+* Develop operational logging, lineage, pipeline-run metadata, monitoring dashboards, automated alerts, and failure-notification mechanisms
+* Monitor production data pipelines and proactively investigate failures, delayed data, schema changes, performance degradation, and data-quality exceptions
+* Apply security-by-design principles, including least-privilege access, managed identities, service principals, secrets management, encryption, environment separation, and approved governance controls
+* Develop and maintain solution designs, source-to-target mappings, transformation specifications, deployment records, technical documentation, operational runbooks, and recovery procedures
+
+Data Integration, Modelling, and Analytics Enablement
+
+* Design and implement integrations between the enterprise data platform and CRM, fundraising, customer-engagement, and marketing automation applications
+* Develop secure and scalable integrations involving Blackbaud CRM, Salesforce Marketing Cloud, Content Management System, or comparable enterprise platforms
+* Translate customer or donor segmentation rules into reliable SQL, Python, or PySpark transformations operating on governed enterprise data
+* Implement inbound and outbound integration patterns using APIs, SFTP, database interfaces, files, event messaging, and scheduled extracts
+* Collaborate with Data Architects, Data Designers, Data Scientists, Analytics partners, and business subject-matter experts to implement conceptual and logical data models
+* Ensure that curated data products support consistent definitions and trusted use across machine learning, customer segmentation, reporting, and operational applications
+
+Technical Leadership, MLOps, and Reporting Modernization
+
+* Serve as a senior technical contributor and trusted advisor within the Data Platforms and Pipelines team
+* Lead or contribute to solution-design reviews, code reviews, technical walkthroughs, troubleshooting sessions, deployment planning, and knowledge-transfer activities
+* Coach and mentor Data Engineers, Data Analysts, and other technical colleagues in data engineering standards, development practices, and production support
+* Productionize approved feature-engineering and model-scoring logic using governed SQL, Python, and PySpark pipelines
+* Support MLOps processes for experiment tracking, model registration, versioning, testing, deployment, scheduled inference, monitoring, rollback, and retraining
+* Collaborate with Data Scientists to implement monitoring for data drift, feature drift, concept drift, prediction drift, model-performance degradation, inference failures, and model availability
+* Support the assessment and migration of legacy Power BI, Tableau, Microsoft SSRS, OLAP cube, semantic-model, and enterprise-reporting solutions
+* Contribute to report inventory, dependency analysis, prioritization, remediation, performance optimization, parallel validation, user acceptance testing, cutover, and legacy decommissioning
+* Communicate technical designs, risks, dependencies, trade-offs, and recommendations clearly to technical and non-technical stakeholders
+
+**Who we need**
+
+Education
+
+* Bachelor’s degree in Data Science, Computer Science, Statistics, Mathematics, Engineering, or a related quantitative field required  
+  Master’s degree in a related discipline is preferred or an equivalent combination of education and experience
+* Microsoft Azure, Databricks, Data engineering, DevOps, analytics, or related professional certifications are considered assets
+
+Experience
+
+* Minimum of 8 to 10 years of progressive, hands-on professional experience in data engineering, data integration, data warehouse development, or a closely related field
+* Extensive professional experience developing production data solutions using both SQL and Python.
+* Deep hands-on experience developing distributed data-processing solutions using Apache Spark and the PySpark framework.
+* Demonstrated delivery experience on an enterprise-wide data warehouse or Lakehouse modernization and migration initiative.
+* Practical experience implementing Bronze, Silver, and Gold data layers using Medallion architecture principles.
+* Deep hands-on experience with Azure Data Factory, Azure Data Lake Storage Gen2, Azure Databricks, Delta Lake, and related Microsoft Azure data services.
+* Experience deploying code in a corporate-controlled environment using source control, peer review, automated testing, CI/CD pipelines, environment segregation, approval gates, and formal production release controls.
+* Experience integrating an enterprise data warehouse or Lakehouse with CRM, fundraising, marketing automation, or customer-engagement applications.
+* Experience with Blackbaud CRM, Salesforce Marketing Cloud, or comparable enterprise platforms.
+* Demonstrated experience implementing dimensional data models in collaboration with Data Architects, Data Scientists, Analytics teams, and business subject-matter experts.
+* Experience translating conceptual and logical data models into production-ready physical models, including fact and dimension structures.
+* Experience building observable production solutions with data-quality controls, logging, lineage, monitoring, alerting, and documented recovery procedures.
+* Experience supporting multiple concurrent data initiatives and collaborating with technical and business stakeholders throughout the complete delivery lifecycle
+
+Skills
+
+* Demonstrated experience designing and delivering predictive, prescriptive, or machine learning models (e.g., forecasting, propensity, segmentation, risk modelling) in real-world business contexts
+* Expert-level SQL skills, including complex query development, performance tuning, query-plan analysis, data reconciliation, and troubleshooting
+* Advanced Python and PySpark development skills, including distributed processing, modular programming, reusable framework development, testing, debugging, exception handling, and performance optimization.
+* Strong understanding of Spark processing, partitioning, joins, shuffles, caching, file sizing, job parallelism, memory management, and distributed-computing principles.
+* Strong knowledge of data warehouse and Lakehouse architecture, Delta Lake, ETL/ELT patterns, metadata-driven processing, and Medallion design principles.
+* Advanced knowledge of dimensional data modelling, including star schemas, snowflake schemas, fact tables, dimensions, surrogate keys, conformed dimensions, and slowly changing dimensions.
+* Experience processing structured and semi-structured data formats, including Delta, Parquet, JSON, CSV, XML, and API payloads.
+* Experience with batch, incremental, change-data-capture, API-based, file-based, and event-driven integration patterns.
+* Strong practical knowledge of Azure Data Factory, ADLS Gen2, Azure Databricks, Delta Lake, and Databricks SQL.
+* Experience with CI/CD pipelines, Git-based workflows, pull requests, automated testing, environment-based configuration, approval gates, and deployment automation.
+* Knowledge of Azure identity and security practices, including managed identities, service principals, role-based access control, Azure Key Vault, private endpoints, and least-privilege access.
+* Experience with data cataloguing, lineage, security, and access governance. Experience with Microsoft Purview, Databricks Unity Catalog, or comparable technologies is an asset.
+* Knowledge of MLOps concepts, including experiment tracking, model registries, model and feature versioning, repeatable training, deployment, inference, performance monitoring, retraining, and rollback.
+* Familiarity with MLflow, Azure Machine Learning, Databricks Machine Learning, model serving, or comparable MLOps technologies is an asset.
+* Understanding of machine learning monitoring metrics, including data drift, feature drift, concept drift, prediction drift, accuracy, precision, recall, F1 score, ROC-AUC, PR-AUC, calibration, lift, gain, and regression error measures.
+* Hands-on experience with Power BI, Tableau, Microsoft SSRS, OLAP cubes, tabular models, semantic layers, or comparable business-intelligence technologies is an asset.
+* Understanding of report migration planning, including inventory, dependency analysis, rationalization, remediation, parallel validation, user acceptance testing, cutover, and decommissioning.
+* Strong analytical skills in data diagnostics, issue isolation, root-cause analysis, reconciliation, and performance troubleshooting.
+* Ability to translate complex business and analytical requirements into secure, scalable, and supportable technical solutions.
+* Demonstrated leadership in technical design, code reviews, mentoring, documentation, knowledge sharing, and engineering process improvement.
+* Ability to manage multiple priorities and work effectively both independently and within cross-functional teams.
+* Excellent written, verbal, facilitation, and presentation skills.
+* Ability to communicate complex technical concepts, risks, dependencies, and trade-offs to diverse technical and non-technical audiences.
+
+**What we offer**
+
+At Heart & Stroke, we make it a priority to foster a culture of caring by implementing practices and programs that foster respect, compassion, trust and attentiveness to our own and others’ health and well-being.
+
+This role offers a hiring range of $80,000 to $110,000, aligned with our compensation framework and your professional background. We believe that time off is integral to the personal health and wellness of our employees. We offer a generous paid time-off package including vacation days, personal days, wellness days, and paid company-wide closure between December 25 and January 1. We also provide competitive health, medical, dental and vision benefits, life insurance, disability benefits, an employee assistance program (EAP) and a defined contribution pension plan with employer matching. Our employees also enjoy a flexible working model and reimbursement for mobile phones and home office setup, as well as opportunities for professional development.
+
+**Apply now**
+
+If you want to join the fight to beat heart disease and stroke, please apply by sending your resume by December 29th at 12pm ET. Applicants must be currently residing in Canada and legally entitled to work in Canada.
+
+Only those candidates that qualify will be selected for an interview. Interviews may be conducted virtually or in-person. Selected candidates will be notified in advance if an in-person interview is required.
+
+**Accommodation**
+
+We are committed to fostering an inclusive, barrier-free and accessible environment. If you have been contacted for an interview and require accommodation to participate in the recruitment and selection process, please let us know and we will do our best to address your needs.
+
+QarRbgIr8e"
+32da145631c4dcc1,Senior Data Platform Engineering Specialist (Multi-Cloud),CGI,"Toronto, ON, Canada",0,"CAD 95,000 - 145,000 /yearly",2026-12-16,"[""indeed""]",https://ca.indeed.com/viewjob?jk=0e6058b13a20f41e,https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1490&BRID=1358704&sbdid=936,49,"Free scorer: your resume shows 6 of 39 listed skills (Python, PostgreSQL, AWS, Docker).","[""Java"", ""Scala"", ""SQL"", ""Bash"", ""SQL Server"", ""Oracle"", ""Snowflake"", ""BigQuery"", ""Redshift"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""Airflow"", ""dbt"", ""ETL"", ""ELT"", ""Tableau"", ""Power BI"", ""Looker"", ""Machine Learning"", ""MLOps"", ""Azure"", ""GCP"", ""Kubernetes"", ""Terraform"", ""Ansible"", ""CI/CD"", ""Jenkins"", ""GitLab"", ""CloudFormation"", ""Security"", ""Networking""]",new,2026-12-16T06:23:51+00:00,2026-12-16T06:24:22+00:00,"[""Python"", ""PostgreSQL"", ""AWS"", ""Docker"", ""GitHub Actions"", ""Git""]",,senior,in-0e6058b13a20f41e,indeed,"Location: Montréal or Toronto preferred (Hybrid, typically 2–3 days on site);  
+Languages: Bilingual (English/French) preferred  
+  
+Experience: 7+ years in data engineering, including 3+ years on a major cloud data platform (Azure, AWS, or GCP)  
+  
+Disciplines: Data Engineering & Lakehouse; Data & BI Engineering; Database & Data Operations; Machine Learning & AI Data Engineering  
+  
+Employment Type: Full-Time  
+  
+CGI is seeking an experienced Senior Data Platform Engineer to join our growing Data Platform Engineering consulting practice within the Emerging Technologies Business Consulting team.  
+  
+As a full-time member of CGI, you will become part of a collaborative team of architects, engineers, and consultants delivering enterprise technology solutions for some of Canada's leading public and private sector organizations, including banks, insurers, and government. While you may be assigned to one or more client engagements, you will remain a permanent member of CGI's Data Platform Engineering practice, collaborating with teammates, contributing to reusable data assets, and continuously developing your technical and consulting expertise.  
+  
+In this role, you will help clients modernize how they ingest, store, process, govern, and analyze data. You will design, implement, and support modern data platforms (Data Lakes, Data Warehouses, and Lakehouses) that improve data democratization, operationalize machine learning models, and drive business intelligence.  
+  
+Success in this role requires curiosity, adaptability, strong data engineering fundamentals, and a passion for continuous learning. Our clients run on different clouds and data platforms, so rather than specializing strictly in a single technology stack, you will apply sound DataOps principles to deliver scalable, secure data infrastructure across a variety of industries, cloud providers, and client environments. Microsoft Azure, AWS, and GCP are all in regular demand, and Azure is requested most often.
+
+**Your future duties and responsibilities**
+
+Data Platform Engineering  
+Design, build, and support scalable data platforms that enable batch and real-time data processing, analytics, and AI workloads.  
+  
+Implement and manage modern data architectures, including Lakehouses (e.g., Databricks, Microsoft Fabric), Cloud Data Warehouses (e.g., Snowflake, BigQuery, Redshift, Synapse), and robust ETL/ELT pipelines using cloud-native or open-source tooling.  
+  
+Develop reusable data platform capabilities that enable self-service data ingestion, transformation, and exploration for downstream analysts and data scientists.  
+  
+Optimize data storage, compute scaling, and query performance across large-scale distributed data systems.  
+  
+DataOps & Automation  
+Design and implement modern data delivery pipelines using CI/CD, Data as Code, and automation.  
+  
+Automate the provisioning of data infrastructure, workspace configuration, and data pipeline orchestration (e.g., using Apache Airflow, dbt, or cloud-native orchestrators).  
+  
+Improve data quality, pipeline reliability, operational stability, and engineering efficiency through automated testing and continuous improvement.  
+  
+Data Governance & Security  
+Implement robust data governance frameworks, fine-grained access controls, and data lineage tracking (e.g., Unity Catalog, Microsoft Purview, AWS Lake Formation, Google Dataplex).  
+  
+Integrate data security best practices throughout the data lifecycle, ensuring compliance, data masking, and secure data sharing for regulated clients.  
+  
+Support incident response for data pipelines, data quality root cause analysis, and capacity planning.  
+  
+Cloud & Infrastructure Engineering  
+Design, deploy, and support secure data solutions across public cloud environments (Azure, AWS, GCP).  
+  
+Implement foundational data infrastructure using Infrastructure as Code (IaC) such as Terraform, Bicep, or CloudFormation.  
+  
+Apply cloud networking, identity, resiliency, and cloud cost optimization (FinOps) best practices for data workloads.  
+  
+Innovation & Emerging Technologies  
+Evaluate emerging data technologies, table formats (e.g., Apache Iceberg, Delta Lake), and engineering practices that improve client outcomes.  
+  
+Contribute proof-of-concepts, reusable data accelerators, engineering assets, and innovation initiatives.  
+  
+Support enterprise adoption of Artificial Intelligence, MLOps, and Retrieval-Augmented Generation (RAG) capabilities by building the foundational data layers required to support them.  
+  
+Consulting & Collaboration  
+Partner directly with client stakeholders to understand business challenges and translate requirements into practical technical solutions.  
+  
+Collaborate with CGI architects, engineers, and consultants to deliver successful client outcomes.  
+  
+Participate in architecture reviews, technical workshops, design sessions, and strategic planning activities.  
+  
+Support proposals, technical estimates, proof-of-concepts, and solution development when required.  
+  
+Mentor intermediate data engineers and contribute to knowledge sharing across CGI's Data Platform Engineering practice.
+
+**Required qualifications to be successful in this role**
+
+These are the must-haves we screen on, so please show your years of hands-on experience for each. Equivalent experience with other technologies is welcome; tell us what you have used and for how long.  
+  
+At least one major cloud data platform in production (Azure, AWS, or GCP) and its native data services  
+  
+At least one lakehouse or warehouse platform in production (e.g., Databricks, Snowflake, Microsoft Fabric, BigQuery, Redshift)  
+  
+Python and advanced SQL  
+  
+ETL / ELT pipeline design and orchestration  
+  
+Git-based CI/CD for data workloads  
+  
+Data modelling, data quality, and data governance practices  
+  
+Data Platform Engineering  
+Experience with concepts such as:  
+  
+Data Lakes, Data Warehouses, and Lakehouse architectures  
+  
+ETL / ELT pipeline design and orchestration  
+  
+DataOps & CI/CD for Data  
+  
+Data Governance, Cataloging, and Lineage  
+  
+Distributed Data Processing  
+  
+Open Table Formats (Delta Lake, Iceberg)  
+  
+Representative Data Technologies  
+Hands-on expertise in the data platforms and tools of at least one major cloud, such as:  
+  
+Cloud-native data services (e.g., Azure Data Factory, Synapse, or Fabric; AWS Glue, EMR, or Redshift; GCP BigQuery, Dataflow, or Dataproc)  
+  
+Lakehouse and warehouse platforms (e.g., Databricks / Apache Spark, Snowflake)  
+  
+Orchestration and transformation (e.g., Apache Airflow, dbt)  
+  
+Event streaming (e.g., Apache Kafka, Confluent, Azure Event Hubs, Amazon Kinesis, Google Pub/Sub)  
+  
+Equivalent experience with other enterprise data technologies is welcome. Please tell us what you have used and for how long.  
+  
+Cloud Engineering (Adjacent Skills)  
+Experience working with enterprise cloud platforms and deploying infrastructure via code, including:  
+  
+Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform (GCP)  
+  
+Infrastructure as Code (Terraform, Bicep, ARM, CloudFormation)  
+  
+Containers & Kubernetes (understanding how to run data workloads in containers)  
+  
+CI/CD tooling (e.g., Azure DevOps, GitHub Actions, GitLab CI/CD, Jenkins)  
+  
+Programming & Automation  
+Strong proficiency in languages used for data processing and automation:  
+  
+Python  
+  
+SQL (Advanced tuning and analytics)  
+  
+Scala or Java (Bonus)  
+  
+Bash / PowerShell  
+  
+Professional Skills  
+Strong analytical and problem-solving skills.  
+  
+Excellent written and verbal communication skills; bilingual (English/French) is preferred.  
+  
+Ability to communicate effectively with both technical and business stakeholders.  
+  
+Strong collaboration and relationship-building skills.  
+  
+Adaptability and a willingness to learn new technologies.  
+  
+Passion for engineering excellence and continuous improvement.  
+  
+Experience mentoring or supporting other engineers.  
+  
+Disciplines We're Seeking  
+Data platforms succeed when the whole chain is strong, from the pipeline to the dashboard to the model in production. We are seeking engineers across four disciplines, and we ask you to tell us which one is yours.  
+  
+Data Engineering & Lakehouse  
+You build the foundations: trusted, well-governed pipelines and lakehouse platforms that analysts and data scientists can rely on.  
+  
+You bring:  
+  
+A lakehouse or warehouse platform in production (e.g., Databricks, Snowflake, Microsoft Fabric, BigQuery, Redshift)  
+  
+ELT design, orchestration, and medallion-style modelling  
+  
+Data quality, lineage, and governance applied in practice  
+  
+Data & BI Engineering  
+You turn trusted data into decisions: governed semantic models and dashboards that business leaders actually use.  
+  
+You bring:  
+  
+Dimensional modelling and semantic layers  
+  
+Production reporting in at least one BI platform (e.g., Power BI, Tableau, Cognos, Qlik)  
+  
+Performance tuning and governed self-service analytics  
+  
+Database & Data Operations  
+You keep critical data available, fast, and recoverable, and you know how to move it to the cloud safely.  
+  
+You bring:  
+  
+Administration of enterprise databases (e.g., Oracle, SQL Server, PostgreSQL)  
+  
+Performance tuning, high availability, and disaster recovery  
+  
+Migration to cloud-managed database services  
+  
+Machine Learning & AI Data Engineering  
+You operationalize intelligence: reliable pipelines, deployed models, and the data foundations behind generative AI.  
+  
+You bring:  
+  
+ML pipelines and lifecycle tooling (e.g., MLflow, feature stores)  
+  
+Model deployment, monitoring, and retraining in production  
+  
+Data preparation for RAG and generative AI use cases  
+  
+Experience That Will Help You Succeed  
+The following experience is considered an asset but is not required:  
+  
+Business Intelligence  
+Power BI, Tableau, Cognos, Qlik, or Looker for reporting and semantic models.  
+  
+Artificial Intelligence & MLOps  
+Experience building infrastructure to support AI Platforms, Generative AI, or MLOps.  
+  
+Understanding vector databases and data prep for Retrieval-Augmented Generation (RAG).  
+  
+General Platform Engineering  
+Experience with developer self-service, Internal Developer Platforms (IDPs), or traditional CI/CD pipelines.  
+  
+Cloud Financial Management  
+Experience with FinOps, specifically optimizing compute costs for large data platforms like Snowflake or Databricks.  
+  
+Industry Experience  
+Experience supporting clients within Banking and Financial Services (including payments data and ISO 20022), Insurance, Government, Healthcare, Telecommunications, Utilities, or other regulated industries.  
+  
+Certifications  
+A relevant cloud or platform certification, such as Microsoft Azure Data Engineer, AWS Certified Data Engineer, Google Professional Data Engineer, Databricks Certified Data Engineer, or SnowPro.  
+  
+Types of Client Engagements  
+As a member of CGI's Data Platform Engineering practice, you may contribute to initiatives such as:  
+  
+Data Modernization & Cloud Migration  
+  
+Enterprise Lakehouse Implementation  
+  
+DataOps Transformation & Automation  
+  
+Artificial Intelligence / MLOps Enablement  
+  
+Real-time Analytics & Streaming Data Platforms  
+  
+Enterprise Data Governance Initiatives  
+  
+Technologies We Commonly Work With  
+Depending on the client engagement, you may work with technologies such as:  
+  
+Data & Analytics Platforms  
+  
+Databricks (Delta Lake, Unity Catalog)  
+  
+Snowflake  
+  
+Microsoft Fabric / Azure Synapse / Azure Data Factory  
+  
+AWS Glue / Athena / Redshift / EMR  
+  
+Google BigQuery / Dataflow / Dataproc  
+  
+Orchestration & Transformation  
+  
+Apache Airflow  
+  
+dbt (data build tool)  
+  
+Apache Kafka and cloud-native streaming services  
+  
+Cloud Platforms & Infrastructure  
+  
+Microsoft Azure, AWS, Google Cloud Platform  
+  
+Terraform, Bicep, CloudFormation, Ansible  
+  
+Kubernetes, Docker  
+  
+Programming & Query Languages  
+  
+Python, SQL, Scala  
+  
+What Success Looks Like  
+Successful Senior Data Platform Engineers at CGI:  
+  
+Deliver secure, scalable, and reliable data architectures that create measurable client value and enable analytics/AI.  
+  
+Build trusted relationships with clients through technical expertise and professionalism.  
+  
+Adapt quickly to new data ecosystems, industries, and client environments.  
+  
+Contribute reusable data engineering assets, automation, and best practices to the Data Platform practice.  
+  
+Mentor teammates and actively share knowledge across the organization.  
+  
+Continuously improve data operations processes and delivery practices.  
+  
+Demonstrate ownership, accountability, collaboration, and commitment to continuous learning.  
+  
+What Sets Strong Candidates Apart  
+The people who do best in our interviews and on client engagements tend to share these traits:  
+  
+You can walk through a data platform you built end to end: the architecture, the trade-offs, and what you would change today.  
+  
+You can explain how you handled data quality, cost, and failures in production, with numbers where you have them.  
+  
+You know why you chose a tool, not just how to operate it, and can compare it with equivalents on other clouds.  
+  
+You have worked directly with business or client stakeholders, not only within an engineering team.  
+  
+How to Apply  
+To help us match you to the right engagement quickly, please include:  
+  
+A résumé showing years of experience per technology and per cloud provider.  
+  
+A short description of your most relevant project: your specific role, the technologies used, the scale, and the outcome.  
+  
+The discipline above that best describes you (and a secondary one, if relevant).  
+  
+Your English and French language levels.  
+  
+Your location and on-site availability (hybrid, 2–3 days per week).  
+  
+Your earliest availability date.  
+  
+Your compensation expectations.  
+  
+Why Join CGI?  
+Joining CGI means becoming part of a long-term consulting practice focused on helping organizations solve complex technology challenges.  
+  
+As a member of our Data Platform Engineering practice, you will collaborate with experienced architects, data scientists, and consultants while supporting enterprise clients across a wide range of industries. As client needs evolve, you will have opportunities to work on new engagements, broaden your technical expertise, and continue building your career while remaining part of a collaborative engineering community.  
+  
+At CGI, you will have opportunities to:  
+  
+Deliver enterprise-scale cloud, DataOps, AI, and data modernization initiatives.  
+  
+Work across multiple industries and diverse technology environments.  
+  
+Collaborate with experienced architects and technical leaders.  
+  
+Contribute to innovation, reusable data assets, and emerging technology initiatives.  
+  
+Continuously develop your technical and consulting skills.  
+  
+Grow your career into Data Architect, Principal Data Architect, Technical Practice Lead, or Director, Data Platform Engineering.  
+  
+CGI is providing a reasonable estimate of the pay range for this role. The determination of this range includes factors such as skill set level, geographic market, experience and training, and licenses and certifications. Compensation decisions depend on the facts and circumstances of each case. A reasonable estimate of the current range is $95,000-$145,000. This role is a future opening.  
+  
+#LI-AB19
+
+**Together, as owners, let’s turn meaningful insights into action.**  
+  
+Life at CGI is rooted in ownership, teamwork, respect and belonging. Here, you’ll reach your full potential because…  
+  
+You are invited to be an owner from day 1 as we work together to bring our Dream to life. That’s why we call ourselves CGI Partners rather than employees. We benefit from our collective success and actively shape our company’s strategy and direction.  
+  
+Your work creates value. You’ll develop innovative solutions and build relationships with teammates and clients while accessing global capabilities to scale your ideas, embrace new opportunities, and benefit from expansive industry and technology expertise.  
+  
+You’ll shape your career by joining a company built to grow and last. You’ll be supported by leaders who care about your health and well-being and provide you with opportunities to deepen your skills and broaden your horizons.  
+  
+At CGI, we value the strength that diversity brings and are committed to fostering a workplace where everyone belongs. We collaborate with our clients to build more inclusive communities and empower all CGI partners to thrive. As an equal-opportunity employer, being able to perform your best during the recruitment process is important to us. If you require an accommodation, please inform your recruiter.  
+  
+That same commitment to fairness extends to how we use technology. To support our recruitment team, AI tools may be used to help assess applications though they never replace human judgement. All hiring decisions remain entirely in the hands of our recruitment professionals.  
+  
+To learn more about accessibility at CGI, contact us via email. Please note that this email is strictly for accessibility requests and cannot be used for application status inquiries.  
+  
+Come join our team—one of the largest IT and business consulting services firms in the world."
 d96bab23ef6c4945,Data Operations Engineer,CI Financial,"Toronto, ON, Canada",0,"CAD 69,500 - 119,500 /yearly",2026-12-15,"[""indeed""]",https://ca.indeed.com/viewjob?jk=9719cd95825846c4,https://ci.wd3.myworkdayjobs.com/en-US/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Toronto-ON/Data-Operations-Engineer_JR6800,53,"Free scorer: your resume shows 4 of 19 listed skills (Python, AWS, Docker, Git).","[""SQL"", ""Snowflake"", ""Airflow"", ""dbt"", ""Prefect"", ""ETL"", ""ELT"", ""Machine Learning"", ""Azure"", ""GCP"", ""Kubernetes"", ""CI/CD"", ""Jenkins"", ""GitLab"", ""Security""]",new,2026-12-15T10:39:48+00:00,2026-12-15T10:40:03+00:00,"[""Python"", ""AWS"", ""Docker"", ""Git""]",,mid,in-9719cd95825846c4,indeed,"At CI, we see a great place to work as one that is a safe place for everyone to have a voice, where people are empowered to take ownership over meaningful work, where there is an opportunity to grow through stretching themselves, where they can work on innovative products and projects, and where employees are supported and engaged in doing so.
 
 At CI, we see a great place to work as one that is a safe place for everyone to have a voice, where people are empowered to take ownership over meaningful work, where there is an opportunity to grow through stretching themselves, where they can work on innovative products and projects, and where employees are supported and engaged in doing so.
