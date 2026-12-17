@@ -1,4 +1,366 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+a278d67f81322274,"Sr. Associate, Data Platform Engineer",North America Fintech Labs Ltd,"Toronto, ON, Canada",0,"CAD 110,000 - 130,000 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=d440acadc019ce8c,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d16a052b-b750-4be4-8cc8-0cc2a05eb27a&ccId=19000101_000001&jobId=576825&source=IN&lang=en_CA,57,"Free scorer: your resume shows 2 of 7 listed skills (Python, AWS).","[""SQL"", ""Snowflake"", ""Airflow"", ""CI/CD"", ""Security""]",new,2026-12-17T18:15:08+00:00,2026-12-17T18:15:23+00:00,"[""Python"", ""AWS""]",,senior,in-d440acadc019ce8c,indeed,"**Position Summary**
+--------------------
+
+North American Fintech Lab (NAFL), CFSB's newest Canadian subsidiary, is building the crossroads of banking and technology. CFSB combines more than two decades of banking experience with a forward-looking approach to payments, lending, technology, and financial innovation. Through NAFL, our Canadian subsidiary, we're growing teams that bring together fintech, technology, data, and financial services. As a Senior Associate, Data Platform Engineer, you will partner with architects, data engineers, and data analysts to improve different products and services. You will design, develop, test, deploy, and maintain reliable data pipelines and data integration solutions, with a strong focus on Python and Apache Airflow/Astronomer.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+**Key Responsibilities**
+------------------------
+
+* Design, develop and optimize data pipelines in Astronomer, utilizing latest coding practices and industry standards, modern design patterns and architectural principles
+* Develop Airflow DAGs, operators, tasks, and reusable Python components for data ingestion and transformation
+* Write clean, modular, maintainable Python code
+* Monitor and triage the data pipeline processes
+* Develop and maintain process and data documentation
+* Apply a software development approach including testing, documentation, modularity and dryness, CI/CD workflow, issue management and remediation
+
+**Required Qualifications**
+---------------------------
+
+* Bachelor's degree in computer science, information technology, or a related field (or equivalent experience)
+* Minimum 7 years of experience required in data engineering or operations roles with a focus on Snowflake, SQL, AWS
+* 2+ years of hands-on experience developing and supporting production Apache Airflow workflows; Astronomer experience, strongly preferred
+* Strong Python development skills, including experience building production data pipelines
+* Strong understanding of database security, backup, and recovery procedures
+* Strong communication and collaboration skills
+* Excellent problem-solving, troubleshooting skills, and time-management skills
+* Ability to manage multiple tasks and priorities in a fast-paced environment
+* Familiarity with project management tools (e.g., Jira, or similar)
+
+**AI Disclosure:** We may use artificial intelligence (AI) tools to assist in screening, assessing, or selecting applicants. These tools support, but do not replace, human decision-making.
+
+**Compensation:** The anticipated salary range for this position is **$110,000 –$130,000 CAD annually**. Individual compensation is determined based on job-related factors, including years of relevant experience, depth of knowledge and expertise, geographic location, professional certifications, and educational background.
+
+**Language Requirement**  
+English is required for this role as the successful candidate will regularly communicate with colleagues, clients, and business partners located across Canada and internationally."
+b1e2a2b799f4bb1a,Data Engineer,Movable Ink,"Calgary, AB, Canada",1,"CAD 125,000 - 170,000 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=66e35f72dbc226d4,https://grnh.se/6cy171nx1us,53,"Free scorer: your resume shows 4 of 18 listed skills (Python, REST, AWS, Git).","[""Java"", ""SQL"", ""Redshift"", ""Airflow"", ""dbt"", ""Dagster"", ""ETL"", ""ELT"", ""Data Warehouse"", ""Tableau"", ""Terraform"", ""CI/CD"", ""CloudFormation"", ""Agile""]",new,2026-12-17T18:15:05+00:00,2026-12-17T18:15:23+00:00,"[""Python"", ""REST"", ""AWS"", ""Git""]",,mid,in-66e35f72dbc226d4,indeed,"Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world's most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan.
+
+As a Data Engineer, you will help drive the direction of our Enterprise Data Warehouse, work hands-on with teammates across the organization to get access to relevant data, and empower teams to make data driven decisions about the direction of our business. Movable Ink collects campaign data resulting from Billions of requests served each day. Come and help us manage and make sense of the massive amount of data we're ingesting!
+
+**Responsibilities:**
+
+* Design, build, test, deploy, and maintain end-to-end multi-source ELT pipelines while optimizing for costs and meeting data service level agreements (SLAs)
+* Maintain and extend our Data Warehouse infrastructure to minimize manual work, increase performance, and decrease the frequency and severity of incidents
+* Collaborate with the data platform, product engineering, and analytics teams to understand data needs and deliver reliable data products
+* Work with the rest of the (Site Reliability Engineering) SRE team to ensure smooth, continued delivery of our service our business partners
+* Aggregate, combine, and curate event data with our internal business systems to enable key business decisions
+
+**Qualifications:**
+
+* 3+ years experience as a Data Engineer
+* Hands-on experience with columnar/OLAP (Online Analytical Processing) databases at petabyte scale
+* Proven track record of operationalizing data pipelines, including building monitoring, alerting, SLA dashboards, and runbooks for production systems
+* Strong experience building tooling and automation for database management and maintenance
+* Expertise with modern ELT Tools (e.g. dbt, Airbyte, Flink) and orchestration platforms (e.g. Airflow, Dagster)
+* Deep, technical understanding of Kimball and medallion architectures
+* Experience with one or more high level programming languages (e.g. Python, Java, and SQL)
+* Experience with Agile software development
+* Experience working with version control tools (e.g. git)
+* Experience working within the Continuous Integration / Continuous Delivery (CI/CD) paradigm
+* Experience with Infrastructure-as-Code (IaC) tools such as Terraform, CloudFormation, or similar
+
+**How to Stand Out:**
+
+* Experience with implementing APIs, Reverse ETL, and data contracts
+* Significant experience with AWS & AWS Managed Services (e.g Redshift, Aurora, Airflow, Flink)
+* Familiarity with data visualization tools (e.g. Tableau)
+* Experience with managing data lakes with open-source file formats (e.g. Iceberg)
+
+*The base salary range for this position is $125,000 CAD - $170,000 CAD per year, in addition to a comprehensive range of health, financial and other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience.*
+
+**Why Join Movable Ink?**
+
+One of the best things about working at Movable Ink is our amazing company culture, built on our values of curiosity, empathy and grit. We are very proud to say we've been named one of Inc. Magazine's Best Workplaces (2019–2026) and Built In's ""Best Places to Work"" (2019–2026), plus many more award recognitions. We offer:
+
+* Meaningful work with real visibility - you'll see your impact in the products used by some of the world's most recognized brands across retail, travel, finance, and more
+* Competitive compensation with a profit sharing program and regular performance review cycles to support your growth
+* Flexible work model - remote and hybrid options globally, with offices in NYC, Toronto, and London and collaboration hubs in Munich, Waltham, and San Jose
+* Generous PTO + sick days for providing you the time to recharge
+* Multiple Employee Resource Groups to enrich diversity, learning and connection
+* Comprehensive benefits including medical, dental, and vision coverage
+* Robust parental leave program including top-up programs, family and fertility support via Carrot, Milk Stork travel program, and wellness & mother's rooms in our offices
+
+*Benefits and perks may vary based on location and local regulations.*
+
+Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you're excited about the role but don't meet all of the above mentioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.
+
+We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer."
+e60b78b9387e957f,Data Support Engineer,Freestar,"Kitchener, ON, Canada",1,,2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=ea77ac23ccd2e0ef,https://grnh.se/64hgh82u2us,46,Free scorer: your resume shows 1 of 10 listed skills (Python).,"[""SQL"", ""BigQuery"", ""Airflow"", ""dbt"", ""ETL"", ""Data Modeling"", ""Tableau"", ""Power BI"", ""Looker""]",new,2026-12-17T18:15:05+00:00,2026-12-17T18:15:23+00:00,"[""Python""]",,mid,in-ea77ac23ccd2e0ef,indeed,"Data Support Engineering (DSE) is the team Freestar relies on to explain how revenue and performance data are produced, reported, and reconciled, and to find out why a number is wrong, late, or disputed. We are seeking a Data Support Engineer to join the DSE Team. This person will investigate data questions and discrepancies raised by Finance, Engineering, Customer Success, Yield, Demand, and Product, and will learn Freestar's revenue data end-to-end by tracing it first-hand across data sources and pipeline layers (Airflow, Dataflow). The role combines technical investigation, support for billing and month-end reconciliation, cross-team communication, and building the documentation and automation that let a small team cover a very large surface area. It is a hands-on role with guidance from the DSE Manager, suited to someone who holds a high standard for accuracy and notices the anomalies others overlook.
+
+  
+
+**Responsibilities**
+
+* *Data lineage ownership:* Learn and keep current how data moves from raw feeds to final revenue numbers. Be able to take any figure in a dashboard or report and trace it back to its source tables and pipeline jobs.
+* *Investigation and root cause analysis:* Work Zendesk and Jira tickets on revenue discrepancies, mapping gaps and partner feed differences. Find the root cause, write it up clearly, and say what is confirmed and what is not.
+* *Pipeline health:* Monitor Airflow DAGs and Dataflow jobs, spot failures and late or missing data, and work with Engineering to fix them and to backfill where it is appropriate.
+* *Finance and billing support:* Support month-end work with Finance, including revenue share, payout and invoice reconciliation, and explain differences between partner reports and our own numbers.
+* *Cross-functional partnership:* Join meetings with Customer Success, Publisher Support, Yield, Demand, Finance and Engineering. Turn their questions into precise data requests and report back in plain language.
+* *Data quality:* Validate data and downstream reporting, and flag problems before stakeholders find them.
+* *Documentation:* Write and maintain documentation of data flows, table definitions, known issues and troubleshooting steps, so that the knowledge stays with the team.
+* *Automation:* Build monitors and scripts that catch problems earlier and reduce repeat manual work.
+
+  
+
+**Requirements**
+
+* Advanced SQL, ideally in BigQuery, including window functions, deduplication, join grain and fan-out, and cost-aware querying of partitioned tables.
+* Intermediate to advanced Python, including the ability to read and debug pipeline code such as Airflow DAGs and to write scripts for automation and API pulls.
+* A solid grasp of data management fundamentals: pipelines, ETL, data modeling, and how errors propagate from source to report.
+* Strong analytical and problem-solving skills, with the discipline to verify a result before reporting it.
+* Clear written and verbal communication, including the ability to explain a technical finding to a non-technical audience.
+* Experience with a BI tool such as Looker, Tableau or Power BI.
+* Familiarity with pulling data from third-party APIs.
+* Degree in a STEM field or equivalent practical experience.
+* Willingness to learn a large data system by tracing it first-hand, rather than relying on a tool to summarize it.
+* Working fluently with Claude Code or a similar AI coding tool for SQL, investigation and automation, and the habit of checking its output before sharing any number.
+
+  
+
+**Nice to Have**
+
+* Ad-tech experience: header bidding, Prebid.js, Google Ad Manager and AdX, Amazon TAM and A9, and SSP and DSP data flows. Not required; it can be learned on the job.
+* Prior work as a business, data or support analyst.
+* Experience with Airflow, Dataflow or dbt-style data modeling."
+a65972c128df13da,Senior Data Engineer - Asset Management Software,Siemens,"Oakville, ON, Canada",1,"CAD 90,000 - 140,000 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=ae0c1aa76a1e7771,https://jobs.siemens.com/externaljobs/JobDetail/531600?source=Indeed,68,"Free scorer: your resume shows 5 of 10 listed skills (Python, AWS, Lambda, EC2).","[""SQL"", ""Snowflake"", ""dbt"", ""Data Modeling"", ""CI/CD""]",new,2026-12-17T18:15:05+00:00,2026-12-17T18:15:24+00:00,"[""Python"", ""AWS"", ""Lambda"", ""EC2"", ""S3""]",,senior,in-ae0c1aa76a1e7771,indeed,"**Change the future with us.**
+
+We are looking for dedicated and talented people who tackle ever-changing challenges, customer needs, and questions from colleagues with clever concepts and creativity. We embrace change and work with curious minds re-inventing the future of work. Join us and let us focus together on what’s truly important: making lives better with new ideas and the latest technology around the world.
+
+**What will you do?**
+
+**Position Overview**
+
+As a **Senior Data Engineer,** you will build, automate, and scale production grade data pipelines in a Snowflake, dbt, and AWS environment. You will operate self-sufficiently to create trusted, reusable data products across business domains and support a data mesh operating model.
+
+Does this sound like you? You’re a hands-on, self-directed data engineer who thinks in terms of scalable data products, automation, quality, and reuse. You’re comfortable using AI-enabled tools to accelerate development, strengthen code quality, streamline documentation and testing, and improve data reliability. You enjoy solving complex problems, navigating ambiguity, and helping teams consume trusted data through a modern, governed, self-service data platform.
+
+**RESPONSIBILITIES | You’ll make an impact by:**
+
+**Data Engineering & Development**
+
+* Design and develop production grade dbt models on Snowflake, using Jinja templating and advanced dbt features for modularity, reuse, testing, documentation, and lineage.
+* Build and optimize scalable data pipelines across Snowflake and AWS for performance, cost, maintainability, automation, and operational reliability.
+* Write clean, well-documented SQL and Python code, following GitHub, CI/CD, code review, and version control best practices.
+
+**Data Architecture & Data Products**
+
+* Develop relational and dimensional data models that support BI, analytics, reporting, and OLAP optimized consumption patterns.
+* Support data mesh principles through domain aligned data ownership, data contracts, metadata, discoverability, governance, and trusted self-service consumption.
+
+**AI & Automation**
+
+* Explore and implement Generative AI tools to improve code generation, SQL and Python development, testing, documentation, troubleshooting, and optimization.
+
+**Collaboration & End-to-End Ownership**
+
+* Collaborate with analytics, product, engineering, architecture, governance, and business stakeholders to translate requirements into data architecture and reusable data products.
+* Own delivery of features end to end with minimal supervision in a remote first environment.
+
+  
+
+**LOCATION:** This is a REMOTE role, with a preference for those located in or near the Eastern Time Zone due to regular collaboration with global colleagues in Europe. Candidates must be able to sustainably accommodate the working hours required for effective cross-time-zone collaboration.
+
+**What will you need to succeed?**
+
+**Experience & Data Engineering Expertise:**
+
+* 5+ years of professional data engineering or analytics engineering experience.
+* 2+ years of hands-on dbt experience in production Snowflake environments.
+* Strong understanding of relational data modeling, dimensional design, star schemas, slowly changing dimensions, and BI reporting patterns.
+
+**Technical Skills & Development Practices:**
+
+* Advanced SQL proficiency, including complex queries, window functions, CTEs, performance tuning, and query optimization.
+* Proficiency in Python or another programming language for data processing, automation, and pipeline support.
+* Experience with GitHub for version control, pull request workflows, code review, CI/CD pipelines, and automated testing as part of modern software delivery.
+* Familiarity with AWS services relevant to data workflows, such as S3, Lambda, EC2, or similar.  
+  Proficient with MS Suite of applications.
+
+**Competencies:**
+
+* Self-directed work style with the ability to deliver results with minimal supervision in a remote setting.
+* Demonstrated ability to navigate ambiguity, exercise sound judgment, and independently drive solutions when requirements or paths forward are not clearly defined.
+* Strong collaboration and communication skills, with demonstrated ability to build alignment across technical, business stakeholders, and cross-functional teams, to drive work forward effectively.
+* Strong verbal and written communication skills in English.
+
+  
+
+**You'll Thrive Even More If You Also Bring the following Preferred / Nice-to-Have (Assets):**
+
+* Experience with Snowflake specific features such as dynamic tables, Iceberg tables, Snowpark, UDFs, Cortex, or ML powered functions.
+* Experience with data quality frameworks such as dbt tests, Great Expectations, or similar tools.
+* Understanding of data products, data domains, data mesh, data contracts, metadata, lineage, and governance.
+* Experience with data catalog, lineage, observability, or governance platforms.
+* Experience using Generative AI tools such as GitHub Copilot, ClaudeCode, or similar tools for SQL, Python, testing, and documentation.
+
+  
+
+**Why you’ll love working for Siemens!**
+
+* Freedom and a healthy work- life balance– Embrace our flexible work environment with flex hours, telecommuting and digital workspaces.
+* Solve the world’s most significant problems – Be part of exciting and innovative projects.
+* Engaging, challenging, and fast evolving, cutting edge technological environment.
+* Opportunities to advance your career and mentorship programs on a local and global scale.
+* Competitive total rewards package.
+* Profit sharing available.
+* Rewarding vacation entitlement with the opportunity to buy and sell your vacation depending on your lifestyle.
+* Contribute to our social responsibility initiatives focused on access to education, access to technology and sustaining communities and make a positive impact on the community.
+* Participate in our celebrations, social events and offsite business events.
+* Opportunities to contribute your innovative ideas and get paid for them!
+* Employee perks and discounts.
+* Diversity and inclusivity focused.
+
+Siemens is proud to be an eight-time award winner of Canada’s Top 100 Employers, Canada’s Greenest Employers 2026 and Canada’s Top Employers for Young People 2026.
+
+*[Salary is commensurate with experience, and ranges between $90,000 CAD - $140,000 CAD, excluding benefits.]*
+
+#LI-Remote # DataEngineer
+
+**About us.**
+
+**We share our ideas and champion the people behind them.**
+
+Siemens Canada is a leading technology company focused on industry, infrastructure, mobility and healthcare. The company’s purpose is to create technology with purpose, transforming the everyday, for everyone, since 1912 in Canada. By combining the real and the digital worlds, Siemens empowers customers to accelerate their digital and sustainability transformations, making factories more efficient, cities more liveable, and transportation more sustainable. A leader in industrial AI, Siemens leverages its deep domain know-how to apply AI – including generative AI – to real-world applications, making AI accessible and impactful for customers across diverse industries. Siemens also owns a majority stake in the publicly listed company Siemens Healthineers, a leading global medical technology provider pioneering breakthroughs in healthcare. For everyone. Everywhere. Sustainably. In fiscal 2025, which ended September 30, 2025, Siemens Canada generated revenues of approx. $2.3 billion CAD. The company has approximately 4,600 employees from coast-to-coast and 38 office and production facilities across Canada.
+
+To learn more about Siemens Canada, visit our website at www.siemens.ca
+
+While we appreciate all applications we receive, we advise that only candidates under consideration will be contacted.
+
+Canada"
+c41bce9c4a9e3be4,"Software Engineer II, Backend",Pinterest,"Toronto, ON, Canada",1,"CAD 139,378 - 189,378 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=069ccdd6cd69e1a5,https://grnh.se/574b10ef1us,63,"Free scorer: your resume shows 2 of 5 listed skills (Python, Distributed Systems).","[""Java"", ""Go"", ""C++""]",new,2026-12-17T18:14:53+00:00,2026-12-17T18:15:24+00:00,"[""Python"", ""Distributed Systems""]",,mid,in-069ccdd6cd69e1a5,indeed,"**About Pinterest:**
+
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we're on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other's unique experiences and embrace the flexibility to do your best work. Creating a career you love? It's Possible.
+
+At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we're looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we'll explore your foundational skills and how you collaborate with AI.
+
+Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here.
+
+We are looking for inquisitive, well-rounded Backend engineers to join our Core, Monetization, and Tech Foundations engineering teams. Working closely with product managers, designers, data scientists, and backend engineers, you'll play an important role in enabling the newest technologies and experiences as we scale and evolve. You will build robust frameworks & features. You will accelerate velocity for one of the world's largest public cloud workloads. You will empower both developers and Pinners alike. You'll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that's required in order for big bets and smart risks to pay off, you'll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release.
+
+**What you'll do:**
+
+* Build out the backend for Pinner-facing features to power the future of inspiration on Pinterest
+* Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users
+* Partner with design, product, and backend teams to build end-to-end functionality
+* Put on your Pinner hat to suggest new product ideas and features
+* Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop
+* Grow as an engineer by working with world-class peers on varied and high impact projects
+* Design, develop, and operate large scale, distributed systems and networks
+* Work with Engineering customers to understand new requirements and address them in a scalable and efficient manner
+* Actively work to improve the developer process and experience in all phases from coding to operation
+* Leverage AI to seek faster execution (i.e. draft, prototype, outline) and explore alternative options (i.e. iterate, compare approaches)
+* Leverage AI to synthesize information (summarize, distill themes) and automate repeatable tasks (documentation, reporting, QA checks)
+
+**What we're looking for:**
+
+* 2+ years of industry backend development experience, building consumer or business facing products
+* Proficiency in common backend tech stacks for RESTful API, online service, storage, caching and data processing
+* Experience building & operating large scale distributed systems and/or networks. Bonus points if you enjoy deploying and operating large scale workloads on a public cloud footprint
+* Experience in Python, Java, C++, or Go or another language and a willingness to learn
+* Experience in following best practices in writing reliable and maintainable code that may be used by many other engineers
+* Ability to keep up-to-date with new technologies to understand what should be incorporated
+* Strong collaboration and communication skills
+* Demonstrated ability to use AI to improve speed and quality in your day-to-day workflow for relevant outputs.  
+  Strong track record of critical evaluation and verification of AI-assisted work (e.g., testing, source-checking, data validation, peer review).  
+  High integrity and ownership: you protect sensitive data, avoid over-reliance on AI, and remain accountable for final decisions and deliverables.
+* Bachelor's or Master's degree in a relevant field such as Computer Science, or equivalent experience
+
+**Relocation Statement:**
+
+* This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.
+
+**In-Office Requirement Statement**
+
+We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
+
+This role will need to be in the office for in-person collaboration 1-2 times every 6-months and therefore can be situated anywhere in Ontario.
+
+#LI-HYBRID  
+#LI-DG2
+
+**Our Commitment to Inclusion:**
+
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.
+
+*By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.*"
+43bd5fae8b4ed3c2,"Senior Backend Engineer (Python), AI Platform: AI Model Services",GitLab,"Remote, Poland; Remote, United Kingdom",1,,2026-12-17,"[""greenhouse""]",https://job-boards.greenhouse.io/gitlab/jobs/8988355002,https://job-boards.greenhouse.io/gitlab/jobs/8988355002,55,"Free scorer: your resume shows 2 of 8 listed skills (Python, Pytest).","[""Ruby"", ""Rails"", ""GCP"", ""Kubernetes"", ""GitLab"", ""Security""]",new,2026-12-17T18:14:27+00:00,2026-12-17T18:15:25+00:00,"[""Python"", ""Pytest""]",,senior,8988355002,greenhouse,"GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.
+
+The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.
+
+*Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.
+An overview of this role
+
+As a Senior AI Engineer (Python) in GitLab's AI Model Services group, you'll build and run the model layer that GitLab Duo features depend on. Your work will shape which models customers can use, how they connect to those models, and how GitLab measures and bills for AI Gateway usage. You'll focus on reliability in Python services and contribute to the GitLab monolith when the work spans both systems. You'll join a rotation to respond to incidents that affect GitLab Duo availability. When you're on call, you'll help restore service and investigate what caused the incident.
+
+What you’ll do
+
+- Design, ship, and maintain secure, well-tested backend features for the AI Gateway and Duo Workflow Service, primarily in Python. Contribute to the GitLab monolith when a feature requires changes there. Use AI coding agents to plan, build, and review changes, and verify their output before you ship.
+
+- Build the systems that make models available, route requests, and keep models isolated. Use evaluation results to guide model selection and releases, including for self-hosted models.
+
+- Build Duo Health Check diagnostics and fix the setup, configuration, and connectivity problems they uncover across GitLab services and model providers.
+
+- Work with AI Core Infra to improve model connectivity and track model performance and errors. Expand automated testing with pytest, including checks on model and prompt outputs.
+
+- Lead larger projects by defining scope, breaking work into small releases, and sharing weekly written updates that flag blockers early. Refine requirements with Product Management, User Experience, and other groups.
+
+- Mentor engineers through code review and share practices that help the team build and evaluate model features reliably.
+
+- Respond to requests from customers and Solution Architects in the group's support rotation, resolving issues or handing them off to the right team.
+
+- Take part in on-call or operational support where your team's ownership model requires it.
+
+What you’ll bring
+
+- Experience building production Python services with background processing, data models, and application programming interfaces (APIs) that stay compatible with existing clients.
+
+- Experience using metrics, logs, and alerts to operate production services, respond to incidents, and investigate root causes.
+
+- Experience debugging customer-facing setup, configuration, and connectivity issues across multiple systems.
+
+- Experience with large language model systems, such as provider APIs, routing, prompt management, or evaluation. You can explain trade-offs between current models and providers.
+
+- Hands-on experience using AI coding agents to plan, build, and review work, and verifying their output in unfamiliar codebases.
+
+- Experience leading the design and delivery of engineering projects.
+
+- Clear written and verbal communication, including explaining technical decisions in proposals and documentation for teams that work asynchronously.
+
+- Optional: Familiarity with Ruby on Rails, Kubernetes, Google Cloud or Amazon Web Services, usage metering, event-driven systems, or self-managed software.
+
+We welcome candidates from different backgrounds and value skills you've built in other roles or settings.
+
+About the team
+
+AI Model Services is one of two groups in GitLab's AI Platform stage. We support GitLab.com, Self-Managed, and Dedicated across three teams: Model Supply, Model Routing & Governance, and Health & Connectivity. You'll lead design and delivery in one or two areas, depending on the team you join. We partner with AI Core Infra, which runs the gateway infrastructure and model evaluation framework, and work asynchronously across the Americas, Europe, the Middle East, Africa, and Asia-Pacific. We name one owner for each piece of work.
+
+The base salary range for this role’s listed level is currently for residents of the EU, applicable in the specified country or countries only. Sales roles are also eligible for incentive pay targeted at up to 100% of the offered base salary. Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location and having regard to any applicable collective agreements. The base salary range does not include bonuses, equity, or benefits.
+
+Poland base salary range: 272,000 - 408,000 PLN
+How GitLab Supports Full-Time Employees
+
+- Benefits to support your health, finances, and well-being
+
+- Flexible Paid Time Off 
+
+- Team Member Resource Groups
+
+- Equity Compensation & Employee Stock Purchase Plan
+
+- Growth and Development Fund
+
+- Parental Leave 
+
+Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.
+
+Country Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.  
+
+Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us.
+
+GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also GitLab’s EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know during the recruiting process."
 f7257b57306697c7,Data Engineer,BMO Financial Group,"Toronto, ON, Canada",0,"CAD 55,500 - 120,000 /yearly",2026-12-16,"[""indeed""]",https://ca.indeed.com/viewjob?jk=13997937d7e2e301,https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Engineer_R260033941-1,50,"Free scorer: your resume shows 2 of 12 listed skills (Python, AWS).","[""Scala"", ""SQL"", ""Spark"", ""PySpark"", ""Hadoop"", ""ETL"", ""ELT"", ""Data Modeling"", ""Azure"", ""Agile""]",new,2026-12-16T21:34:54+00:00,2026-12-16T21:35:09+00:00,"[""Python"", ""AWS""]",,mid,in-13997937d7e2e301,indeed,"Application Deadline:
 
 01/30/2027
