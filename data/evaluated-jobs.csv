@@ -1,4 +1,691 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+d39b34658d1c6c2f,"Senior Data Engineer, Investment Management",AGF Management Limited,"Toronto, ON, Canada",0,"CAD 92,500 - 107,500 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=db2d13fddc4d5ee1,https://agf.wd3.myworkdayjobs.com/en-US/AGF_Careers/job/Toronto-ON/Senior-Data-Engineer--Investment-Management_R11348,54,"Free scorer: your resume shows 3 of 13 listed skills (Python, Pandas, LLM).","[""SQL"", ""Databricks"", ""NumPy"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Machine Learning"", ""Statistics"", ""Azure""]",new,2026-12-18T18:00:54+00:00,2026-12-18T18:01:09+00:00,"[""Python"", ""Pandas"", ""LLM""]",,senior,in-db2d13fddc4d5ee1,indeed,"**Who We Are:**
+
+Founded in 1957, AGF Management Limited (AGF) is an independent and globally diverse asset management firm. Our companies deliver excellence in investing in the public and private markets through three business lines: AGF Investments, AGF Capital Partners and AGF Private Wealth.  
+  
+AGF brings a disciplined approach, focused on incorporating sound, responsible and sustainable corporate practices. The firm’s collective investment expertise, driven by its fundamental, quantitative and alternative investing capabilities, extends globally to a wide range of clients, from financial advisors and their clients to high-net worth and institutional investors including pension plans, corporate plans, sovereign wealth funds, endowments and foundations.  
+  
+Headquartered in Toronto, Canada, AGF has investment operations and client servicing teams on the ground in North America and Europe. AGF serves more than 820,000 investors. AGF trades on the Toronto Stock Exchange under the symbol AGF.B.
+
+**About the role:**
+
+We are looking for an experienced, hands-on Senior Data Engineer to join our Investment Management Data Engineering team. The role will focus on building and supporting scalable data pipelines, analytical services and shared engineering capabilities used across Investment Management. The individual will work closely with portfolio managers, quantitative researchers, analysts, AI Deployment and Technology to support investment data, portfolio and risk analytics, quantitative models and AI-enabled workflows.
+
+The successful candidate will combine strong Python, SQL, Databricks and production-engineering skills with a practical understanding of financial and investment data. They should be able to work through ambiguous requirements, independently own solutions from design through production support, and identify opportunities to build reusable capabilities rather than one-off solutions.
+
+**What will do in this role:**
+
+* Design, build, maintain and enhance production data pipelines and ETL/ELT processes supporting investment data, analytics and reporting.
+* Build reusable datasets for securities, holdings, transactions, benchmarks, pricing, fundamentals, estimates, factors, risk and performance.
+* Partner with portfolio managers, quantitative researchers and analysts to productionize models, analytics and research workflows.
+* Troubleshoot and remediate issues in existing production pipelines, APIs and data integrations, including time-sensitive incidents raised by investment users; determine root cause, restore service and implement preventative fixes.
+* Develop validation, reconciliation, observability and alerting controls for completeness, timeliness, consistency and anomalous changes.
+* Build and operate Databricks/Spark solutions and support Unity Catalog, Delta Lake, metadata, lineage, access controls and data discovery.
+* Modernize legacy SQL, file-based and scheduled processes into governed, testable and supportable pipelines.
+* Integrate internal and vendor data through APIs, files, databases and delivery platforms; assess data quality, coverage, licensing and technical fit.
+* Coordinate related vendor-data requirements across use cases to reduce duplication and build reusable integrations.
+* Create governed APIs, MCP-based services or other interfaces that make trusted investment data available to approved AI workflows.
+* Work with AI Deployment and investment teams early in the lifecycle to identify data dependencies and production-readiness requirements.
+* Maintain technical documentation, runbooks, data lineage and production-support procedures.
+
+**How you will apply your skills:**
+
+* 5+ years of professional experience in data engineering, quantitative engineering, financial-data engineering or a related field.
+* Bachelor's degree in Computer Science, Engineering, Mathematics, Statistics, Data Science, Financial Engineering, Finance or another quantitative discipline, or equivalent professional experience.
+* Demonstrated ability to independently design, build and operate production data solutions.
+* Strong analytical and problem-solving skills, with demonstrated experience diagnosing and resolving complex production pipeline, data-quality and integration issues.
+* Good understanding of financial and investment data, including securities, holdings, benchmarks, pricing, fundamentals, estimates, risk and performance.
+* Ability to understand quantitative and investment requirements rather than treating them solely as data-movement problems.
+* Ability to communicate effectively with technical teams, portfolio managers, analysts, quantitative researchers and external data providers.
+* Strong attention to data accuracy, traceability, maintainability and production ownership.
+
+Specific Technical Skills:
+
+**Required**
+------------
+
+* Advanced Python, including common data-processing libraries such as Pandas and NumPy.
+* Advanced SQL, relational databases and data modelling.
+* Databricks and Spark/PySpark.
+* ETL/ELT and production data-pipeline development.
+* API and third-party data integration.
+* Automated testing, monitoring, troubleshooting and operational support.
+
+**Strongly Preferred**
+----------------------
+
+* Bloomberg financial, market, portfolio and benchmark data.
+* Delta Lake and Unity Catalog.
+* Microsoft Azure and Azure Data Factory.
+* Quantitative investment data, factor models, risk analytics, portfolio analytics or backtesting.
+* Experience working in asset management, capital markets or financial services.
+
+**Additional Assets**
+---------------------
+
+* Experience with FactSet, LSEG, ICE, S&P Capital IQ, MSCI or similar financial-data providers.
+* Knowledge of equities, fixed income, derivatives or multi-asset investment data.
+* Experience productionizing analytical, machine-learning or AI-enabled workflows.
+* Exposure to LLM applications, AI agents, retrieval-based solutions or Model Context Protocol (MCP).
+
+How You Work
+
+* You are a senior hands-on engineer who takes ownership from requirement discovery through production support.
+* You work effectively through ambiguity, ask the right questions and translate investment needs into practical technical solutions.
+* You balance delivery speed with reliability, maintainability, traceability and appropriate controls.
+* You collaborate effectively across Investment Management, Quantitative Research, AI Deployment, Data Engineering, Technology and external data providers.
+
+**Salary Details:**
+
+$92,500 - $107,500 CAD
+
+No unsolicited agency referrals please.
+
+AGF is an equal opportunity employer committed to fostering an inclusive and accessible workplace. We welcome and encourage applications from individuals of all backgrounds, including women, Indigenous peoples, racialized persons, persons with disabilities, and members of the 2SLGBTQIA+ community.
+
+We do not discriminate on the basis of race, national or ethnic origin, colour, religion, age, sex, sexual orientation, gender identity or expression, marital status, family status, disability, or any other status protected by applicable legislation.
+
+We are committed to providing reasonable accommodations for applicants with disabilities throughout the recruitment process. If you require accommodation at any stage of the application or hiring process, please contact us at hr@agf.com so that appropriate arrangements can be made.
+
+# R11348"
+11095f31b09867ed,Développeur(euse) de données senior / Senior Data Engineer,GoTo,"Quebec City, QC, Canada",1,,2026-12-18,"[""indeed""]",https://ca.indeed.com/viewjob?jk=df5e18684f97d4cc,https://goto.wd5.myworkdayjobs.com/en-US/GoToCareers/job/Quebec-City-QC-CA/Dveloppeur-euse--de-donnes-senior---Senior-Data-Engineer_R26-2385,47,Free scorer: your resume shows 1 of 8 listed skills (Python).,"[""SQL"", ""Snowflake"", ""Databricks"", ""Spark"", ""ETL"", ""Data Modeling"", ""CI/CD""]",new,2026-12-18T18:00:52+00:00,2026-12-18T18:01:10+00:00,"[""Python""]",,senior,in-df5e18684f97d4cc,indeed,"**Job Description**
+
+**Développeur(euse) de données senior (Senior Data Engineer)**
+
+  
+
+Lieu de travail : partout au Québec
+
+  
+
+**Ingénierie chez GoTo**
+------------------------
+
+Nous sommes des pionniers des technologies de travail à distance. Nous concevons des solutions puissantes et flexibles qui permettent à chacun de vivre pleinement, au travail comme en dehors. Avec nous, vous aurez l’occasion de tracer de nouvelles voies et de contribuer à redéfinir la façon dont le monde travaille. Pour nous, l’IA n’est pas qu’un mot à la mode : c’est un outil que nous utilisons pour offrir une valeur concrète et pratique à nos clients et à nos équipes. Nous nous concentrons sur la résolution de problèmes réels, plutôt que sur l’ajout de fonctionnalités uniquement pour utiliser l’IA. Ici, la croissance prend plusieurs formes : vous pouvez développer vos compétences, relever de nouveaux défis, diriger des initiatives et explorer des idées créatives. Joignez-vous à une équipe produit de GoTo et jouez un rôle clé dans la transformation du milieu de travail pour des millions d’utilisateurs à travers le monde. Votre travail fera véritablement une différence.
+
+  
+
+**Votre quotidien**
+-------------------
+
+**En tant que développeur(euse) de données senior, vous travaillerez s** ur :
+
+  
+
+* **Architecture de données :** Vous concevrez et construirez des pipelines ETL robustes et évolutifs sur la plateforme Databricks (Spark, Delta Lake, Unity Catalog) pour traiter des données provenant de sources variées et servir les équipes de l’ensemble de l’entreprise. Vous devriez être familier ou familière avec différents types de modélisation de données, par exemple la modélisation dimensionnelle (schémas en étoile et en flocon), Data Vault et les modèles normalisés (3FN).
+
+* **Ingénierie des tests et de la qualité :** Vous donnerez l’exemple en livrant des logiciels bien conçus et bien testés. Vous développerez des suites automatisées de tests unitaires, d’intégration et de qualité des données pour les pipelines, les intégrerez à vos CI/CD et contribuerez à faire des tests une priorité absolue dans notre culture.
+
+* **Excellence opérationnelle :** Vous serez responsable de la fiabilité de notre plateforme de données en production, notamment la surveillance, les alertes, l’observabilité et les ententes de niveau de service (SLA) relatives aux données. Vous dirigerez les enquêtes sur les incidents jusqu’à la cause profonde, définirez des mesures préventives et concevrez des systèmes qui évitent les incidents avant qu’ils ne surviennent.
+
+* **Ingénierie accélérée par l’IA et leadership :** Vous serez un champion de l’utilisation responsable des outils d’IA pour accélérer notre façon de bâtir, qu’il s’agisse du développement, des tests ou des opérations des pipelines assistés par l’IA. Vous encadrerez les autres membres de l’équipe et ferez évoluer les normes, notamment en matière de CI/CD et de documentation.
+
+  
+
+**Profil recherché**
+--------------------
+
+**En tant que développeur(euse) de données senior, votre parcours devrait comprendre** :
+
+  
+
+* 6 ans ou plus d’expérience en ingénierie des données ou en développement logiciel, avec un bilan éprouvé dans la conception, l’exploitation et la prise en charge complète, de bout en bout, de pipelines de données de qualité production
+
+* Une solide expérience pratique de la plateforme Databricks (Apache Spark, Delta Lake et Unity Catalog), ainsi que de solides compétences en Python et en SQL
+
+* Une expérience importante en test de systèmes de données : tests unitaires et d’intégration automatisés pour les pipelines, cadres de qualité des données et validations, ainsi que CI/CD pour les charges de travail de données
+
+* Un solide bilan en excellence opérationnelle : surveillance et observabilité, gestion des incidents jusqu’à la cause profonde, et mise en place de mesures préventives dans la conception
+
+Une adoption concrète des outils d’IA pour accélérer le travail d’ingénierie (développement, tests, opérations), ainsi que d’excellentes habiletés de communication et de l’expérience en mentorat de développeurs et développeuses  
+
+  
+
+**Ce que nous offrons**
+-----------------------
+
+Chez GoTo, nous croyons à l’importance de soutenir nos employés grâce à un éventail complet d’avantages conçus pour s’adapter à votre vie, au travail comme en dehors. Voici quelques-uns des avantages auxquels vous pouvez vous attendre en vous joignant à notre équipe :
+
+  
+
+* Protection santé complète, assurance vie et invalidité
+
+* Généreux congés payés, jours fériés payés, congés de bénévolat, ainsi que des journées de soins personnels et des journées sans réunion chaque trimestre
+
+* Programmes de remboursement des frais de scolarité et de lecture pour soutenir votre apprentissage continu et votre croissance professionnelle
+
+* Programme de bien-être Thrive Global, Programme d’aide aux employés (PAE) confidentiel, ainsi que coaching bien-être individuel (One to One Wellness Coaching)
+
+* Programmes pour les employés, y compris les groupes de ressources pour employés (GRE), GoTo Gives et notre programme de jumelage des dons de bienfaisance, pour renforcer vos liens et votre impact
+
+* Régime enregistré d’épargne-retraite (REER) pour vous aider à planifier votre avenir
+
+* Programme de remboursement de l’abonnement au gym pour encourager votre bien-être physique
+
+* Accès à des services de télémédecine pour un soutien en santé pratique
+
+* Programme de primes de rendement GoTo pour souligner votre impact et vos contributions
+
+Allocation mensuelle de télétravail pour soutenir vos dépenses de bureau à domicile  
+
+  
+
+**Langue de travail pour les postes au Québec**
+-----------------------------------------------
+
+La connaissance du français est exigée pour les postes permanents au Québec, afin de permettre à la personne titulaire de communiquer au besoin avec les collègues, partenaires et fournisseurs au Québec. Des cours de français sont offerts à toute personne titulaire d’un poste permanent au Québec qui ne possède pas une bonne connaissance du français.
+
+  
+
+**Autres exigences linguistiques**
+----------------------------------
+
+La maîtrise de l’anglais est exigée pour ce poste afin de communiquer avec les collègues, clients et partenaires (ou fournisseurs) situés pour la plupart à l’extérieur du Québec. Pour les postes en recherche et développement, il est également nécessaire de comprendre la documentation technique et scientifique de notre industrie, dont la majeure partie est disponible en anglais.
+
+  
+
+Chez GoTo, vous trouverez la souplesse, les ressources et le soutien dont vous avez besoin pour vous épanouir, au travail, à la maison et partout entre les deux. Vous travaillerez vers un objectif commun, au sein d’une équipe ouverte d’esprit et cohésive, qui est plus grande que la somme de ses parties. Nous nous engageons à créer un espace inclusif pour toutes et tous, car nous savons que les perspectives uniques nous rendent plus forts en tant qu’entreprise et communauté. Joignez-vous à nous et faites partie d’une entreprise qui investit dans votre avenir, où ensemble nous incarnerons nos valeurs : Be Real, Think Big, Move Fast, Keep Growing et Customer Obsessed.
+
+-
+
+  
+
+**Senior Data Engineer**
+
+  
+
+Where you’ll work: anywhere in Quebec
+
+  
+
+**Engineering at GoTo**
+-----------------------
+
+We’re trailblazers in remote work technology, building powerful, flexible solutions that empower everyone to live their best life, both at work and beyond. With us, you’ll have the opportunity to chart new paths and help redefine how the world works. For us, AI isn’t just a buzzword; it’s a tool we use to deliver real, practical value to our customers and teams. We focus on solving meaningful problems, not just adding features for the sake of using AI. Here, growth takes many forms: you can expand your skills, take on new challenges, lead initiatives, and explore creative ideas. Join a GoTo product team and play a key role in transforming the workplace for millions of users worldwide. Your work will truly make a difference.
+
+  
+
+**Your Day to Day**
+-------------------
+
+**As a Senior Data Engineer, you would be working on** :
+
+  
+
+* **Data Architecture:** You will design and build robust, scalable ETL pipelines on the Databricks platform (Spark, Delta Lake, Unity Catalog) that process data from diverse sources and serve teams across the business. You should be familiar with different types of data modeling, such as dimensional modeling (star and snowflake schemas), Data Vault, and normalized (3NF) models.
+
+* **Testing & Quality Engineering:** You will be a role model for well-crafted, well-tested software: building automated unit, integration, and data quality test suites for pipelines, embedding them in CI/CD, and driving a culture where testing is a first-class citizen.
+
+* **Operational Excellence:** You will own the reliability of our data platform in production (monitoring, alerting, observability, and data SLAs), leading incident investigations to root cause, deriving preventative actions, and designing systems that deflect incidents before they happen.
+
+* **AI-Accelerated Engineering & Leadership:** You will champion the responsible use of AI tools to accelerate how we build (AI-assisted development, testing, and pipeline operations) while mentoring engineers and evolving standards including CI/CD and documentation.
+
+  
+
+**What We’re Looking For**
+--------------------------
+
+**As a Senior Data Engineer, your background will look like** :
+
+  
+
+* 6+ years of experience in data engineering or software development, with a proven record of designing, operating, and owning production-grade data pipelines end to end
+
+* Significant hands-on experience with the Databricks platform (Apache Spark, Delta Lake, and Unity Catalog), along with strong Python and SQL skills
+
+* Significant experience testing data systems: automated unit and integration testing for pipelines, data quality frameworks and validation checks, and CI/CD for data workloads
+
+* Strong operational excellence track record: monitoring and observability, leading incident management to root cause, and building preventative measures into design
+
+Hands-on adoption of AI tools to accelerate engineering work (development, testing, operations), plus excellent communication skills and experience mentoring engineers  
+
+  
+
+**What We Offer**
+-----------------
+
+At GoTo, we believe in supporting our employees with a comprehensive range of benefits designed to fit your life, at work and beyond. Here are just some of the benefits and perks you can expect when you join our team:
+
+  
+
+* Comprehensive health benefits, life and disability insurance
+
+* Generous paid time off, paid holidays, volunteer time off, and quarterly self-care days and no meeting days
+
+* Tuition and reading reimbursement programs to support your continuous learning and professional growth
+
+* Thrive Global Wellness Program, confidential Employee Assistance Program (EAP), as well as One to One Wellness Coaching
+
+* Employee programs, including Employee Resource Groups (ERGs), GoTo Gives, and our charitable matching program, to amplify your connection and impact.
+
+* Registered Retirement Savings Plan (RRSP) to help you plan for your future
+
+* Gym reimbursement programs to encourage your physical well-being
+
+* Access to telemedicine services for convenient healthcare support
+
+* GoTo performance bonus program to celebrate your impact and contributions
+
+Monthly remote work stipend to support your home office expenses  
+
+  
+
+**Working language for positions in Quebec**
+--------------------------------------------
+
+Knowledge of French is required for permanent positions in Quebec, to enable the incumbent to communicate as needed with colleagues, partners and suppliers in Quebec. French-language courses are offered to any incumbent of a permanent position in Quebec who does not have a good knowledge of French.
+
+  
+
+**Other language requirements**
+-------------------------------
+
+Fluency in English is required for this position in order to communicate with colleagues, customers and partners (or suppliers) who are mostly located outside Quebec. For positions in research and development, it is also necessary to understand the technical and scientific documentation of our industry, most of which is available in English.
+
+  
+
+At GoTo, you’ll find the flexibility, resources, and support you need to thrive: at work, at home, and everywhere in between. You’ll work towards a shared goal with an open-minded, cohesive team that’s greater than the sum of its parts. We’re committed to creating an inclusive space for everyone, because we know unique perspectives make us a stronger company and community. Join us and be part of a company that invests in your future, where together we’ll Be Real, Think Big, Move Fast, Keep Growing, and stay Customer Obsessed."
+e949b22ee7586e42,"Data Engineer, Event Data",Movable Ink,"Calgary, AB, Canada",1,"CAD 130,000 - 165,000 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=0fbc51586da43546,https://grnh.se/pjco6am21us,51,"Free scorer: your resume shows 2 of 11 listed skills (Python, AWS).","[""SQL"", ""Elixir"", ""Databricks"", ""Kafka"", ""Data Modeling"", ""GCP"", ""Terraform"", ""CloudFormation"", ""System Design""]",new,2026-12-18T18:00:52+00:00,2026-12-18T18:01:11+00:00,"[""Python"", ""AWS""]",,mid,in-0fbc51586da43546,indeed,"Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world's most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan.
+
+The Data Engineer, Event Data will join a newly formed team responsible for building the systems that ingest, process, and serve the massive volume of client and internal event data that powers Movable Ink's platform. This is a ground-floor opportunity to shape the architecture of a critical data domain, working with modern streaming technologies, analytical databases, and Elixir and Python to solve problems at billions-event scale. You will help define how event data flows through the platform, making it faster, more reliable, and highly available for teams and clients across the organization.
+
+**Responsibilities:**
+
+* Design, build, and maintain event streaming pipelines that ingest data from client systems, internal services, and third-party sources into the data platform
+* Develop and operate analytical databases and data models optimized for high-volume event data queries and low-latency access
+* Write production Elixir and Python services for event processing, transformation, and routing
+* Integrate legacy event pipelines with modern streaming infrastructure, designing migration paths that minimize risk and disruption to downstream consumers
+* Build and maintain monitoring, alerting, and observability tooling for event data systems, ensuring pipeline health, data freshness, and SLA compliance
+* Define and enforce event schemas, data contracts, and quality standards in partnership with producing and consuming teams
+* Collaborate with the data platform, product engineering, and analytics teams to understand data needs and deliver reliable event data products
+* Participate in system design reviews and help establish best practices for the Events Data team
+
+**Qualifications:**
+
+* Strong proficiency in Elixir and/or Python as a primary programming language for building application connectors, data services and pipeline components
+* Advanced SQL skills for data modeling, query optimization, and analytical workloads
+* Hands-on experience with columnar/OLAP (Online Analytical Processing) databases at production scale
+* Experience with stream processing frameworks and message brokers such as Apache Flink, Kafka, Pulsar, or Kinesis; Flink experience is a strong plus
+* Demonstrated ability to integrate and migrate systems, bridging legacy and modern architectures
+* Proven track record of operationalizing data pipelines, including building monitoring, alerting, SLA dashboards, and runbooks for production systems
+* Experience designing and operating data systems on AWS; GCP experience is a plus
+* Strong collaboration and communication skills, comfortable leading design discussions, writing technical specs, and working across team boundaries
+* Experience with Infrastructure-as-Code (IaC) tools such as Terraform, CloudFormation, or similar
+* Experience with retail events data such as clickstream, purchase events, or product interaction data is a plus
+* Experience with Databricks, Flink and message brokers such as Kafka, Pulsar, or Kinesis is a plus
+
+*Location:* *This position is open to candidates based anywhere in Ontario, BC or Alberta, and will be primarily remote*
+
+*The base salary range for this position is $130k CAD - $165k CAD per year, in addition to a comprehensive range of health, financial and other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience.*
+
+**Why Join Movable Ink?**
+
+One of the best things about working at Movable Ink is our amazing company culture, built on our values of curiosity, empathy and grit. We are very proud to say we've been named one of Inc. Magazine's Best Workplaces (2019–2026) and Built In's ""Best Places to Work"" (2019–2026), plus many more award recognitions. We offer:
+
+* Meaningful work with real visibility - you'll see your impact in the products used by some of the world's most recognized brands across retail, travel, finance, and more
+* Competitive compensation with a profit sharing program and regular performance review cycles to support your growth
+* Flexible work model - remote and hybrid options globally, with offices in NYC, Toronto, and London and collaboration hubs in Munich, Waltham, and San Jose
+* Generous PTO + sick days for providing you the time to recharge
+* Multiple Employee Resource Groups to enrich diversity, learning and connection
+* Comprehensive benefits including medical, dental, and vision coverage
+* Robust parental leave program including top-up programs, family and fertility support via Carrot, Milk Stork travel program, and wellness & mother's rooms in our offices
+
+*Benefits and perks may vary based on location and local regulations.*
+
+Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you're excited about the role but don't meet all of the above mentioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.
+
+We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer."
+ae06896e1c30ae04,"Senior Data Engineer, Event Data",Movable Ink,"Kelowna, BC, Canada",1,"CAD 145,000 - 185,000 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=248a39859c0bdf4b,https://grnh.se/uvdiym2r1us,51,"Free scorer: your resume shows 2 of 11 listed skills (Python, AWS).","[""SQL"", ""Elixir"", ""Databricks"", ""Kafka"", ""Data Modeling"", ""GCP"", ""Terraform"", ""CloudFormation"", ""System Design""]",new,2026-12-18T18:00:52+00:00,2026-12-18T18:01:11+00:00,"[""Python"", ""AWS""]",,senior,in-248a39859c0bdf4b,indeed,"Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world's most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan.
+
+The Senior Data Engineer, Event Data will join a newly formed team responsible for building the systems that ingest, process, and serve the massive volume of client and internal event data that powers Movable Ink's platform. This is a ground-floor opportunity to shape the architecture of a critical data domain, working with modern streaming technologies, analytical databases, and Elixir and Python to solve problems at billions-event scale. You will help define how event data flows through the platform, making it faster, more reliable, and highly available for teams and clients across the organization.
+
+**Responsibilities:**
+
+* Design, build, and maintain event streaming pipelines that ingest data from client systems, internal services, and third-party sources into the data platform
+* Develop and operate analytical databases and data models optimized for high-volume event data queries and low-latency access
+* Write production Elixir and Python services for event processing, transformation, and routing
+* Integrate legacy event pipelines with modern streaming infrastructure, designing migration paths that minimize risk and disruption to downstream consumers
+* Build and maintain monitoring, alerting, and observability tooling for event data systems, ensuring pipeline health, data freshness, and SLA compliance
+* Define and enforce event schemas, data contracts, and quality standards in partnership with producing and consuming teams
+* Collaborate with the data platform, product engineering, and analytics teams to understand data needs and deliver reliable event data products
+* Participate in system design reviews and help establish best practices for the Events Data team
+
+**Qualifications:**
+
+* 6+ years of professional experience in data engineering or backend/systems engineering, with significant focus on event-driven and streaming data systems
+* Strong proficiency in Elixir and/or Python as a primary programming language for building application connectors, data services and pipeline components
+* Advanced SQL skills for data modeling, query optimization, and analytical workloads
+* Hands-on experience with columnar/OLAP (Online Analytical Processing) databases at production scale
+* Experience with stream processing frameworks and message brokers such as Apache Flink, Kafka, Pulsar, or Kinesis; Flink experience is a strong plus
+* Demonstrated ability to integrate and migrate systems, bridging legacy and modern architectures
+* Proven track record of operationalizing data pipelines, including building monitoring, alerting, SLA dashboards, and runbooks for production systems
+* Experience designing and operating data systems on AWS; GCP experience is a plus
+* Strong collaboration and communication skills, comfortable leading design discussions, writing technical specs, and working across team boundaries
+* Experience with Infrastructure-as-Code (IaC) tools such as Terraform, CloudFormation, or similar
+* Experience with retail events data such as clickstream, purchase events, or product interaction data is a plus
+* Experience with Databricks, Flink and message brokers such as Kafka, Pulsar, or Kinesis is a plus
+
+*Location:* *This position is open to candidates based anywhere in Ontario, BC or Alberta, and will be primarily remote*
+
+*The base salary range for this position is $145,000 CAD - $185,000 CAD per year, in addition to a comprehensive range of health, financial and other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience.*
+
+**Why Join Movable Ink?**
+
+One of the best things about working at Movable Ink is our amazing company culture, built on our values of curiosity, empathy and grit. We are very proud to say we've been named one of Inc. Magazine's Best Workplaces (2019–2026) and Built In's ""Best Places to Work"" (2019–2026), plus many more award recognitions. We offer:
+
+* Meaningful work with real visibility - you'll see your impact in the products used by some of the world's most recognized brands across retail, travel, finance, and more
+* Competitive compensation with a profit sharing program and regular performance review cycles to support your growth
+* Flexible work model - remote and hybrid options globally, with offices in NYC, Toronto, and London and collaboration hubs in Munich, Waltham, and San Jose
+* Generous PTO + sick days for providing you the time to recharge
+* Multiple Employee Resource Groups to enrich diversity, learning and connection
+* Comprehensive benefits including medical, dental, and vision coverage
+* Robust parental leave program including top-up programs, family and fertility support via Carrot, Milk Stork travel program, and wellness & mother's rooms in our offices
+
+*Benefits and perks may vary based on location and local regulations.*
+
+Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you're excited about the role but don't meet all of the above mentioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.
+
+We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer."
+2dcb51ca8e22d1bf,"Sr. Software Engineer, Backend",Pinterest,"Toronto, ON, Canada",0,,2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=7fd674c6a00d38f2,https://grnh.se/b8d970ab1us,57,"Free scorer: your resume shows 2 of 7 listed skills (Python, Distributed Systems).","[""Java"", ""Go"", ""C++"", ""Spark"", ""CI/CD""]",new,2026-12-18T18:00:47+00:00,2026-12-18T18:01:11+00:00,"[""Python"", ""Distributed Systems""]",,senior,in-7fd674c6a00d38f2,indeed,"**About Pinterest:**
+
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we're on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other's unique experiences and embrace the flexibility to do your best work. Creating a career you love? It's Possible.
+
+At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we're looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we'll explore your foundational skills and how you collaborate with AI.
+
+Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here.
+
+We are looking for inquisitive, well-rounded **Senior Full-Stack and Backend engineers** to join our Monetization and Core engineering teams. Working closely with product managers, designers, and backend engineers, you'll play an important role in enabling the newest technologies and experiences. You will build robust frameworks & features. You will empower both developers and Pinners alike. You'll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that's required in order for big bets and smart risks to pay off, you'll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release.
+
+***We have several positions open across multiple teams, including opportunities on both the Product and Platform side of Pinterest.***
+
+**What you'll do:**
+
+* Build out the backend for Pinner-facing features to power the future of inspiration on Pinterest
+* Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users
+* Partner with design, product, and backend teams to build end-to-end functionality
+* Put on your Pinner hat to suggest new product ideas and features
+* Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop
+* Grow as an engineer by working with world-class peers on varied and high impact projects
+* Design, develop, and operate large scale, distributed systems and networks
+* Work with Engineering customers to understand new requirements and address them in a scalable and efficient manner
+* Actively work to improve the developer process and experience in all phases from coding to operation
+* Leverage AI to seek faster execution (i.e. draft, prototype, outline) and explore alternative options (i.e. iterate, compare approaches)
+* Leverage AI to synthesize information (summarize, distill themes) and automate repeatable tasks (documentation, reporting, QA checks)
+
+**What we're looking for:**
+
+* 5+ years of industry backend development experience, building consumer or business facing products
+* Proficiency in common backend tech stacks for RESTful API, online service, storage, caching and data processing
+* Experience in following best practices in writing reliable and maintainable code that may be used by many other engineers
+* Ability to keep up-to-date with new technologies to understand what should be incorporated
+* Strong collaboration and communication skills
+* Experience leading or owning projects, mentoring others, or driving technical thought leadership
+* Experience building & operating large scale distributed systems and/or networks. Bonus points if you enjoy deploying and operating large scale workloads on a public cloud footprint
+* Experience in Python, Java, C++, or Go or another language and a willingness to learn
+* Demonstrated ability to use AI to improve speed and quality in your day-to-day workflow for relevant outputs.
+* Strong track record of critical evaluation and verification of AI-assisted work (e.g., testing, source-checking, data validation, peer review).
+* High integrity and ownership: you protect sensitive data, avoid over-reliance on AI, and remain accountable for final decisions and deliverables.
+* Bonus points if you have experience with any of the following (needs vary from team to team): Developer Enablement/Productivity or Internal Tooling, CI/CD, Generative AI/LLMs, Spark/Flink/Big Data technologies, Data Science/Analytics, Building Products or Internal Tools from Scratch
+* Bachelor's or Master's degree in a relevant field such as Computer Science, or equivalent experience
+
+This job posting is for an open vacancy. Please note that the company utilizes artificial intelligence to screen applicants for the positions.
+
+**In-Office Requirement Statement**
+
+We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
+
+This role will need to be in the office for in-person collaboration 1-2 times every 6-months and therefore can be situated anywhere in Ontario.
+
+  
+
+**Relocation Statement:**
+
+* This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.
+
+  
+
+#LI-HYBRID
+
+#LI-DS3
+
+**Our Commitment to Inclusion:**
+
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.
+
+*By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.*"
+904bb7017d0ab199,Senior Data Engineer,Heart & Stroke,"Toronto, Ontario, Canada",0,,2026-12-15,"[""linkedin""]",https://www.linkedin.com/jobs/view/4502764980,,47,"Free scorer: your resume shows 2 of 19 listed skills (Python, Git).","[""SQL"", ""Snowflake"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Data Warehouse"", ""Tableau"", ""Power BI"", ""Machine Learning"", ""MLOps"", ""Statistics"", ""Azure"", ""CI/CD"", ""Unit Testing"", ""Security""]",new,2026-12-18T18:00:38+00:00,2026-12-18T18:01:12+00:00,"[""Python"", ""Git""]",,senior,li-4502764980,linkedin,"**Who We Are**
+At Heart & Stroke our mission is to promote health, save lives and enhance recovery. We are committed to a culture that exemplifies our core values: champion health, practice humility, embrace change, drive impact, learn and grow and be heartfelt as we work together to beat heart disease and stroke.
+  
+  
+We believe in equity, diversity and inclusion ― it’s embedded in our values and core mission work to support all people in Canada to lead healthier lives. We are committed to applying this principle to cultivate a welcoming environment that embraces diversity among our employees. Candidates from diverse backgrounds, including but not limited to, Indigenous peoples, racialized communities, 2SLGBTQIA+ communities, women, and people living with disabilities are encouraged to apply.
+  
+  
+To learn more about our mission, values, commitment to EDI, and the difference Heart & Stroke makes in the lives of people in Canada at every age, please visit our website.
+  
+  
+**The opportunity**
+Please note, candidates can work from anywhere in Canada.
+  
+  
+The Senior Data Engineer is a hands-on technical leader responsible for the design, development, deployment, and operational support of secure, scalable, and high-performing enterprise data solutions.
+  
+  
+This position will play a key role in modernizing the organization’s data ecosystem, including migrating legacy data warehouse assets and integration processes to an enterprise Medallion Lakehouse architecture. The role requires deep practical experience with SQL, Python, PySpark, ETL/ELT frameworks, and enterprise code deployment using technologies such as Azure Data Factory, Azure Data Lake Storage Gen2, Azure Databricks, Azure Service Bus, and Delta Lake.
+  
+  
+The Senior Data Engineer will design and implement integrations between the enterprise data platform, fundraising, marketing automation, analytics, and reporting applications, including CRM and Salesforce Marketing Cloud. These integrations will enable trusted constituent and donor data products supporting segmentation, campaign activation, advanced analytics, and organizational reporting.
+  
+  
+Working closely with Data Architects, Data Scientists, Analytics and Reporting teams, Application Engineering, Infrastructure and Operations, Security, and business stakeholders, the Senior Data Engineer will translate conceptual designs and analytical prototypes into governed, automated, production-ready data products.
+  
+  
+The role requires strong technical ownership, attention to detail, sound engineering judgment, and the ability to communicate effectively with both technical and non-technical stakeholders. The successful candidate will also provide technical guidance and mentorship to other members of the data engineering team.
+  
+  
+**How You Will Make An Impact Every Day**
+Enterprise Data Engineering and Lakehouse Migration
+  
+  
+
+* Lead or co-lead the end-to-end technical delivery of complex data engineering projects, from solution design and development through testing, deployment, operational transition, and production support
+* Design and implement scalable data pipelines within an enterprise Medallion Lakehouse architecture, including Bronze, Silver, and Gold data layers
+* Migrate legacy data warehouse assets, stored procedures, scripts, and manually operated processes to modern cloud-based data engineering frameworks
+* Develop batch, incremental, change-data-capture, file-based, API-based, and event-driven data integration solutions
+* Build and optimize production data pipelines using Azure Data Factory, ADLS Gen2, Azure Databricks, Azure Service Bus, Delta Lake, SQL, Python, and PySpark
+* Develop pipelines that support idempotency, replay, restartability, schema evolution, reconciliation, auditability, and controlled data reprocessing
+* Transform proof-of-concept code and analytical prototypes into modular, reusable, fault-tolerant, and supportable enterprise solutions
+* Participate in architecture, solution design, and technical review sessions, and provide recommendations related to integration patterns, scalability, security, performance, and operational readiness
+* Prepare accurate technical estimates and proactively identify delivery risks, dependencies, constraints, and potential operational impacts
+
+Data Quality, Deployment, and Operational Excellence
+  
+  
+
+* Establish and promote data engineering standards for coding, source control, testing, documentation, deployment, monitoring, and production support
+* Implement Git-based CI/CD development workflows, pull requests, peer reviews, automated testing, release approvals, and controlled code promotion across development, test, staging, and production environments
+* Develop and maintain unit testing, integration, regression, reconciliation, and data-quality tests for data pipelines and transformation logic
+* Develop operational logging, lineage, pipeline-run metadata, monitoring dashboards, automated alerts, and failure-notification mechanisms
+* Monitor production data pipelines and proactively investigate failures, delayed data, schema changes, performance degradation, and data-quality exceptions
+* Apply security-by-design principles, including least-privilege access, managed identities, service principals, secrets management, encryption, environment separation, and approved governance controls
+* Develop and maintain solution designs, source-to-target mappings, transformation specifications, deployment records, technical documentation, operational runbooks, and recovery procedures
+
+Data Integration, Modelling, and Analytics Enablement
+  
+  
+
+* Design and implement integrations between the enterprise data platform and CRM, fundraising, customer-engagement, and marketing automation applications
+* Develop secure and scalable integrations involving Blackbaud CRM, Salesforce Marketing Cloud, Content Management System, or comparable enterprise platforms
+* Translate customer or donor segmentation rules into reliable SQL, Python, or PySpark transformations operating on governed enterprise data
+* Implement inbound and outbound integration patterns using APIs, SFTP, database interfaces, files, event messaging, and scheduled extracts
+* Collaborate with Data Architects, Data Designers, Data Scientists, Analytics partners, and business subject-matter experts to implement conceptual and logical data models
+* Ensure that curated data products support consistent definitions and trusted use across machine learning, customer segmentation, reporting, and operational applications
+
+Technical Leadership, MLOps, and Reporting Modernization
+  
+  
+
+* Serve as a senior technical contributor and trusted advisor within the Data Platforms and Pipelines team
+* Lead or contribute to solution-design reviews, code reviews, technical walkthroughs, troubleshooting sessions, deployment planning, and knowledge-transfer activities
+* Coach and mentor Data Engineers, Data Analysts, and other technical colleagues in data engineering standards, development practices, and production support
+* Productionize approved feature-engineering and model-scoring logic using governed SQL, Python, and PySpark pipelines
+* Support MLOps processes for experiment tracking, model registration, versioning, testing, deployment, scheduled inference, monitoring, rollback, and retraining
+* Collaborate with Data Scientists to implement monitoring for data drift, feature drift, concept drift, prediction drift, model-performance degradation, inference failures, and model availability
+* Support the assessment and migration of legacy Power BI, Tableau, Microsoft SSRS, OLAP cube, semantic-model, and enterprise-reporting solutions
+* Contribute to report inventory, dependency analysis, prioritization, remediation, performance optimization, parallel validation, user acceptance testing, cutover, and legacy decommissioning
+* Communicate technical designs, risks, dependencies, trade-offs, and recommendations clearly to technical and non-technical stakeholders
+
+**Who We Need**
+Education
+  
+  
+
+* Bachelor’s degree in Data Science, Computer Science, Statistics, Mathematics, Engineering, or a related quantitative field required Master’s degree in a related discipline is preferred or an equivalent combination of education and experience
+* Microsoft Azure, Databricks, Data engineering, DevOps, analytics, or related professional certifications are considered assets
+
+**Experience**
+
+* Minimum of 8 to 10 years of progressive, hands-on professional experience in data engineering, data integration, data warehouse development, or a closely related field
+* Extensive professional experience developing production data solutions using both SQL and Python.
+* Deep hands-on experience developing distributed data-processing solutions using Apache Spark and the PySpark framework.
+* Demonstrated delivery experience on an enterprise-wide data warehouse or Lakehouse modernization and migration initiative.
+* Practical experience implementing Bronze, Silver, and Gold data layers using Medallion architecture principles.
+* Deep hands-on experience with Azure Data Factory, Azure Data Lake Storage Gen2, Azure Databricks, Delta Lake, and related Microsoft Azure data services.
+* Experience deploying code in a corporate-controlled environment using source control, peer review, automated testing, CI/CD pipelines, environment segregation, approval gates, and formal production release controls.
+* Experience integrating an enterprise data warehouse or Lakehouse with CRM, fundraising, marketing automation, or customer-engagement applications.
+* Experience with Blackbaud CRM, Salesforce Marketing Cloud, or comparable enterprise platforms.
+* Demonstrated experience implementing dimensional data models in collaboration with Data Architects, Data Scientists, Analytics teams, and business subject-matter experts.
+* Experience translating conceptual and logical data models into production-ready physical models, including fact and dimension structures.
+* Experience building observable production solutions with data-quality controls, logging, lineage, monitoring, alerting, and documented recovery procedures.
+* Experience supporting multiple concurrent data initiatives and collaborating with technical and business stakeholders throughout the complete delivery lifecycle
+
+**Skills**
+
+* Demonstrated experience designing and delivering predictive, prescriptive, or machine learning models (e.g., forecasting, propensity, segmentation, risk modelling) in real-world business contexts
+* Expert-level SQL skills, including complex query development, performance tuning, query-plan analysis, data reconciliation, and troubleshooting
+* Advanced Python and PySpark development skills, including distributed processing, modular programming, reusable framework development, testing, debugging, exception handling, and performance optimization.
+* Strong understanding of Spark processing, partitioning, joins, shuffles, caching, file sizing, job parallelism, memory management, and distributed-computing principles.
+* Strong knowledge of data warehouse and Lakehouse architecture, Delta Lake, ETL/ELT patterns, metadata-driven processing, and Medallion design principles.
+* Advanced knowledge of dimensional data modelling, including star schemas, snowflake schemas, fact tables, dimensions, surrogate keys, conformed dimensions, and slowly changing dimensions.
+* Experience processing structured and semi-structured data formats, including Delta, Parquet, JSON, CSV, XML, and API payloads.
+* Experience with batch, incremental, change-data-capture, API-based, file-based, and event-driven integration patterns.
+* Strong practical knowledge of Azure Data Factory, ADLS Gen2, Azure Databricks, Delta Lake, and Databricks SQL.
+* Experience with CI/CD pipelines, Git-based workflows, pull requests, automated testing, environment-based configuration, approval gates, and deployment automation.
+* Knowledge of Azure identity and security practices, including managed identities, service principals, role-based access control, Azure Key Vault, private endpoints, and least-privilege access.
+* Experience with data cataloguing, lineage, security, and access governance. Experience with Microsoft Purview, Databricks Unity Catalog, or comparable technologies is an asset.
+* Knowledge of MLOps concepts, including experiment tracking, model registries, model and feature versioning, repeatable training, deployment, inference, performance monitoring, retraining, and rollback.
+* Familiarity with MLflow, Azure Machine Learning, Databricks Machine Learning, model serving, or comparable MLOps technologies is an asset.
+* Understanding of machine learning monitoring metrics, including data drift, feature drift, concept drift, prediction drift, accuracy, precision, recall, F1 score, ROC-AUC, PR-AUC, calibration, lift, gain, and regression error measures.
+* Hands-on experience with Power BI, Tableau, Microsoft SSRS, OLAP cubes, tabular models, semantic layers, or comparable business-intelligence technologies is an asset.
+* Understanding of report migration planning, including inventory, dependency analysis, rationalization, remediation, parallel validation, user acceptance testing, cutover, and decommissioning.
+* Strong analytical skills in data diagnostics, issue isolation, root-cause analysis, reconciliation, and performance troubleshooting.
+* Ability to translate complex business and analytical requirements into secure, scalable, and supportable technical solutions.
+* Demonstrated leadership in technical design, code reviews, mentoring, documentation, knowledge sharing, and engineering process improvement.
+* Ability to manage multiple priorities and work effectively both independently and within cross-functional teams.
+* Excellent written, verbal, facilitation, and presentation skills.
+* Ability to communicate complex technical concepts, risks, dependencies, and trade-offs to diverse technical and non-technical audiences.
+
+**What We Offer**
+At Heart & Stroke, we make it a priority to foster a culture of caring by implementing practices and programs that foster respect, compassion, trust and attentiveness to our own and others’ health and well-being.
+  
+  
+This role offers a hiring range of $80,000 to $110,000, aligned with our compensation framework and your professional background. We believe that time off is integral to the personal health and wellness of our employees. We offer a generous paid time-off package including vacation days, personal days, wellness days, and paid company-wide closure between December 25 and January 1. We also provide competitive health, medical, dental and vision benefits, life insurance, disability benefits, an employee assistance program (EAP) and a defined contribution pension plan with employer matching. Our employees also enjoy a flexible working model and reimbursement for mobile phones and home office setup, as well as opportunities for professional development.
+  
+  
+**Apply now**
+If you want to join the fight to beat heart disease and stroke, please apply by sending your resume by December 29th at 12pm ET. Applicants must be currently residing in Canada and legally entitled to work in Canada.
+  
+  
+Only those candidates that qualify will be selected for an interview. Interviews may be conducted virtually or in-person. Selected candidates will be notified in advance if an in-person interview is required.
+  
+  
+**Accommodation**
+We are committed to fostering an inclusive, barrier-free and accessible environment. If you have been contacted for an interview and require accommodation to participate in the recruitment and selection process, please let us know and we will do our best to address your needs.
+  
+  
+Powered by JazzHR
+  
+  
+QarRbgIr8e"
+ea23e9d1a4e8a242,"Intermediate Backend Engineer (Python), AI Platform: Evaluations",GitLab,"Remote, Canada; Remote, United States",1,"CAD 115,200 - 194,400 /yearly",2026-12-18,"[""greenhouse"", ""indeed""]",https://job-boards.greenhouse.io/gitlab/jobs/8973357002,https://job-boards.greenhouse.io/gitlab/jobs/8973357002,55,"Free scorer: your resume shows 3 of 12 listed skills (Python, LLM, Pytest).","[""Ruby"", ""GraphQL"", ""gRPC"", ""Rails"", ""Statistics"", ""GCP"", ""Kubernetes"", ""GitLab"", ""Security""]",new,2026-12-18T17:59:59+00:00,2026-12-18T18:01:13+00:00,"[""Python"", ""LLM"", ""Pytest""]",,mid,8973357002,greenhouse,"GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.
+
+The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.
+
+*Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.
+An overview of this role
+
+You'll build the Python systems GitLab uses to decide which models power GitLab Duo Agent Platform and whether new features are ready to ship. On the Evaluations team in GitLab's AI Platform stage, you'll develop the Centralized Evaluation Framework (CEF) and the datasets, pipelines, and methods that turn model runs into evidence teams can trust.
+
+You'll work with AI Model Services to benchmark new vendor models and with GitLab Duo feature teams to test agents on real software development tasks. The challenge is to make evaluations fast enough to guide day-to-day decisions and reproducible enough that teams can tell whether a change actually improved the product.
+
+What you’ll do
+
+- Build and maintain CEF's Python service and command-line interface. Design interfaces and data contracts that stay backward compatible, and use pytest and other automated tests to protect the pipelines that depend on them.
+
+- Evaluate GitLab Duo agents and workflows before and after release, from quick prompt checks to full end-to-end runs.
+
+- Benchmark new vendor models with AI Model Services and explain what the results mean for model selection, defaults, routing, and releases.
+
+- Curate evaluation datasets, including private datasets drawn from real GitLab development work. Check data quality, coverage, and benchmark contamination, and follow legal guidance.
+
+- Automate evaluation runs, reduce intermittent failures, and make results faster to reproduce. Use traces to investigate individual results. Build dashboards and alerts to track run success rates, duration, and cost.
+
+- Use sound experimental methods to distinguish meaningful changes from run-to-run variation. Keep up with new models and benchmarks and share evaluation practices across AI Engineering.
+
+- Work with Product Management, GitLab Duo feature teams, and other engineers to agree on evaluation criteria and ship improvements in small iterations.
+
+- Join the on-call rotation for GitLab Duo Agent Platform and related AI features. Help restore service, investigate root causes, and follow through on fixes.
+
+What you’ll bring
+
+- Experience building and maintaining production Python applications, such as command-line tools, services, application programming interfaces, and data pipelines that process work asynchronously or in batches.
+
+- Experience evaluating large language model (LLM) systems, such as benchmarking agents or workflows, using a model as a judge, or measuring the quality of prompt outputs. You can separate the effect of the model from the effect of the evaluation setup.
+
+- Working knowledge of experimental design and statistics. You can use repeated runs to assess variability and confidence, recognize bias from contamination or model self-judging, and reason about what A/B tests can establish.
+
+- Hands-on experience with LLM-powered systems, such as model provider interfaces, routing layers, agent frameworks, tool use, or prompt management. You can explain trade-offs between recent models and providers.
+
+- Experience running code in containers or sandboxes, reproducing flaky failures, and using metrics, logs, and traces to investigate run quality, token usage, latency, and cost.
+
+- Experience curating evaluation datasets with attention to labeling, coverage, contamination, and licensing.
+
+- Hands-on experience using AI coding agents for software development tasks such as working on GitLab issues and merge requests. You can verify changes the agents generate, even in unfamiliar codebases.
+
+- Clear written and verbal communication. You can explain technical proposals and evaluation results and document decisions for a remote team that works asynchronously.
+
+- Familiarity with Ruby on Rails, Kubernetes, Google Cloud, Amazon Web Services, GraphQL, gRPC, Harbor, or SWE-bench-style evaluations is a plus.
+
+About the team
+
+GitLab builds an AI-powered platform for software development, security, and operations. Our mission is to enable everyone to contribute to and co-create the software that powers our world.
+
+AI Platform provides the infrastructure and model services that GitLab's AI features run on, so feature teams don't have to build those foundations themselves. The Evaluations team owns CEF and the datasets, benchmark pipelines, and methods built on it. We work asynchronously across Europe, the Middle East, and Africa; the Americas; and Asia-Pacific.
+
+ 
+Remote-GlobalThe base salary range for this role’s listed level is currently for residents of the United States only. This range is intended to reflect the role's base salary rate in locations throughout the US. Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location. The base salary range does not include any bonuses, equity, or benefits. See more information on our benefits and equity. Sales roles are also eligible for incentive pay targeted at up to 100% of the offered base salary.
+United States Salary Range$115,200—$194,400 USDHow GitLab Supports Full-Time Employees
+
+- Benefits to support your health, finances, and well-being
+
+- Flexible Paid Time Off 
+
+- Team Member Resource Groups
+
+- Equity Compensation & Employee Stock Purchase Plan
+
+- Growth and Development Fund
+
+- Parental Leave 
+
+Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.
+
+Country Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.  
+
+Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us.
+
+GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also GitLab’s EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know during the recruiting process."
 a278d67f81322274,"Sr. Associate, Data Platform Engineer",North America Fintech Labs Ltd,"Toronto, ON, Canada",0,"CAD 110,000 - 130,000 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=d440acadc019ce8c,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d16a052b-b750-4be4-8cc8-0cc2a05eb27a&ccId=19000101_000001&jobId=576825&source=IN&lang=en_CA,57,"Free scorer: your resume shows 2 of 7 listed skills (Python, AWS).","[""SQL"", ""Snowflake"", ""Airflow"", ""CI/CD"", ""Security""]",new,2026-12-17T18:15:08+00:00,2026-12-17T18:15:23+00:00,"[""Python"", ""AWS""]",,senior,in-d440acadc019ce8c,indeed,"**Position Summary**
 --------------------
 
@@ -66,6 +753,8 @@ As a Data Engineer, you will help drive the direction of our Enterprise Data War
 * Significant experience with AWS & AWS Managed Services (e.g Redshift, Aurora, Airflow, Flink)
 * Familiarity with data visualization tools (e.g. Tableau)
 * Experience with managing data lakes with open-source file formats (e.g. Iceberg)
+
+*Location:* *This position is open to candidates based anywhere in Ontario, BC or Alberta, and will be primarily remote*
 
 *The base salary range for this position is $125,000 CAD - $170,000 CAD per year, in addition to a comprehensive range of health, financial and other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience.*
 
@@ -29473,6 +30162,12 @@ As a Data Engineer, you will help drive the direction of our Enterprise Data War
 * Significant experience with AWS & AWS Managed Services (e.g Redshift, Aurora, Airflow, Flink)
 * Familiarity with data visualization tools (e.g. Tableau)
 * Experience with managing data lakes with open-source file formats (e.g. Iceberg)
+
+*📍
+
+Location:
+This position is open to candidates based anywhere in Ontario, BC or Alberta, and will be primarily remote
+📍*
 
 *The base salary range for this position is $125,000 CAD - $170,000 CAD per year, in addition to a comprehensive range of health, financial and other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience.*
 
