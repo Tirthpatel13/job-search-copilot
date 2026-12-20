@@ -1,4 +1,146 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+25000e7a1478d07a,Sr Data Engineer,MPA Recruitment,"Greater Toronto Area, Canada",0,"CAD 110,000 - 120,000 /yearly",2026-12-20,"[""linkedin""]",https://www.linkedin.com/jobs/view/4504504755,,53,"Free scorer: your resume shows 3 of 14 listed skills (Python, AWS, Docker).","[""Java"", ""Scala"", ""SQL"", ""Databricks"", ""Kafka"", ""ETL"", ""ELT"", ""Azure"", ""GCP"", ""Kubernetes"", ""Agile""]",new,2026-12-20T17:39:51+00:00,2026-12-20T17:40:22+00:00,"[""Python"", ""AWS"", ""Docker""]",,senior,li-4504504755,linkedin,"As a Senior Data Engineer, you will be responsible or designing and developing data processing and data persistence software components for solutions which handle data at scale. Working in agile teams, Senior Data Engineers provide strong development leadership and take responsibility for significant technical components of data systems. You will work within a multi-skilled agile team to design and develop large-scale data processing software to meet user needs in demanding production environments.
+
+Your responsibilities will include working to develop data processing software primarily for deployment in Big Data technologies. The role encompasses the full software lifecycle including design, code, test and defect resolution. Working with Architects and Lead Engineers to ensure the software supports non-functional needs. Collaborating with colleagues to resolve implementation challenges and ensure code quality and maintainability remains high. Leads by example in code quality. Working with operations teams to ensure operational readiness. Advising customers and managers on the estimated effort and technical implications of user stories and user journeys. Coaching and mentoring team members.
+
+It is a fast-paced environment, so it is important for you to make sound, reasoned decisions. You will do this whilst learning about new technologies and approaches, with talented colleagues that will help you to develop and grow. You will support your colleagues and more junior colleagues, providing direction support as you solve challenging problems together.
+
+**MINIMUM (ESSENTIAL) REQUIREMENTS**
+:
+
+• Strong software development experience in one of Java, Scala, or Python
+
+• Software development experience with data-processing platforms from vendors such as AWS, Azure, GCP, Databricks.
+
+• Experience of developing substantial components for large-scale data processing solutions and deploying into a production environment
+
+• Proficient in SQL and SQL extensions for analytical queries
+
+• Solid understanding of ETL/ELT data processing pipelines and design patterns
+
+• Aware of key features and pitfalls of distributed data processing frameworks, data stores and data serialisation formats
+
+• Able to write quality, testable code and has experience of automated testing
+
+• Experience with Continuous Integration and Continuous Deployment techniques
+
+**DESIRABLE:**
+
+• Experience of data pipeline development
+
+• Experience of Docker and Kubernetes
+
+• Experience of performance tuning
+
+• Experience of data visualisation and complex data transformations
+
+• Experience with steaming and event-processing architectures including technologies such as Kafka and change-data-capture (CDC) products
+
+• Expertise in continuous improvement and sharing input on data best practice"
+e1403cb2aea23ab1,Data Engineer,Quantzig,"Toronto, Ontario, Canada",0,,2026-12-18,"[""linkedin""]",https://www.linkedin.com/jobs/view/4502967490,,53,"Free scorer: your resume shows 2 of 10 listed skills (Python, AWS).","[""SQL"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""GCP""]",new,2026-12-20T17:39:51+00:00,2026-12-20T17:40:22+00:00,"[""Python"", ""AWS""]",,mid,li-4502967490,linkedin,"**Data Engineer**
+
+**Experience:**
+6+ Years
+
+**Location:**
+Toronto, Ontario, Canada
+
+**Full Time**
+
+**Role Overview**
+
+We are looking for an experienced
+**Data Engineer with strong Databricks expertise**
+who can understand business requirements and deliver end-to-end data engineering solutions.
+
+**Key Responsibilities**
+
+* Understand business requirements and translate them into technical solutions.
+* Design, develop, and maintain ETL/ELT data pipelines using Databricks.
+* Build data transformations using Python, PySpark, and SQL.
+* Work with Apache Spark, Delta Lake, and Lakehouse architecture.
+* Implement data quality checks, validation, and automated testing.
+* Optimize pipeline performance and ensure data reliability.
+* Collaborate with business, product, and application teams.
+* Manage documentation, knowledge transfer, and stakeholder handover.
+
+**Required Skills**
+
+* 6–8 years of experience in Data Engineering.
+* Hands-on experience with Databricks.
+* Strong Python, PySpark, and SQL skills.
+* Experience with Apache Spark, Delta Lake, and ETL/ELT.
+* Knowledge of cloud platforms (Azure/AWS/GCP).
+* Experience in data modelling, testing, and pipeline orchestration.
+* Strong business understanding and stakeholder communication skills.
+
+**Preferred Skills**
+
+* Full-stack or product-oriented experience.
+* Understanding of UI/UX and application development.
+* Experience integrating data pipelines with APIs and applications.
+
+**Overall Expectation**
+
+A hands-on Databricks Data Engineer capable of understanding business needs, building and testing end-to-end data pipelines, delivering reliable solutions, and managing stakeholder handover independently."
+c4868afb4d0bc39a,AWS Senior Data Engineer,Apptoza Inc.,"Toronto, Ontario, Canada",0,,2026-12-17,"[""linkedin""]",https://www.linkedin.com/jobs/view/4502027813,,67,"Free scorer: your resume shows 4 of 9 listed skills (Python, AWS, S3, GitHub Actions).","[""Spark"", ""PySpark"", ""Airflow"", ""Terraform"", ""CI/CD""]",new,2026-12-20T17:39:51+00:00,2026-12-20T17:40:22+00:00,"[""Python"", ""AWS"", ""S3"", ""GitHub Actions""]",,senior,li-4502027813,linkedin,"**Role : AWS Senior Data Engineer**
+
+**Location : Toronto, ON**
+
+We are seeking a
+**Senior Data Engineer**
+
+**Key Skills & Requirements:**
+
+* Strong AWS experience: EMR, Glue, Athena, and S3.
+* Hands-on expertise in Python, PySpark, Spark, Hudi, and Iceberg.
+* Workflow orchestration using Apache Airflow / MWAA.
+* Data ingestion, transformation, modeling, data quality, and pipeline management.
+* DevOps experience with Terraform, GitHub Actions, and CI/CD.
+* Financial services experience, preferably in investment management or Middle Office environments."
+69ee166e2e8f0ab0,"Software Engineer, Backend",WorkWhile,"Greater Toronto Area, Canada",0,"CAD 170,000 - 240,000 /yearly",2026-12-17,"[""linkedin""]",https://www.linkedin.com/jobs/view/4503759805,,74,Free scorer: your resume shows 1 of 1 listed skills (Python).,[],new,2026-12-20T17:39:06+00:00,2026-12-20T17:40:22+00:00,"[""Python""]",,mid,li-4503759805,linkedin,"**About WorkWhile**
+
+WorkWhile is on a mission to help workers earn a better living and live better lives. More than 80 million Americans work hourly jobs, often with unpredictable schedules that pay close to minimum wage and offer limited benefits, leading to financial instability.
+
+WorkWhile is revolutionizing frontline work by creating a more flexible and efficient labor market. Powered by AI, the WorkWhile platform helps businesses quickly access high-quality talent. Workers benefit from same-day pay, free telehealth services, upskilling, and the ability to choose shifts that match their skills and schedules.
+
+We have the audacious goal to align incentives and solve inefficiencies in the labor market, disrupting the $650 billion staffing and recruiting market. Backed by Khosla Ventures and recognized by the Inc. 5000 for 10x growth, WorkWhile is reshaping the future of work.
+
+**What you'll do**
+
+* Collaborate closely with our leadership team and cross-functional partners to build thoughtful, impactful features that serve both workers and businesses
+* Take the lead on key initiatives, guiding projects from design through implementation, delivery and ongoing improvement
+* Help shape our technical systems, internal tools, and team culture as we continue to grow
+* Balance pragmatism with care - aiming for scalable, maintainable solutions that meet real user needs
+* Support and mentor teammates, helping foster a collaborative and inclusive engineering culture
+
+**What we're looking for**
+
+* Deep experience in backend development (Python), with an understanding of how backend systems support product and user-facing experiences
+* A thoughtful approach to technical leadership, including experience leading projects or product areas
+* Strong communication skills, with the ability to collaborate effectively across disciplines
+* Interest in contributing to a supportive, mission-driven team where autonomy and trust are valued
+* Experience mentoring others or helping grow a team is a plus
+
+**Engineering @ WorkWhile**
+
+* We’re a small and mighty team with senior engineers from Rippling, Stripe, DoorDash, Faire among others
+* We value user-centricity, competence, speed, and having fun
+* We embrace independence and take ownership of our projects, yet are also great team players
+* We deal in outcomes, not projects
+
+**Benefits & Perks**
+
+* Remote work culture with optional office hubs in SF, NY & Toronto
+* In-person company offsites
+* Medical, dental, & vision coverage
+* Flexible time off
+* 401(k)
+* WFH stipend to support your home office needs
+
+WorkWhile has a diverse, mission-driven, and supportive culture—we look for people who want to take ownership, are energized by ambiguity, and strive to make a lasting impact. If this resonates with you, we’d love to chat!
+
+WorkWhile is an Equal Opportunity Employer. Women, minorities, individuals with disabilities and protected veterans are encouraged to apply."
 ea670a04cf7852c0,Data & AI Engineer,Sanofi,"Toronto, ON, Canada",0,"CAD 94,700 - 136,766 /yearly",2026-12-19,"[""indeed""]",https://ca.indeed.com/viewjob?jk=8890e279fe6ec0f2,https://jobs.sanofi.com/job/-/-/2649/47860743424,53,"Free scorer: your resume shows 4 of 19 listed skills (Python, LLM, AWS, Git).","[""SQL"", ""Snowflake"", ""Databricks"", ""Kafka"", ""Airflow"", ""dbt"", ""Data Modeling"", ""Machine Learning"", ""MLOps"", ""Azure"", ""GCP"", ""CI/CD"", ""Agile"", ""Scrum"", ""Security""]",new,2026-12-19T17:30:20+00:00,2026-12-19T17:30:36+00:00,"[""Python"", ""LLM"", ""AWS"", ""Git""]",,mid,in-8890e279fe6ec0f2,indeed,"**Reference Number:** R2882779
 
 **Position Title:** Data & AI Engineer
@@ -104,15 +246,12 @@ Sanofi is an equal opportunity employer committed to culture, inclusion, and exp
 All compensation will be determined commensurate with demonstrated experience. Employees may be eligible to participate in Company employee benefit programs, and additional benefits information can be found here.
 
 Toute compensation sera déterminée en fonction de l'expérience démontrée. Les employés peuvent être admissibles à participer aux programmes d'avantages sociaux de l'entreprise. Des informations supplémentaires sur les avantages sociaux peuvent être trouvées ici."
-831408965f880125,"Data Engineer (Client, Finance & Payments Data Domain)",RBC,"Toronto, ON, Canada",0,,2026-12-19,"[""indeed""]",https://ca.indeed.com/viewjob?jk=2e4230dc88bab03f,https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195655&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195655%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D78faff53-fb44-11f1-9e68-1f1f66ca7d59%26rx_job%3DR-0000195655%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T160406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic,49,"Free scorer: your resume shows 3 of 20 listed skills (Python, Git, Linux).","[""SQL"", ""Express"", ""SQL Server"", ""MongoDB"", ""Snowflake"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""Hadoop"", ""Airflow"", ""dbt"", ""Dagster"", ""ETL"", ""Machine Learning"", ""CI/CD"", ""Security""]",new,2026-12-19T17:30:20+00:00,2026-12-19T17:30:36+00:00,"[""Python"", ""Git"", ""Linux""]",,mid,in-2e4230dc88bab03f,indeed,"**Job Description**
-
+831408965f880125,"Data Engineer (Client, Finance & Payments Data Domain)",RBC,"Toronto, ON, Canada",0,,2026-12-19,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=2e4230dc88bab03f,https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195655&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195655%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D78faff53-fb44-11f1-9e68-1f1f66ca7d59%26rx_job%3DR-0000195655%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T160406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic,49,"Free scorer: your resume shows 3 of 20 listed skills (Python, Git, Linux).","[""SQL"", ""Express"", ""SQL Server"", ""MongoDB"", ""Snowflake"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""Hadoop"", ""Airflow"", ""dbt"", ""Dagster"", ""ETL"", ""Machine Learning"", ""CI/CD"", ""Security""]",new,2026-12-19T17:30:20+00:00,2026-12-19T17:30:36+00:00,"[""Python"", ""Git"", ""Linux""]",,mid,in-2e4230dc88bab03f,indeed,"**Job Description**
 **What is the opportunity?**
-
 The COO Capital Markets Data Strategy and Execution group is seeking a Data Engineer in Toronto to build and maintain governed, reliable data pipelines and data products that support enterprise operations, reporting, and analytics. You will work closely with analysts, business stakeholders, and engineering peers to turn raw data into trusted, actionable insights in a regulated banking environment, and you will have the opportunity to apply AI-assisted development tools to accelerate delivery while maintaining strong quality and governance standards.
-
-**What will you do?**
-
   
+  
+**What will you do?**
 
 * Design and develop modifications to data environments, models, and tools to meet reporting and data output requirements, ensuring alignment with business needs and established practices.
 * Process formal requests to modify datasets or code, using efficient querying techniques and data management processes to ensure timely and accurate reporting.
@@ -124,8 +263,9 @@ The COO Capital Markets Data Strategy and Execution group is seeking a Data Engi
 * Build and strengthen relationships with key stakeholders, including team members, managers, and clients, to achieve department goals and drive innovation.
 
 **What do you need to succeed?**
-
 Must-have:
+  
+  
 
 * 3+ years of hands-on experience in data engineering or a related field.
 * Strong expertise in ETL development and data pipeline design.
@@ -136,6 +276,8 @@ Must-have:
 * Ability to explain technical concepts to both technical and non-technical stakeholders.
 
 Nice-to-have:
+  
+  
 
 * Experience with dbt, Snowflake streams and tasks, or Snowpark.
 * Experience with real-time data processing, including Kafka, pub/sub, or CDC, and Informatica Cloud (IICS).
@@ -146,9 +288,8 @@ Nice-to-have:
 * Knowledge of information security concepts. CISSP certification is a strong plus.
 
 **What’s in it for you?**
-
 We thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. We care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual.
-
+  
   
 
 * A comprehensive Total Rewards Program including bonuses and flexible benefits, competitive compensation
@@ -158,63 +299,64 @@ We thrive on the challenge to be our best, progressive thinking to keep growing,
 * Flexible work/life balance options
 
 **Job Skills**
-
 Big Data Management, Cloud Computing, Database Development, Data Mining, Data Warehousing (DW), ETL Processing, Group Problem Solving, Quality Management, Requirements Analysis
-
+  
+  
 **Additional Job Details**
-
 **Address:**
-
 ROYAL BANK PLAZA, 200 BAY ST:TORONTO
-
+  
+  
 **City:**
-
 Toronto
-
+  
+  
 **Country:**
-
 Canada
-
+  
+  
 **Work hours/week:**
-
 37.5
-
+  
+  
 **Employment Type:**
-
 Full time
-
+  
+  
 **Platform:**
-
 CAPITAL MARKETS
-
+  
+  
 **Job Type:**
-
 Regular
-
+  
+  
 **Pay Type:**
-
 Salaried
-
+  
+  
 **Posted Date:**
-
 2026-12-18
-
+  
+  
 **Application Deadline:**
-
 2027-01-09
-
-**Note****:** *Applications will be accepted until 11:59 PM on the day prior to the application deadline date above*
-
+  
+  
+**Note**
+**:**
+*Applications will be accepted until 11:59 PM on the day prior to the application deadline date above*
 **Our Employment Opportunities**
-
 At RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all.
-
-**Join our Talent Community**  
   
-Stay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you.  
   
-Expand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com.
-
+**Join our Talent Community**
+Stay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you.
+  
+  
+Expand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com</a/span>
+  
+  
 RBC is presently inviting candidates to apply for this existing vacancy. Applying to this posting allows you to express your interest in this current career opportunity at RBC. Qualified applicants may be contacted to review their resume in more detail."
 9360ea3adf2e368b,"Senior Data Engineer, Event Data",Movable Ink,"Calgary, AB, Canada",1,"CAD 145,000 - 185,000 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=71e384bfed1a3f76,https://grnh.se/uvdiym2r1us,51,"Free scorer: your resume shows 2 of 11 listed skills (Python, AWS).","[""SQL"", ""Elixir"", ""Databricks"", ""Kafka"", ""Data Modeling"", ""GCP"", ""Terraform"", ""CloudFormation"", ""System Design""]",new,2026-12-19T17:30:17+00:00,2026-12-19T17:30:36+00:00,"[""Python"", ""AWS""]",,senior,in-71e384bfed1a3f76,indeed,"Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world's most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan.
 
@@ -839,9 +981,11 @@ How You Work
 * You balance delivery speed with reliability, maintainability, traceability and appropriate controls.
 * You collaborate effectively across Investment Management, Quantitative Research, AI Deployment, Data Engineering, Technology and external data providers.
 
-**Salary Details:**
+**Compensation:**
 
-$92,500 - $107,500 CAD
+The anticipated compensation range for this role is $92,500 - $107,500 CAD annually, which represents base salary and, where applicable, variable compensation components (e.g., annual bonus, commissions, etc.). Actual compensation will be determined based on many factors such as role location, candidate experience / qualifications, market conditions, and internal equity.
+
+AGF aims to offer a comprehensive and competitive total rewards package designed to support the success and well-being of our employees, which may include a combination of base salary, variable compensation, benefits, and retirement savings plans.
 
 No unsolicited agency referrals please.
 
@@ -1150,21 +1294,26 @@ One of the best things about working at Movable Ink is our amazing company cultu
 Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you're excited about the role but don't meet all of the above mentioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger.
 
 We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer."
-2dcb51ca8e22d1bf,"Sr. Software Engineer, Backend",Pinterest,"Toronto, ON, Canada",0,,2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=7fd674c6a00d38f2,https://grnh.se/b8d970ab1us,57,"Free scorer: your resume shows 2 of 7 listed skills (Python, Distributed Systems).","[""Java"", ""Go"", ""C++"", ""Spark"", ""CI/CD""]",new,2026-12-18T18:00:47+00:00,2026-12-18T18:01:11+00:00,"[""Python"", ""Distributed Systems""]",,senior,in-7fd674c6a00d38f2,indeed,"**About Pinterest:**
-
-Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we're on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
-
-Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other's unique experiences and embrace the flexibility to do your best work. Creating a career you love? It's Possible.
-
-At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we're looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we'll explore your foundational skills and how you collaborate with AI.
-
+2dcb51ca8e22d1bf,"Sr. Software Engineer, Backend",Pinterest,"Toronto, ON, Canada",0,,2026-12-17,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=7fd674c6a00d38f2,https://grnh.se/b8d970ab1us,57,"Free scorer: your resume shows 2 of 7 listed skills (Python, Distributed Systems).","[""Java"", ""Go"", ""C++"", ""Spark"", ""CI/CD""]",new,2026-12-18T18:00:47+00:00,2026-12-18T18:01:11+00:00,"[""Python"", ""Distributed Systems""]",,senior,in-7fd674c6a00d38f2,indeed,"**About Pinterest**
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+  
+  
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible.
+  
+  
+At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.
+  
+  
 Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here.
-
-We are looking for inquisitive, well-rounded **Senior Full-Stack and Backend engineers** to join our Monetization and Core engineering teams. Working closely with product managers, designers, and backend engineers, you'll play an important role in enabling the newest technologies and experiences. You will build robust frameworks & features. You will empower both developers and Pinners alike. You'll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that's required in order for big bets and smart risks to pay off, you'll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release.
-
+  
+  
+We are looking for inquisitive, well-rounded
+**Senior Full-Stack and Backend engineers**
+to join our Monetization and Core engineering teams. Working closely with product managers, designers, and backend engineers, you’ll play an important role in enabling the newest technologies and experiences. You will build robust frameworks & features. You will empower both developers and Pinners alike. You’ll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that’s required in order for big bets and smart risks to pay off, you’ll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release.
+  
+  
 ***We have several positions open across multiple teams, including opportunities on both the Product and Platform side of Pinterest.***
-
-**What you'll do:**
+**What You’ll Do**
 
 * Build out the backend for Pinner-facing features to power the future of inspiration on Pinterest
 * Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users
@@ -1178,7 +1327,7 @@ We are looking for inquisitive, well-rounded **Senior Full-Stack and Backend eng
 * Leverage AI to seek faster execution (i.e. draft, prototype, outline) and explore alternative options (i.e. iterate, compare approaches)
 * Leverage AI to synthesize information (summarize, distill themes) and automate repeatable tasks (documentation, reporting, QA checks)
 
-**What we're looking for:**
+**What We’re Looking For**
 
 * 5+ years of industry backend development experience, building consumer or business facing products
 * Proficiency in common backend tech stacks for RESTful API, online service, storage, caching and data processing
@@ -1192,32 +1341,26 @@ We are looking for inquisitive, well-rounded **Senior Full-Stack and Backend eng
 * Strong track record of critical evaluation and verification of AI-assisted work (e.g., testing, source-checking, data validation, peer review).
 * High integrity and ownership: you protect sensitive data, avoid over-reliance on AI, and remain accountable for final decisions and deliverables.
 * Bonus points if you have experience with any of the following (needs vary from team to team): Developer Enablement/Productivity or Internal Tooling, CI/CD, Generative AI/LLMs, Spark/Flink/Big Data technologies, Data Science/Analytics, Building Products or Internal Tools from Scratch
-* Bachelor's or Master's degree in a relevant field such as Computer Science, or equivalent experience
+* Bachelor’s or Master’s degree in a relevant field such as Computer Science, or equivalent experience
 
 This job posting is for an open vacancy. Please note that the company utilizes artificial intelligence to screen applicants for the positions.
-
-**In-Office Requirement Statement**
-
-We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
-
-This role will need to be in the office for in-person collaboration 1-2 times every 6-months and therefore can be situated anywhere in Ontario.
-
   
-
+  
+**In-Office Requirement Statement**
+We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
+  
+  
+This role will need to be in the office for in-person collaboration 1-2 times every 6-months and therefore can be situated anywhere in Ontario.
+  
+  
 **Relocation Statement:**
 
 * This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.
 
-  
-
-#LI-HYBRID
-
-#LI-DS3
-
-**Our Commitment to Inclusion:**
-
+**Our Commitment To Inclusion**
 Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.
-
+  
+  
 *By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.*"
 904bb7017d0ab199,Senior Data Engineer,Heart & Stroke,"Toronto, Ontario, Canada",0,,2026-12-15,"[""linkedin""]",https://www.linkedin.com/jobs/view/4502764980,,47,"Free scorer: your resume shows 2 of 19 listed skills (Python, Git).","[""SQL"", ""Snowflake"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Data Warehouse"", ""Tableau"", ""Power BI"", ""Machine Learning"", ""MLOps"", ""Statistics"", ""Azure"", ""CI/CD"", ""Unit Testing"", ""Security""]",new,2026-12-18T18:00:38+00:00,2026-12-18T18:01:12+00:00,"[""Python"", ""Git""]",,senior,li-4502764980,linkedin,"**Who We Are**
 At Heart & Stroke our mission is to promote health, save lives and enhance recovery. We are committed to a culture that exemplifies our core values: champion health, practice humility, embrace change, drive impact, learn and grow and be heartfelt as we work together to beat heart disease and stroke.
@@ -1681,19 +1824,23 @@ To learn more about Siemens Canada, visit our website at www.siemens.ca
 While we appreciate all applications we receive, we advise that only candidates under consideration will be contacted.
 
 Canada"
-c41bce9c4a9e3be4,"Software Engineer II, Backend",Pinterest,"Toronto, ON, Canada",1,"CAD 139,378 - 189,378 /yearly",2026-12-17,"[""indeed""]",https://ca.indeed.com/viewjob?jk=069ccdd6cd69e1a5,https://grnh.se/574b10ef1us,63,"Free scorer: your resume shows 2 of 5 listed skills (Python, Distributed Systems).","[""Java"", ""Go"", ""C++""]",new,2026-12-17T18:14:53+00:00,2026-12-17T18:15:24+00:00,"[""Python"", ""Distributed Systems""]",,mid,in-069ccdd6cd69e1a5,indeed,"**About Pinterest:**
-
-Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we're on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
-
-Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other's unique experiences and embrace the flexibility to do your best work. Creating a career you love? It's Possible.
-
-At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we're looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we'll explore your foundational skills and how you collaborate with AI.
-
+c41bce9c4a9e3be4,"Software Engineer II, Backend",Pinterest,"Toronto, ON, Canada",1,"CAD 139,378 - 189,378 /yearly",2026-12-17,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=069ccdd6cd69e1a5,https://grnh.se/574b10ef1us,63,"Free scorer: your resume shows 2 of 5 listed skills (Python, Distributed Systems).","[""Java"", ""Go"", ""C++""]",new,2026-12-17T18:14:53+00:00,2026-12-17T18:15:24+00:00,"[""Python"", ""Distributed Systems""]",,mid,in-069ccdd6cd69e1a5,indeed,"**About Pinterest**
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+  
+  
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible.
+  
+  
+At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.
+  
+  
 Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here.
-
-We are looking for inquisitive, well-rounded Backend engineers to join our Core, Monetization, and Tech Foundations engineering teams. Working closely with product managers, designers, data scientists, and backend engineers, you'll play an important role in enabling the newest technologies and experiences as we scale and evolve. You will build robust frameworks & features. You will accelerate velocity for one of the world's largest public cloud workloads. You will empower both developers and Pinners alike. You'll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that's required in order for big bets and smart risks to pay off, you'll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release.
-
-**What you'll do:**
+  
+  
+We are looking for inquisitive, well-rounded Backend engineers to join our Core, Monetization, and Tech Foundations engineering teams. Working closely with product managers, designers, data scientists, and backend engineers, you’ll play an important role in enabling the newest technologies and experiences as we scale and evolve. You will build robust frameworks & features. You will accelerate velocity for one of the world’s largest public cloud workloads. You will empower both developers and Pinners alike. You’ll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that’s required in order for big bets and smart risks to pay off, you’ll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release.
+  
+  
+**What You’ll Do**
 
 * Build out the backend for Pinner-facing features to power the future of inspiration on Pinterest
 * Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users
@@ -1707,7 +1854,7 @@ We are looking for inquisitive, well-rounded Backend engineers to join our Core,
 * Leverage AI to seek faster execution (i.e. draft, prototype, outline) and explore alternative options (i.e. iterate, compare approaches)
 * Leverage AI to synthesize information (summarize, distill themes) and automate repeatable tasks (documentation, reporting, QA checks)
 
-**What we're looking for:**
+**What We’re Looking For**
 
 * 2+ years of industry backend development experience, building consumer or business facing products
 * Proficiency in common backend tech stacks for RESTful API, online service, storage, caching and data processing
@@ -1716,28 +1863,34 @@ We are looking for inquisitive, well-rounded Backend engineers to join our Core,
 * Experience in following best practices in writing reliable and maintainable code that may be used by many other engineers
 * Ability to keep up-to-date with new technologies to understand what should be incorporated
 * Strong collaboration and communication skills
-* Demonstrated ability to use AI to improve speed and quality in your day-to-day workflow for relevant outputs.  
-  Strong track record of critical evaluation and verification of AI-assisted work (e.g., testing, source-checking, data validation, peer review).  
-  High integrity and ownership: you protect sensitive data, avoid over-reliance on AI, and remain accountable for final decisions and deliverables.
-* Bachelor's or Master's degree in a relevant field such as Computer Science, or equivalent experience
+* Demonstrated ability to use AI to improve speed and quality in your day-to-day workflow for relevant outputs. Strong track record of critical evaluation and verification of AI-assisted work (e.g., testing, source-checking, data validation, peer review). High integrity and ownership: you protect sensitive data, avoid over-reliance on AI, and remain accountable for final decisions and deliverables.
+* Bachelor’s or Master’s degree in a relevant field such as Computer Science, or equivalent experience
 
 **Relocation Statement:**
 
 * This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.
 
 **In-Office Requirement Statement**
-
 We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
-
+  
+  
 This role will need to be in the office for in-person collaboration 1-2 times every 6-months and therefore can be situated anywhere in Ontario.
-
-#LI-HYBRID  
-#LI-DG2
-
-**Our Commitment to Inclusion:**
-
+  
+  
+At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.
+  
+  
+*Information regarding the culture at Pinterest and benefits available for this position can be found here.*
+Canada based applicants only
+  
+  
+$139,378—$189,378 CAD
+  
+  
+**Our Commitment To Inclusion**
 Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.
-
+  
+  
 *By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.*"
 43bd5fae8b4ed3c2,"Senior Backend Engineer (Python), AI Platform: AI Model Services",GitLab,"Remote, Poland; Remote, United Kingdom",1,,2026-12-17,"[""greenhouse""]",https://job-boards.greenhouse.io/gitlab/jobs/8988355002,https://job-boards.greenhouse.io/gitlab/jobs/8988355002,55,"Free scorer: your resume shows 2 of 8 listed skills (Python, Pytest).","[""Ruby"", ""Rails"", ""GCP"", ""Kubernetes"", ""GitLab"", ""Security""]",new,2026-12-17T18:14:27+00:00,2026-12-17T18:15:25+00:00,"[""Python"", ""Pytest""]",,senior,8988355002,greenhouse,"GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.
 
@@ -7866,7 +8019,7 @@ Proof of credentials or equivalencies from accredited regional or federal post s
 **When applying, your cover letter and résumé must include examples that reflect the requested skills and qualifications and must be submitted online by December 4, 2026 at 11:59 PM EST. Please quote Job ID J1126-1164.** Misrepresentation of applicant information will be grounds for your exclusion from the competition or for dismissal should you subsequently be hired for the position. We wish to thank all applicants for their interest and advise that only those selected for an interview will be contacted.
 
 We are committed to providing persons with disabilities equal opportunities regarding all employment activities, including access to jobs and accommodations during employment as required, in accordance with the Ontario Human Rights Code (OHRC) and the Accessibility for Ontarians with Disabilities Act (AODA)."
-e17dd9dbed6a4fb1,Data & AI Engineer,TMX GROUP,"Toronto, ON, Canada",0,"CAD 130,000 - 140,000 /yearly",2026-11-28,"[""indeed""]",https://ca.indeed.com/viewjob?jk=d2a49657bf60e55d,https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Big-Data-Engineer_R-6740,57,"Free scorer: your resume shows 6 of 21 listed skills (Python, LLM, AWS, EC2).","[""Java"", ""Scala"", ""SQL"", ""Snowflake"", ""Kafka"", ""Spark"", ""Airflow"", ""ETL"", ""Data Modeling"", ""Statistics"", ""Terraform"", ""Ansible"", ""CloudFormation"", ""Agile"", ""Security""]",new,2026-11-28T20:48:34+00:00,2026-11-28T20:48:50+00:00,"[""Python"", ""LLM"", ""AWS"", ""EC2"", ""S3"", ""Git""]",,mid,in-d2a49657bf60e55d,indeed,"**Venture outside the ordinary - TMX Careers**
+e17dd9dbed6a4fb1,Data & AI Engineer,TMX GROUP,"Toronto, ON, Canada",0,"CAD 130,000 - 140,000 /yearly",2026-11-28,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=d2a49657bf60e55d,https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Big-Data-Engineer_R-6740,57,"Free scorer: your resume shows 6 of 21 listed skills (Python, LLM, AWS, EC2).","[""Java"", ""Scala"", ""SQL"", ""Snowflake"", ""Kafka"", ""Spark"", ""Airflow"", ""ETL"", ""Data Modeling"", ""Statistics"", ""Terraform"", ""Ansible"", ""CloudFormation"", ""Agile"", ""Security""]",new,2026-11-28T20:48:34+00:00,2026-11-28T20:48:50+00:00,"[""Python"", ""LLM"", ""AWS"", ""EC2"", ""S3"", ""Git""]",,mid,in-d2a49657bf60e55d,indeed,"**Venture outside the ordinary - TMX Careers**
 
 The TMX group of companies includes leading global exchanges such as the Toronto Stock Exchange, Montreal Exchange, and numerous innovative organizations enhancing capital markets. United as a global team, we’re connecting cross-functionally, traversing industries and geographies, moving opportunity into action, advancing global economic growth, and propelling progress. Through a rich exchange of ideas, meaningful collaboration, and a nimble operating model, we're powering some of the nation's most critical systems, fueling capital formation and innovation, bringing increased opportunity to business visionaries, product ingenuity to consumers, and career exploration to our team.
 
@@ -28041,6 +28194,7 @@ The ideal candidate will have strong hands-on experience in data engineering, da
 * You will enjoy workspace flexibility and all the excitement that comes from working at the official Bank of the Toronto Raptors.
 * Tangerine employees participate in Scotiabank’s pension & benefits programs (available to permanent employees)
 
+**#Data/AI2027**
 Location(s): Canada : Ontario : Toronto
   
   
