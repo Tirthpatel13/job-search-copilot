@@ -1,4 +1,189 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+893b52818db3769f,Cloud Data Engineer,Scotiabank,"Toronto, ON, Canada",0,,2026-12-21,"[""indeed""]",https://ca.indeed.com/viewjob?jk=2634c8289d9550d3,https://jobs.scotiabank.com/job/Toronto-Cloud-Data-Engineer-ON-M5H-1A1/609168217/,53,"Free scorer: your resume shows 2 of 9 listed skills (Python, REST).","[""SQL"", ""BigQuery"", ""Databricks"", ""Airflow"", ""Power BI"", ""GCP"", ""Terraform""]",new,2026-12-21T21:32:37+00:00,2026-12-21T21:32:52+00:00,"[""Python"", ""REST""]",,mid,in-2634c8289d9550d3,indeed,"Requisition ID: 282642
+  
+  
+Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture.
+
+  
+
+We’re looking for a Cloud Data Engineer to join our team in Global Wealth Engineering, where we are leading the development of an asset management data hub. You will play a critical role in building enterprise-grade data pipelines that enable a golden source of truth, while powering downstream applications. This role blends software engineering, data engineering, and elements of data science to bring clean, reliable, and accessible data into our ecosystem
+
+  
+
+**Is this role right for you? In this role you will:**
+
+  
+
+* Design, develop, and maintain scalable data ingestion and transformation pipelines to integrate various asset management data domains leveraging Databricks or Google Cloud Platform (GCP).
+* Establish a trusted single source of truth, ensuring data quality, consistency, governance, and accessibility across business functions.
+* Implement Bronze, Silver, and Gold data architecture, supporting raw data ingestion, standardization, transformation, and curated datasets for business consumption.
+* Develop Power BI dashboards and reporting solutions to support business insights, operational reporting, and analytics..
+
+  
+
+**Do you have the skills that will enable you to succeed in this role? We’d love to work with you if you have:**
+
+  
+
+* Bachelor’s Degree, with a Technology, Computer Science, or Software Engineering background.
+* Experience designing and building enterprise-grade data ingestion pipelines, including handling data from various sources such as REST APIs, FTP, and file-based inputs
+* Strong proficiency in Python for data processing, scripting, and orchestration tasks
+* Familiarity with workflow orchestration tools like Apache Airflow (or equivalents) for scheduling and managing data pipelines
+* Solid understanding of data transformation techniques, including cleaning, validation, and standardization across heterogeneous formats
+* Experience creating and managing datasets and tables optimized for query performance and storage efficiency, ideally in cloud-native warehouses like BigQuery
+* Proficiency in SQL for querying, analysis, and validation of data pipelines
+* Hands-on experience with cloud storage and compute platforms, preferably Databricks or Google Cloud Platform (GCP)
+* Working knowledge of Infrastructure as Code (IaC) tools such as Terraform for provisioning and maintaining cloud resources
+* Ability to proactively identify and resolve data quality issues, schema inconsistencies, and pipeline failures through analysis and debugging
+* Solid understanding of Asset Management data domains including investor accounts, client onboarding, subscriptions, redemptions, transfers, holdings, transactions, and distributions.
+* Solid understanding of Asset Management and Transfer Agency data domains, including investor accounts, client onboarding, subscriptions, redemptions, transfers, holdings, transactions, and distributions.
+* Strong Power BI development skills, including semantic data modelling, DAX, and dashboard creation.
+
+  
+
+**What's in it for you?**
+
+  
+
+* Diversity, Equity, Inclusion & Allyship - We strive to create an inclusive culture where every employee is empowered to reach their fullest potential, respected for who they are, and are embraced through bias-free practices and inclusive values across Scotiabank. We embrace diversity and provide opportunities for all employee to learn, grow & participate through our various Employee Resource Groups (ERGs) that span across diverse gender identities, ethnicity, race, age, ability & veterans.
+* Accessibility and Workplace Accommodations - We value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. Scotiabank continues to locate, remove and prevent barriers so that we can build a diverse and inclusive environment while meeting accessibility requirements.
+* Upskilling through online courses, cross-functional development opportunities, and tuition assistance.
+* Competitive Rewards program including bonus, flexible vacation, personal, sick days and benefits will start on day one.
+* Dynamic Ecosystem - Free tea & coffee, universal washrooms, and lots of space for team collaboration.
+* Community Engagement - We offer opportunities for community engagement & belonging with our various programs such as hackathons.
+
+  
+
+Location(s): Canada : Ontario : Toronto
+  
+  
+Scotiabank is a leading bank in the Americas. Guided by our purpose: ""for every future"", we help our customers, their families and their communities achieve success through a broad range of advice, products and services, including personal and commercial banking, wealth management and private banking, corporate and investment banking, and capital markets.
+  
+  
+At Scotiabank, we value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. If you require accommodation (including, but not limited to, an accessible interview site, alternate format documents, ASL Interpreter, or Assistive Technology) during the recruitment and selection process, please let our Recruitment team know. Candidates must apply directly online to be considered for this role. We thank all applicants for their interest in a career at Scotiabank; however, only those candidates who are selected for an interview will be contacted."
+f01e23c04c56b5c6,IoT data engineer,Lumetras,"Toronto, ON, Canada",0,"CAD 55,000 - 98,000 /yearly",2026-12-20,"[""indeed""]",https://ca.indeed.com/viewjob?jk=a1258ecf91b97b5e,,69,"Free scorer: your resume shows 3 of 6 listed skills (Python, Docker, Linux).","[""Ansible"", ""Grafana"", ""Networking""]",new,2026-12-21T21:32:37+00:00,2026-12-21T21:32:53+00:00,"[""Python"", ""Docker"", ""Linux""]",,mid,in-a1258ecf91b97b5e,indeed,"Responsibilities
+
+* Set up and run ChirpStack as the LoRaWAN network server: register gateways and devices, and write payload decoders for each sensor type.
+* Build the data pipeline from ChirpStack over MQTT into a time-series database (InfluxDB or TimescaleDB), with retention policies suited to years of readings.
+* Design and maintain Grafana dashboards for the operations room wall screens, including sensor maps, trend charts, alarm panels and sensor health.
+* Build alert logic: fixed thresholds, rate-of-rise rules, and checks that stop a single faulty sensor from triggering a false alarm.
+* Make sure warnings reach people outside the building, for example through a local GSM modem for SMS, sirens or radio dispatch.
+* Administer the on-premises Dell PowerEdge servers: Linux, Docker, virtualization, RAID, iDRAC and UPS integration.
+* Configure high availability across two servers so the system keeps running if one fails.
+* Design the isolated internal network: VLANs for sensors, servers and displays, firewalls, and no public internet exposure, with a tightly controlled VPN used only for remote administration from Canada.
+* Work remotely with the field engineers on site on gateway placement and on the private backhaul (point-to-point microwave or fiber) from gateways to the building.
+* Run backups, including encrypted copies kept at a second site, and test restores on a schedule.
+* Monitor sensor uptime, battery levels and signal quality, and flag problems to the field team.
+* Document the whole system and manage configuration as code (Ansible or similar) so another engineer could take over.
+
+Required qualifications
+
+* Bachelor’s degree in computer engineering, electronics and communications engineering, computer science or a related field, or equivalent experience.
+* 3 or more years building or operating IoT or sensor data systems in production.
+* Hands-on LoRaWAN experience with commercial multi-channel gateways and a network server, preferably ChirpStack. Familiarity with the AS923 frequency plan.
+* Strong working knowledge of MQTT and at least one time-series database (InfluxDB or TimescaleDB).
+* Experience building Grafana dashboards and alert rules on live data.
+* Linux system administration (Ubuntu or Debian) and Docker.
+* Experience running self-hosted, on-premises systems, including managing them remotely. Cloud-only IoT experience is not sufficient for this role.
+* Networking fundamentals: VLANs, firewalls, routing and VPNs such as WireGuard.
+* Scripting in Python, or comfort building flows in Node-RED.
+* Experience with RAID, backups and restore procedures.
+* Clear written documentation habits, and the ability to guide on-site staff through hardware tasks remotely.
+* Legally eligible to work in Canada.
+* Able to travel to Southeast Asia for site visits of several weeks.
+* Willing to be on call during typhoon season and severe weather events, which often means overnight work in Eastern Time.
+
+Preferred qualifications
+
+* Experience with environmental, hydrometeorological or agricultural sensors, such as rain gauges and river level sensors.
+* Past work on a control room, NOC or monitoring center display.
+* Experience with Proxmox or VMware clustering and Dell PowerEdge hardware.
+* Familiarity with point-to-point wireless links (Ubiquiti, Cambium or MikroTik).
+* Experience with SMS gateways or GSM modems for alerting.
+* Knowledge of Ansible or another configuration management tool.
+* Past involvement in disaster risk reduction projects with government agencies or local governments.
+* Experience working with teams in Southeast Asia.
+
+Work arrangement
+
+* Based in Canada (Toronto area), working remotely with the team in Southeast Asia.
+* Travel to the project site in Southeast Asia for the initial setup, for major expansions, and when a hardware failure cannot be handled by on-site staff.
+* Some working hours must overlap with Southeast Asian time zones, and on-call duty during typhoon season and active weather warnings often falls overnight in Eastern Time.
+
+Pay: $55,000.00-$98,000.00 per year
+
+Benefits:
+
+* Flexible schedule
+
+Work Location: In person"
+323cd7ee53f7435f,"Senior Data Engineer, AI",Lazer,Canada,1,,2026-12-21,"[""indeed""]",https://ca.indeed.com/viewjob?jk=962dd93ffa8ce04b,https://jobs.ashbyhq.com/lazer/0a6de453-49ae-4ed7-a004-8f70efd3cecb?utm_source=6b9ekNL8G2,50,"Free scorer: your resume shows 3 of 19 listed skills (Python, Pandas, PostgreSQL).","[""SQL"", ""MySQL"", ""Snowflake"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Spark"", ""PySpark"", ""Airflow"", ""dbt"", ""Dagster"", ""Data Modeling"", ""Power BI"", ""Looker"", ""Azure"", ""Terraform""]",new,2026-12-21T21:32:34+00:00,2026-12-21T21:32:53+00:00,"[""Python"", ""Pandas"", ""PostgreSQL""]",,senior,in-962dd93ffa8ce04b,indeed,"**Lazer** is a world-class digital product studio composed of 180+ senior engineers and designers with backgrounds from companies like **Apple, Google, Coinbase, and more.** With our product experience, we have designed, engineered, and grown products **from $0 to $200M in revenue.**
+
+Clients seek out our help because we have the talent to deeply understand their needs and provide industry, technical, or product insights that are uniquely valuable to their efforts. Our clients range from early-stage startups and venture studios to recognizable retail brands and exciting enterprises. Some of our notable clients include Google, Shopify, Coinbase, Alchemy, Hinge, OVO, Polymarket, and more.
+
+We are a remote-first organization headquartered in Toronto, Ontario, with employees worldwide. We believe in providing the best experience possible for all Lazerites by fostering a strong community through regular events, company vacations, competitive compensation, unlimited PTO, and more!
+
+Join Lazer and help us solve problems and build the next generation of products!
+
+**Who You Are**
+===============
+
+* **Seniority:** 5+ years building production data pipelines and warehouses, owning ingestion through to the tables people actually query.
+* **Modern Warehouse Depth:** Deep, hands-on expertise in at least one of Snowflake, Microsoft Fabric (OneLake, Lakehouse, Data Factory), Databricks, or BigQuery, with the ability to get productive on another quickly. Our current client work runs on both Snowflake and Fabric.
+* **SQL and Python:** Expert SQL and strong Python (PySpark, pandas). You write transformation code that is tested, versioned, and readable by the next engineer.
+* **Data Modeling:** You design layered models (bronze/silver/gold, dimensional, dbt-style) that turn data from five different systems into clean tables and views that answer real questions, like ""what happened to this batch across its whole lifecycle?""
+* **Messy Source Integration:** You've ingested from APIs, SaaS connectors, operational Postgres or MySQL databases, file drops, device or IoT exports, and semi-structured JSON. You know how to handle incremental loads, corrected records, deletes, mismatched IDs, and a staging environment that doesn't match prod. Your pipelines are safe to rerun and backfill without duplicating rows, and you catch schema drift before it breaks anything downstream.
+* **Sensitive Data:** You've handled PII or PHI in production: de-identification, least-privilege access (scoped service principals, read-only roles), environment separation, retention and audit history, data residency, and guardrails enforced in CI rather than written down as conventions. You're familiar with HIPAA, PIPEDA, or GDPR. You know when a data request needs a lawyer before it needs a pipeline.
+* **AI-Native Engineer:** AI coding agents (Claude Code, Cursor, Copilot or similar) are a core part of how you work, not an experiment. You can point to pipelines or models you shipped faster because of them, and you know where they need a human in the loop (schema changes, prod backfills, anything touching sensitive data). You also curate the context your agents see, so they stay useful and never touch data they shouldn't.
+* **Independent and Client-Facing:** You verify what vendors and clients tell you against the live data (an empty table is a question, not a detail), and you come back from unclear sources with a precise list of what exists, what's missing, and exactly what you need from whom. Consulting or freelance experience is a strong plus.
+
+**What You'll Do**
+==================
+
+* **Own the data layer end to end:** ingest, model, test, and serve data for AI products and analytics across client engagements.
+* **Build pipelines** with the right tool for the client: Fivetran or Airbyte, Fabric or Azure Data Factory pipelines, Spark notebooks, Airflow or Dagster, dbt.
+* **Feed AI systems:** build the views, APIs, and retrieval-ready datasets that agents, RAG pipelines, and AI features read from, including vector stores like pgvector.
+* **Run data like software:** staging and prod environments, versioned releases, CI for data, data quality checks, monitoring that catches a broken feed before the client does, and a close eye on compute and credit costs.
+* **Protect what matters:** design de-identification, access controls, and data boundaries, including what is and isn't allowed to reach third-party model providers.
+* **Lead discovery:** profile client data early, measure coverage and join rates, and tell stakeholders plainly what the data can and can't support.
+* **Ship faster with AI:** use agentic tools to write transforms, generate tests and docs, and debug pipelines, with guardrails in place.
+
+**Nice to Have**
+================
+
+* Healthcare data (HL7, FHIR, LOINC, ICD-10/SNOMED mapping, patient matching across systems), wearables, or medical device data
+* Databricks or Delta Lake, streaming (Kafka, Event Hubs, Kinesis)
+* Infrastructure as code for data platforms (Terraform, Bicep)
+* BI and semantic layers (Power BI, Looker, dbt semantic layer)
+* Certifications: SnowPro, Microsoft DP-600/DP-700, Databricks, or Claude Certified Architect (a plus, not mandatory)
+
+**AI in our hiring process**  
+We use AI to help us review and shortlist applications based on job-related criteria. A human hiring manager always makes the call on who moves forward. As a company that builds with AI every day, we're all for candidates using it too — just be upfront about how it helped.  
+  
+**Why Work With Us**
+
+* **Accelerate Your Growth:** Work across multiple industries and cutting-edge projects with a team that ships fast.
+* **Maximum Impact:** Shape the future of the tech industry by helping ambitious projects reach their potential.
+* **True Ownership:** Everyone ships code and has real autonomy with minimal meetings.
+* **Continuous Learning:** Be part of a team of senior engineers and designers who love learning and knowledge sharing.
+
+**Why This Might Not Be For You**
+---------------------------------
+
+* **You Resist Modern Tools:** We leverage AI and cutting-edge technology to build rapidly and focus our energy on solving the most complex, high-impact challenges for our clients.
+* **You Crave High Structure:** We thrive in an autonomous, fast-moving environment, which means you need to be comfortable with some ambiguity.
+* **You Prefer Conventional Careers:** Our consulting approach involves varied projects and direct client interaction — it's not for everyone.
+* **You Like Staying in One Lane:** Our projects require adapting to different tech stacks and modern tooling quickly.
+
+**Benefits & Perks**
+--------------------
+
+* **Work From Anywhere:** Choose your workspace — all you need is strong wifi and a passion for building!
+* **Work / Life Balance:** We believe in our team’s ability to have it all; a great career, and time to unplug and live…you know...life.
+* **Employee Care:** We provide full benefits (healthcare, dental, vision) for our employees (401k for our US employees)
+* **Unlimited PTO:** Everyone needs a break. Take at least 15 days off a year, and more if you need—just be cool about it and keep the team in mind.
+* **Regular Team Retreat:** Join us for a week of team bonding at amazing destinations. Recent trips include the Dominican Republic, Cancun, and Hawaii — plus ones welcome."
+d9452040832d9547,"Python ( Unix ) Developer - Toronto, Canada",Inadev,"Toronto, Ontario, Canada",0,,2026-12-21,"[""linkedin""]",https://www.linkedin.com/jobs/view/4501417677,,73,"Free scorer: your resume shows 1 of 1 listed skills (Python); there's no job description, so this is a rough guess.",[],new,2026-12-21T21:31:50+00:00,2026-12-21T21:32:53+00:00,"[""Python""]",,mid,li-4501417677,linkedin,
 25000e7a1478d07a,Sr Data Engineer,MPA Recruitment,"Greater Toronto Area, Canada",0,"CAD 110,000 - 120,000 /yearly",2026-12-20,"[""linkedin""]",https://www.linkedin.com/jobs/view/4504504755,,53,"Free scorer: your resume shows 3 of 14 listed skills (Python, AWS, Docker).","[""Java"", ""Scala"", ""SQL"", ""Databricks"", ""Kafka"", ""ETL"", ""ELT"", ""Azure"", ""GCP"", ""Kubernetes"", ""Agile""]",new,2026-12-20T17:39:51+00:00,2026-12-20T17:40:22+00:00,"[""Python"", ""AWS"", ""Docker""]",,senior,li-4504504755,linkedin,"As a Senior Data Engineer, you will be responsible or designing and developing data processing and data persistence software components for solutions which handle data at scale. Working in agile teams, Senior Data Engineers provide strong development leadership and take responsibility for significant technical components of data systems. You will work within a multi-skilled agile team to design and develop large-scale data processing software to meet user needs in demanding production environments.
 
 Your responsibilities will include working to develop data processing software primarily for deployment in Big Data technologies. The role encompasses the full software lifecycle including design, code, test and defect resolution. Working with Architects and Lead Engineers to ensure the software supports non-functional needs. Collaborating with colleagues to resolve implementation challenges and ensure code quality and maintainability remains high. Leads by example in code quality. Working with operations teams to ensure operational readiness. Advising customers and managers on the estimated effort and technical implications of user stories and user journeys. Coaching and mentoring team members.
