@@ -1,5 +1,563 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
-893b52818db3769f,Cloud Data Engineer,Scotiabank,"Toronto, ON, Canada",0,,2026-12-21,"[""indeed""]",https://ca.indeed.com/viewjob?jk=2634c8289d9550d3,https://jobs.scotiabank.com/job/Toronto-Cloud-Data-Engineer-ON-M5H-1A1/609168217/,53,"Free scorer: your resume shows 2 of 9 listed skills (Python, REST).","[""SQL"", ""BigQuery"", ""Databricks"", ""Airflow"", ""Power BI"", ""GCP"", ""Terraform""]",new,2026-12-21T21:32:37+00:00,2026-12-21T21:32:52+00:00,"[""Python"", ""REST""]",,mid,in-2634c8289d9550d3,indeed,"Requisition ID: 282642
+a95c8bf08d817282,Senior Data Engineer,Momentum Financial Services Group,"Toronto, Canada",0,"CAD 111,400 - 120,750 /yearly",2026-12-21,"[""glassdoor""]",https://www.glassdoor.ca/job-listing/j?jl=1010359965528,,64,"Free scorer: your resume shows 3 of 7 listed skills (Python, AWS, Git).","[""SQL"", ""Snowflake"", ""dbt"", ""CI/CD""]",new,2026-12-22T19:52:31+00:00,2026-12-22T19:52:31+00:00,"[""Python"", ""AWS"", ""Git""]",,senior,gd-1010359965528,glassdoor,"**Who We Are**
+
+At Momentum Financial Services Group, we help people move forward by reimagining how money works for those who need it most. With more than 40 years of experience, we're the team behind Money Mart—Canada's largest non-bank branch network—and a leader in financial solutions for underserved communities. From short-term loans to money transfers and prepaid cards, we power the products, technology, and operations that connect over a million customers a year to the money they need, when they need it. At MFSG, we come together across teams and departments to create something bigger than ourselves: solutions that remove barriers and give people access to money they might not get anywhere else. Whether you're solving problems, building systems, or shaping strategy, your work fuels real support for real people.
+
+**We've Got You Covered**
+
+**Compensation Philosophy:** Our strategy is designed to attract and retain top talent by offering competitive, fair, and performance-driven rewards. We benchmark against the market, recognize strong performance and continuously evolve to meet the needs of our people and our business.
+
+**Discretionary Annual Bonus:** Enjoy the opportunity for a discretionary bonus based on individual performance and company success.
+
+**Comprehensive Benefits:** Our benefits include health and dental plans with 100% of the premiums covered. We also offer an Employee Assistance Program to support your mental well-being and provide resources for personal challenges.
+
+**Retirement Plans:** Plan for your future with our robust retirement savings options, ensuring you're set for the long haul.
+
+**Hybrid Work Environment:** Experience the best of both worlds with our hybrid work model, allowing you to balance remote work with in-office.
+
+**Perks and Rewards:** Enjoy reimbursement for tuition assistance and professional development, discounts through Perkopolis and participate in our rewards and recognition programs to celebrate your contributions.  
+  
+**What You'll Do**
+
+**The Job: Senior Data Engineer**
+
+**The Opportunity**At Momentum Financial Services Group (MFSG), we're looking for a hands-on **Senior Data Engineer** to help build and strengthen the data solutions powering our business.In this role, you'll play a key part in delivering enterprise data migration, integration, and engineering initiatives, leveraging **Snowflake, AWS, and modern data engineering tools** to create reliable pipelines and trusted datasets.You'll initially support critical business transformation programs, including Collections and LoanPro, while contributing to broader initiatives such as a single view of customer, enterprise data models, and AI-enabled analytics.This is an opportunity to work across business and technology teams, solve complex data challenges, and make a meaningful impact on how data supports business decisions.
+
+**What You'll Do****Data Engineering & Integration**
+
+* Design, develop, and maintain scalable batch and change data capture (CDC) pipelines into Snowflake.
+* Build and optimize data transformations across ingestion, curated, Gold, and reporting layers.
+* Leverage AWS services and modern integration tools to deliver reliable, high-performing data solutions.
+* Implement data quality checks, monitoring, reconciliation, and error-handling processes.
+
+**Data Migration & Transformation**
+
+* Lead hands-on data migration activities, including source analysis, data mapping, transformation, validation, and reconciliation.
+* Partner with business stakeholders, application teams, and vendors to translate requirements into effective data solutions.
+* Support migration testing, defect resolution, and production cutover activities.
+* Deliver against project milestones while proactively identifying risks and dependencies.
+
+**Enterprise Data Enablement**
+
+* Develop reusable data pipelines and datasets supporting enterprise-wide initiatives.
+* Contribute to single view of customer capabilities, canonical data models, and trusted data assets.
+* Support semantic layers and data solutions that enable advanced analytics and AI.
+
+**Collaboration & Engineering Excellence**
+
+* Own technical deliverables from design and development through deployment and operational handover.
+* Collaborate with Data Architecture, Analytics, and cross-functional technology teams.
+* Apply best practices in version control, CI/CD, testing, documentation, and production support.
+* Troubleshoot complex data challenges and continuously improve engineering practices.
+
+**What You'll Bring****Required Qualifications**
+
+* Strong hands-on experience building and supporting **production data pipelines using Snowflake**.
+* Advanced **SQL expertise**, including complex transformations, troubleshooting, and performance optimization.
+* Demonstrated experience delivering end-to-end **data migration projects**, including mapping, validation, and reconciliation.
+* Experience developing **batch and CDC/incremental data pipelines**.
+* Practical experience with **AWS cloud services** supporting data integration, processing, storage, or orchestration.
+* Experience with **dbt, Snowflake Openflow, Apache NiFi**, or comparable data transformation and integration tools.
+* Strong understanding of data warehousing, curated datasets, and reporting layers.
+* Experience with Git/version control, CI/CD, automated testing, monitoring, and production support.
+* Strong problem-solving, stakeholder collaboration, and communication skills.
+
+**Nice to Have**
+
+* Python experience for data processing, automation, or integration.
+* Experience working with financial services data, particularly lending, collections, or customer information.
+* Exposure to single view of customer initiatives and canonical data models.
+* Familiarity with semantic layers and Snowflake capabilities supporting AI-enabled analytics.
+
+**Why Join Momentum Financial Services Group?**At MFSG, you'll have the opportunity to:
+
+* Contribute to high-impact technology and business transformation initiatives.
+* Work with modern cloud data technologies, including Snowflake and AWS.
+* Help shape enterprise data capabilities supporting analytics, automation, and AI.
+* Collaborate with experienced technology professionals and business leaders.
+* Build solutions that have a tangible impact across the organization.
+
+**Interested in Making an Impact?**If you're a hands-on Data Engineer who enjoys solving complex data challenges, building scalable solutions, and working on meaningful transformation initiatives, **we'd love to hear from you!**
+
+#LI-SA1
+
+#SJ
+
+About MFSG – Our Commitment to Responsible Innovation
+
+At MFSG, we are committed to building innovative solutions grounded in ethical, transparent, and responsible use of data and technology. Aligned with the principles outlined in Canada's Artificial Intelligence and Data Act (AIDA), we take a proactive approach to ensuring that any AI or data-driven systems we use are safe, fair, and accountable. We may use AI to screen, assess or select applicants.
+
+This posting is for a current position within our organization, offering the opportunity to contribute to meaningful, responsible innovation that supports our employees, clients, and communities.
+
+We prioritize strong data governance, clear communication around how systems work, and safeguards that reduce risks and protect individuals. Our focus is on developing tools and processes that promote equity, reliability, and trust, supported by ongoing monitoring and continuous improvement.
+
+Joining MFSG means contributing to a future-focused organization that values both innovation and integrity, where your work helps shape solutions that responsibly support our employees, clients, and communities."
+5e85656f9ea1b705,"Data Engineer, Private Markets","Connor, Clark & Lunn Financial Group","Toronto, ON, Canada",0,"CAD 120,000 - 140,000 /yearly",2026-12-22,"[""indeed"", ""glassdoor""]",https://ca.indeed.com/viewjob?jk=4c7b658401b3aab8,https://grnh.se/ikaq02209us,52,Free scorer: your resume shows 1 of 5 listed skills (Python).,"[""SQL"", ""Spark"", ""Power BI"", ""Security""]",new,2026-12-22T19:52:14+00:00,2026-12-22T19:52:31+00:00,"[""Python""]",,mid,in-4c7b658401b3aab8,indeed,"Interested in joining one of Canada's top performing asset managers? We are looking for a **Data Engineer**for an existing vacancy on our**Private Markets**team**.**
+
+Join CC&L Financial Group's Private Markets Information Systems team, which delivers technology solutions supporting private markets affiliates and related financial and investment-accounting functions. As an Analytics Engineer, you will contribute to the design, development and ongoing improvement of data and analytical solutions that enable business teams to make better use of their data. Working at the intersection of business and technology, you'll help translate business needs into reusable data products, analytical models, reports and dashboards. You'll apply SQL, Python and modern data management practices to develop reliable, scalable solutions while working closely with business users and experienced technology colleagues. Our offices operate on a hybrid model with three days per week in-office to support team collaboration.
+
+Our offices currently operate on a hybrid model with a combination of in-office and remote working days throughout the week.
+
+  
+
+**What You Will Do**
+
+* Analytics solutioning and business enablement
+  + Partner with business users and data owners to understand their information, reporting and analytical needs.
+  + Contribute to the design and development of data and analytical solutions that enable business teams to perform effective analysis and make informed decisions.
+  + Develop reusable datasets, analytical and semantic models, reports and dashboards, including Power BI solutions.
+  Work with business stakeholders to understand and implement business-defined metrics, calculations and analytical requirements.
+* Data product development and modelling
+  + Develop and maintain SQL- and Python-based transformations that implement business rules, calculations, aggregations and data mappings.
+  + Leverage governed enterprise data products and contribute to the design, development and ongoing maintenance of new domain data products and pipelines.
+  Work within the firm's modern data environment, including Microsoft Fabric and lakehouse/medallion architecture, in collaboration with Enterprise Data Solutions team.
+* Quality and continuous improvement
+* + Reconcile outputs to source data, investigate discrepancies and implement appropriate data quality checks and controls.
+  + Document data definitions, transformations, business rules and assumptions.
+  + Identify opportunities to improve the functionality, reliability, reusability and maintainability of existing data and analytical solutions.
+
+**What You Bring**
+
+* Approximately 1–3 years of relevant experience, including co-op placements, internships or substantial hands-on projects; strong entry-level candidates are welcome.
+* Practical experience with SQL, Python or other programming languages and an interest in developing robust, maintainable data solutions.
+* Practical proficiency with general-purpose AI tools (e.g., ChatGPT, Claude, Microsoft Copilot) is a core requirement. Candidates are expected to understand their capabilities and limitations and routinely integrate approved AI tools into their day-to-day work to improve productivity, problem-solving and the quality of deliverables, while exercising sound judgement and adhering to information security standards.
+* Familiarity with data modelling, data transformation and the development of reports, dashboards or analytical solutions using Power BI or comparable technologies.
+* Strong analytical and technical problem-solving skills, attention to data accuracy and an ability to understand complex business rules.
+* Curiosity about business processes and how data and technology can be used to improve business capabilities.
+* Ability to collaborate with business and technical colleagues, ask meaningful questions and translate business needs into practical technical solutions.
+* Exposure to Microsoft Fabric, Spark, dimensional modelling, medallion architecture, data products or version control. Knowledge of finance, accounting, investment management or other data-intensive business processes.
+
+  
+
+The expected base salary range for this position is **$120,000–$140,000.** The midpoint represents our general market target for a fully qualified and experienced individual performing the role. Actual starting salary may fall below or above the midpoint depending on the candidate's relevant experience, skills and qualifications, as well as internal equity considerations. Further questions may be directed to the HR team during the interview process.
+
+#LI-HYBRID #LI-SM2
+
+**What We Offer**
+  
+At Connor, Clark & Lunn Financial Group, we're ""invested in our greatest asset, you"". Our shared goals reflect what matters most to our people:
+
+* Your community: we foster belonging through collaboration, inclusion and flexibility. Enjoy social events, volunteering and a strong commitment to corporate social responsibility. Our flexible work practices are designed to support work-life balance and provide employees with flexibility in where and how they work
+* Your growth: we prioritize your development with meaningful work, continuous learning budgets, paid study days and support for professional designations.
+* Recognizing you: your contributions are rewarded with competitive total compensation, retirement savings support, wellness credits, enhanced parental leave, and comprehensive health benefits.
+
+  
+
+For a closer look at how you can build your career with us, we invite you to explore cclgroup.com.  
+  
+We are committed to providing an inclusive, accessible recruitment and selection process. We welcome and encourage applications from people with disabilities. Accommodations are available on request for candidates taking part in all aspects of the recruitment and selection process. Please contact talentacquisition@cclgroup.com if you require accommodation.  
+  
+AI may be used to support certain stages of our screening & recruitment process. These tools support, but do not replace, human judgment and decision-making."
+3534862b31f3e69a,Senior Data/ML Engineer,Guidepoint,"Toronto, ON, Canada",0,"CAD 140,000 - 190,000 /yearly",2026-12-22,"[""indeed"", ""glassdoor""]",https://ca.indeed.com/viewjob?jk=9e8d0720348ec61e,https://grnh.se/0newu70k2us,56,"Free scorer: your resume shows 6 of 22 listed skills (Python, LLM, Docker, GitHub Actions).","[""TypeScript"", ""PHP"", ""SQL"", ""SQL Server"", ""Databricks"", ""Kafka"", ""RabbitMQ"", ""Spark"", ""PySpark"", ""Machine Learning"", ""MLOps"", ""Azure"", ""CI/CD"", ""Datadog"", ""Serverless"", ""Security""]",new,2026-12-22T19:52:14+00:00,2026-12-22T19:52:32+00:00,"[""Python"", ""LLM"", ""Docker"", ""GitHub Actions"", ""Pytest"", ""Distributed Systems""]",,senior,in-9e8d0720348ec61e,indeed,"**Overview:**
+
+We're hiring a Senior Software Engineer to build and run the machine learning pipelines that turn Guidepoint's raw audio and client activity into production data products. You'll join the ML Pipelines team in Data Engineering and own work end to end: the Databricks workflows and asset bundles that orchestrate everything, the Spark and Delta jobs that move data through bronze, silver, and gold, the GPU inference that produces transcripts, the LLM post-processing and judging that makes them publishable, and the MLflow models and serving endpoints behind it all.
+
+Our pipelines sit on the critical path of the business. When a client call ends, the quality and speed of the transcript that comes back decides whether the content ships, and a failed run is a missed SLA, not something someone notices next sprint. This role is for someone who cares about correctness and cost as much as uptime, and who can explain why a given order came out the way it did.
+
+**What you'll do:**
+
+**Pipelines and orchestration**
+
+* Design and ship Databricks Asset Bundles: job definitions, task graphs, cluster specs, and per-target (dev, QA, prod) variables, promoted through the same bundle rather than hand-edited per environment
+* Build PySpark and Delta jobs across a bronze/silver/gold medallion layout in Unity Catalog, including schema evolution, volumes, and table maintenance
+* Write and tune Spark SQL against Lakehouse and SQL Server metadata, including fixing the upstream query when a stage starts dominating runtime
+* Own long-running, resumable pipelines: audio chunking, checkpointing, partial-failure recovery, idempotent replay, cancellation, and workflow timeouts
+* Build the batch paths that sit alongside them: feature engineering, training, batch inference, and scheduled cleanup jobs
+
+**Platform operations and reliability**
+
+* Operate Databricks on Azure across prod, QA, and dev: job clusters, GPU instance pools, custom Docker images from ACR, runtime upgrades, concurrency limits, and cost
+* Monitor jobs in Datadog and the Databricks UI; set duration health rules and webhook alerts; diagnose driver OOMs, GPU faults, stuck runs, and queue backups
+* Manage access and secrets: service principals, Key Vault-backed secret scopes, Unity Catalog grants, and least-privilege credentials for every consumer
+* Lead incident response for failed orders, latency spikes, and capacity problems, then write the RCA and ship the follow-up fixes
+* Keep smoke tests, health checks, and SLA alerting honest, so breakage is caught by a job rather than by a client
+
+**Models, inference, and AI services**
+
+* Run the inference layer behind transcription: ASR and speaker diarization across Databricks GPU clusters and scale-to-zero serverless GPU endpoints on RunPod, including cold starts, parallel warm-up, capacity, and cost
+* Ship model changes safely: run canary endpoints in shadow against production traffic, compare results, and promote on the evidence
+* Register and version models in MLflow and Unity Catalog, and deploy Pyfunc models to Databricks Model Serving with sane error contracts and lean payloads
+* Build LLM post-processing that corrects, diarizes, and formats transcripts across 25+ languages, driven by a versioned prompt registry rather than hardcoded strings
+* Route LLM traffic through the AI Gateway with provider fallback, retries, and per-environment limits, and keep the classic ML side healthy too: feature stores, tree-based models, compliance checks, and model monitoring
+
+**Evaluation and quality**
+
+* Own offline evaluation: ground-truth datasets, WER and diarization metrics, proper-noun accuracy, and agreement between automated judges and human review
+* Extend the LLM-as-judge service that scores transcripts across quality dimensions and routes orders to auto-publish or reprocess
+* Benchmark models for accuracy, latency, and cost against fixed evaluation sets, run A/B experiments on prompts and pipeline variants, and pick models on evidence
+* Instrument pipelines with MLflow tracing and experiments so any result can be traced back to the inputs, prompt, and model version that produced it
+
+**Python engineering and delivery**
+
+* Write strong, typed Python 3 with Pytest unit and integration suites that gate the build
+* Own delivery through Azure DevOps: bundle validation, tests, SonarQube, image builds, and promotion across dev, QA, and prod
+* Fix findings from security and dependency scans, and keep secrets out of code and images
+* Review code and raise the bar on design, testing, and readability across the team
+
+**Across the team**
+
+* Turn ambiguous product asks into technical designs and break them into deliverable pieces
+* Write design docs and runbooks that others can pick up without you in the room
+* Mentor engineers on Spark, Databricks, and ML engineering practices
+
+**What you have:**
+
+* **6+ years** of professional software engineering, much of it building and running data or ML systems in production
+* Bachelor's Degree in Computer Science, Engineering, Information Technology or related field
+* **Databricks and Spark, in depth** (3+ years hands-on): PySpark and Spark SQL, Delta Lake, Unity Catalog, job orchestration, cluster sizing, and performance tuning. You've owned pipelines in production, not just written notebooks.
+* **Python:** strong, idiomatic Python 3 (typing, async, packaging, Pytest) and comfort building small services around your pipelines
+* **Software fundamentals:** data structures and algorithms, API design, concurrency, retries and backoff, caching, and SQL. You test your code, profile before you optimize, and can reason about failure modes in distributed systems.
+* **MLOps in practice:** you've shipped a model to production with MLflow or an equivalent — versioning, registry, serving, monitoring — and you know what it costs to keep it healthy
+* **AI in practice:** you've shipped at least one feature built on LLMs or speech models, and you know the tradeoffs in prompting, chunking, batching, and evaluation, including what it takes to run GPU inference in production
+* **Operational ownership:** comfortable with Docker, CI/CD, declarative deployment config, and observability tooling; you've been on call, run a platform through runtime upgrades and incidents, and written the RCA afterward
+* **Communication:** clear written design docs and the ability to explain pipeline behavior to non-engineers
+
+**Nice to have:**
+
+* Databricks certification (Data Engineer Professional or Machine Learning Professional), or deep experience with Asset Bundles and Unity Catalog migrations
+* GPU workloads: CUDA-based containers, Whisper or other ASR models served through vLLM, speaker diarization, and serverless GPU providers such as RunPod
+* Audio fundamentals: ffmpeg, codecs and sample rates, voice activity detection, forced alignment, and debugging partial or blank recordings
+* Multilingual evaluation: measuring non-English ASR quality, including character error rate (CER) for Chinese, Japanese, and other languages where WER falls short
+* LLM evaluation and guardrails: judge models, scorers, human-in-the-loop review loops, hallucination detection
+* Streaming and messaging: Spark Structured Streaming, Azure Event Hubs, Kafka, or RabbitMQ
+* Feature engineering at scale, XGBoost or other tree-based models, drift and model monitoring
+* Azure (AKS, ACR, Pipelines, Key Vault, APIM) and Datadog
+* GitHub and GitHub Actions for source control and CI/CD
+* Some PHP or TypeScript, since a few of our consumers are written in them
+
+**What We Offer:**
+
+The annual base salary range for this position is **140,000-190,000 CAD**. Additionally, this position is eligible for an annual discretionary bonus based on performance.
+
+**You will also be eligible for the following benefits:**
+
+* Paid Time Off
+* Comprehensive benefits plan
+* Company RRSP Match
+* Development opportunities through the LinkedIn Learning platform
+
+**About Guidepoint:**
+
+Guidepoint powers end-to-end research workflows for the world's best research teams.
+
+Backed by a global network of more than **2 million experts and over 1,600 employees,** Guidepoint delivers real-time access to expertise, primary research, and actionable knowledge that help organizations make informed decisions. Through consultations, surveys, events, proprietary content, and AI-enabled tools, we support every stage of the decision-making process—from developing hypotheses and gathering insights to validating assumptions and building conviction for critical decisions.
+
+At Guidepoint, our success relies on the diversity of our employees, experts, and clients, which enables us to foster meaningful connections and a broad range of perspectives. We are committed to creating an inclusive and welcoming environment where individuals of all backgrounds, identities, and experiences can contribute and succeed.
+
+#LI-AP1
+
+#LI-HYBRID"
+4325a7b629a39239,Senior Data Engineer,APPLY,"Toronto, Ontario, Canada",0,,2026-12-22,"[""linkedin""]",https://www.linkedin.com/jobs/view/4496548060,,50,"Free scorer: your resume shows 3 of 19 listed skills (Python, AWS, Docker).","[""SQL"", ""Snowflake"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""PySpark"", ""dbt"", ""ETL"", ""ELT"", ""Data Modeling"", ""Azure"", ""GCP"", ""Kubernetes"", ""Terraform"", ""CloudFormation"", ""Security""]",new,2026-12-22T19:51:59+00:00,2026-12-22T19:52:32+00:00,"[""Python"", ""AWS"", ""Docker""]",,senior,li-4496548060,linkedin,"**About Apply**
+APPLY is the Agentic Customer Experience (ACx) partner for the world's most ambitious consumer and entertainment brands. We bring together deep domain expertise across Retail, CPG, Sports, and Media with AI-native delivery capability, designing and delivering agentic solutions that turn CX vision into commercial reality. We are the partner of choice for brands like Arc'teryx, NFL, Lululemon, and Kraft Heinz. For more information, visit applydigital.com .
+  
+  
+**LOCATION:**
+APPLY is hybrid/remote friendly. The preferred candidate should be based in either the Greater Toronto Area or the Greater Vancouver Area of Canada, working in hours that align to
+**ET (Eastern Timezone) or PT (Pacific Timezone).**
+**THE ROLE:**
+As a Senior Data Engineer, you'll play a critical role in designing and implementing robust data solutions for our clients. Reporting into the Technology team, you will be responsible for translating business requirements into technical specifications and developing data architecture frameworks. You will help our clients harness the power of their data through optimized pipelines, secure architectures, and effective data management strategies.
+  
+  
+**RESPONSIBILITIES:**
+Client & Project Collaboration
+  
+  
+
+* Work closely with cross-functional teams, vendors, and clients to define data requirements and technology stacks for data projects
+* Translate business requirements into comprehensive technical specifications including data streams, integrations, and transformations
+* Communicate effectively with stakeholders to understand data requirements and develop appropriate solutions
+
+Architecture & Design
+  
+  
+
+* Define and implement data architecture frameworks, standards, and principles, including modeling, metadata, and security
+* Analyze and optimize existing data architectures to improve performance and efficiency
+* Research, evaluate, and recommend new technologies to enhance our data engineering capabilities
+
+Implementation & Development
+  
+  
+
+* Develop, implement, and maintain data pipelines for optimal extraction, transformation, and loading from various sources
+* Create plans for migrating current and historical data to new solutions
+* Implement robust data security and access controls to ensure compliance with policies and regulations
+
+Documentation & Best Practices
+  
+  
+
+* Document data sources, ETL processes, data dictionaries, and metadata to facilitate discovery and understanding
+* Maintain comprehensive data lineage and data flow documentation
+* Develop and implement best practices for data management, security, and privacy
+
+**REQUIREMENTS:**
+
+* Bachelor's degree in Computer Science, Information Systems, or related field
+* Minimum 5 years of experience in data engineering or related fields
+* Strong expertise in SQL, ETL and ELT processes, and data warehousing technologies
+* Proven hands-on experience with one or more of the main cloud platforms AWS, GCP, Snowflake, Databricks, or Azure. Extensively using multiple services (Data lakes, Data warehouses, ETL services, Streaming Services etc.), within each cloud platform to build data solutions.
+* Hands-on experience building a batch using both ELT and ETL approaches
+* Proficiency in Python and/or PySpark for data processing and analysis
+* Experience with data modeling techniques and implementing data architectures
+* Strong problem-solving skills with the ability to troubleshoot complex data issues
+* Hands-on experience using data transformation tools such dbt or dataform
+
+**NICE TO HAVES:**
+
+* GCP, Snowpro certification
+* Working knowledge of Docker and Kubernetes
+* Experience with real-time data processing frameworks using one of the main message queue systems (Kinesis, Kafka, or PubSub)
+* Working knowledge in consuming or sending data to CDPs (Segment, Lytics, RudderStack, mParticle etc.)
+* Working knowledge of automation using Infrastructure as Code tools such as Terraform or Cloud Formation
+* Working knowledge of building agents and agentic workflows
+* Experience service multiple teams with data (insights, data science, marketing etc)
+* Data migration from one cloud platform to another
+
+$110,000 - $140,000 a year
+  
+  
+**LIFE AT APPLY**
+People are at the core of everything we do at APPLY. We provide you with modern tools, systems and approaches, value your time, safety, and health, and strive to build a work community where you can thrive and grow. Here are a few benefits we offer to support you:
+  
+  
+**Agentic Delivery:**
+Our people work in a modern way to deliver client outcomes. Broaden your skills on a range of engagements with international brands that have a global impact.
+  
+  
+**An inclusive and safe environment:**
+We’re truly committed to building a culture where you are celebrated and everyone feels welcome and safe.
+  
+  
+**AI & Strategic Upskilling:**
+Accelerate your professional growth with generous training budgets and mentorship, with a specific focus on Agentic AI expertise and the critical human skills required for the future of work.
+  
+  
+**Generous vacation policy:**
+Work-life balance is key to our team’s success, so we offer flexible personal time off (PTO); allowing ample time away from work to promote overall well-being.
+  
+  
+**Customizable benefits:**
+Tailor your extended health and dental plan to your needs, priorities, and preferences.
+  
+  
+**Flexible work arrangements:**
+We work in a variety of ways, from remote, to in-office, to a blend of both.
+  
+  
+APPLY is a safe, respectful, and inclusive community where differences are celebrated. We are committed to equal opportunity and fostering a workplace where everyone belongs. Learn more in our Diversity, Equity, and Inclusion (DEI) section. For recruitment accommodations, please email [email protected] .
+  
+  
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us."
+030e40d1bf3b796f,Data Engineer,Ashby,"Toronto, Ontario, Canada",0,"USD 180,000 - 240,000 /yearly",2026-12-22,"[""linkedin""]",https://www.linkedin.com/jobs/view/4504412548,,64,"Free scorer: your resume shows 6 of 14 listed skills (Python, REST, AWS, GitHub Actions).","[""SQL"", ""Snowflake"", ""dbt"", ""Prefect"", ""ETL"", ""Data Modeling"", ""Data Warehouse"", ""CI/CD""]",new,2026-12-22T19:51:59+00:00,2026-12-22T19:52:32+00:00,"[""Python"", ""REST"", ""AWS"", ""GitHub Actions"", ""Git"", ""PostgreSQL""]",,mid,li-4504412548,linkedin,"**About This Role**
+👋 Hi, I’m Kevin. I manage the Data team and our analytics products at Ashby. I’m excited to share I’ll be hiring our
+*second*
+Data Engineer to join the Data team at Ashby, and I hope you have the patience to read a job posting that may be a little unconventional.
+  
+  
+In this role you will help mature and scale Ashby's data platform, working alongside our current data engineer, our team of analysts and various business partners. Your work will include managing our Snowflake data warehouse, the associated data ingestion, and data modeling infrastructure in pursuit of making high-quality, reliable data and reporting accessible across the organization.
+  
+  
+Your work will touch on production data integration, improving how analysts test and deploy dbt models, and working with Product Engineering and Infra as our global product infrastructure evolves. You’ll have room to decide where more automation or stronger guardrails will help the team as we grow, as well as work closely with the Product team on data products offered by Ashby.
+  
+  
+**Requirements**
+
+* Expertise in data modeling and data warehousing. Ideally, deep experience and familiarity with dbt, Snowflake and AWS or similar cloud providers
+* Proficiency with data orchestration and workflow management tooling (we use Prefect, but prior experience with that tool isn’t a hard requirement)
+* Familiarity with standard data integration services (e.g. Fivetran, Polytomic)
+* Expert proficiency in SQL, strong proficiency in Python
+* Experience with custom ETL and “reverse ETL” development using, e.g. REST APIs and webhooks
+* Experience modeling and working with product analytics events
+* Strong analytical thinking and familiarity with data visualization (i.e. visual communication of results) - relates to autonomy of role, but a data engineer at Ashby will do light forms of analysis and dashboard building as it pertains to our monitoring data/infra stack
+* Excellent written and verbal communication. Ashby has a writing-centric culture, but you will also be responsible for direct collaboration with various teammates
+* Interest in working directly with business partners, e.g. product or go-to-market teammates, to identify and plan related data efforts
+
+You could be a great fit if
+  
+  
+
+* You have working experience in B2B SaaS, specifically in scaling a lean data team through company growth
+* You have deep AWS experience and are familiar with infrastructure as code
+* You have working experience in complex global data infra contexts, i.e. familiar with multi-site and data residency considerations
+* You have enjoyed owning significant pieces of a data platform on a small team, without a dedicated platform group behind you
+* You're product-minded and analytically curious, eager to explore business and product data
+* You have an intuition for solving problems pragmatically and an eye for leverage
+* You enjoy collaboration and find reward in enabling other teammates to succeed
+* You have strong, experience-backed opinions about data products and data culture in a company setting
+
+**Put Another Way, You Shouldn’t Apply If**
+
+* You do not enjoy working directly with analysts or other business stakeholders. This will mean working closely and in earnest with teammates across the company as various data-related needs come up.
+* You want to design systems but not build them. This is a hands-on role, and you will build and maintain what you design.
+* You are mainly looking to build reporting models and dashboards. Our analysts own a majority of that work, and this role’s responsibilities extend beyond pure analytics engineering responsibilities.
+* You are looking for consumer-scale data infrastructure projects. We have a huge and interesting set of data to work with (check out our Talent Trends reports!), but we are a B2B SaaS company. Relative to B2C services, we might best be considered small but mighty :)
+* You are seeking an in-person work experience. Although there are hot spots of Ashby employees around the world, Ashby is a remote workplace. Rest assured, we do meet up in person for various events throughout the year!
+
+Data Culture at Ashby
+  
+  
+At Ashby, we draw a clear distinction between when to look to data for ""the answer"" and when to use data to aid principled thinking for decision making. In general, a primary consideration is whether or not data is needed to help clarify points of uncertainty. When data is considered necessary, a secondary consideration is to what depth data will be required. Data questions lend themselves to ongoing ""what about..."" or ""what if..."" explorations, which can be important in some situations but are not always necessary.
+  
+  
+With these dynamics in mind, we do not foster an environment where every decision we make should be backed by data, but we do foster an environment where teammates ask whether or not data will fit the task at hand well. This, in turn, allows us to operate a lean team focused on projects where data provides true leverage to our overall business and product goals.
+  
+  
+As a related point, Ashby’s data culture at large is open and transparent. We make trusted data and reporting widely available across Ashby, with appropriate controls for sensitive information. We strive to ensure that all people can find the data they need, understand the related definitions and context, and trust that the results are reliable. As a data engineer, you’ll help make that possible by building reliable systems, driving standards, and giving analysts teammates alike the tools to publish work that others can use with confidence.
+  
+  
+Our Data Practices are Different
+  
+  
+Through my work, I end up speaking with many data team members, from analysts, to data engineers to data managers. When I describe how data at Ashby operates, it is often met with surprise and admiration, which I say with complete humility. We never started with “data democratization” and “self serve” as a priority - our approach was, in a sense, nuanced in what specific aspects of democratization initiatives and self serve we did
+*not*
+like: a mess of content, ambiguous results, duplicative results, incorrect results, time wasted by team members attempting to understand unfamiliar tools, endless data requests and delays. These are familiar themes to anyone in the data world, and often part of the product pitch for many data products out there that attempt to resolve these challenges.
+  
+  
+At Ashby, we took a risk on attempting to completely lock down self service, standardize the data request process, and to operate with strictly officialized data layers and content only. This will sound extreme, but it is true: nobody in the organization can create dashboards in our BI layer (Omni) outside the data team. It has been that way since Ashby’s data team was founded. All data development operates by request, and self-serve is enabled through operationalized dashboard and data content. This works for various reasons, all important, but one of them is that our culture is such that we do not ask for data miscellany on
+*every*
+topic.
+  
+  
+The result here is that our data modeling is relatively clean and minimal, our BI layer is mostly immaculate by relative standards, we have a lot of dashboards but not that many, and 100% of content is officialized, reliable, and maintained as needed. We have zero “I don’t understand this tool” questions, and zero “oh you forgot to add the required filter to your custom ad hoc exploration that means your results are completely invalid” situations.
+  
+  
+This
+*is*
+evolving with AI, and we want to pursue appropriate degrees of reliable, standardized AI-based self-service over time, so that is likely to come. However, in keeping with the above
+*scene*
+, we are not rushing to give AI access to everyone and every team across all data. We firmly believe we can go slow to go fast, and that is in keeping with Ashby’s long term vision and ongoing success to date.
+  
+  
+Ashby's Data Stack
+  
+  
+As it will undoubtedly be a point of interest, a quick summary of our data stack is provided here. Our production database is
+**Postgres**
+, which we integrate into a
+**Snowflake**
+data warehouse via
+**Polytomic**
+. Most other business systems are integrated via
+**Fivetran**
+. We use
+**Prefect**
+for orchestration and
+**dbt**
+for data modeling. Frontend event tracking is done via
+**Rudderstack**
+. Data visualization and reporting varies, but the broader company is primarily served standardized analytics via
+**Omni**
+- data team members do notebook work in
+**Hex**
+. For version control we use
+**Git/Github**
+(and Github Actions for CI/CD).
+  
+  
+Interview Process
+  
+  
+**Role**
+Our interview process is thorough, but we aim to be respectful of the total candidate time invested. We aim to ensure each person that joins the team is the right fit for Ashby and will provide ample information for you to determine if Ashby is the right fit for you. The expected process for this role is as follows:
+  
+  
+
+* Recruiter Screen - 30 min
+* Hiring Manager Screen - 30 min
+* Data Engineering Take Home
+* Final Round - about ~2.5 hours (can do multi-day)
+
++ Take Home Review & Analyst Partnership - 45min
++ Infra Partnership - 45min
++ Business Partnership - 30min
++ Meet a Founder - 30min
+
+**Note:**
+please do not reach out to the broader Ashby team requesting more information or time to connect. We will diligently review all applications in detail after the public posting period is over.
+  
+  
+**Benefits**
+
+* Competitive salary and equity.
+* 10-year exercise window for stock options. You shouldn’t feel pressure to purchase stock options if you leave Ashby - do it when you feel financially comfortable.
+* Unlimited PTO, and we will encourage you to take it.
+* A minimum of 12 weeks of fully paid parental leave, covered by Ashby. For folks outside the US, it may be longer to be in line with regional requirements.
+* Generous equipment, software, and office furniture budget. Get what you need to be happy and productive!
+* $100/month education budget with more expensive items (like conferences) covered with manager approval.
+* If you’re in the US, we offer top-tier health insurance for you and your dependents, with 100% of premiums covered by Ashby. In other countries, we provide high-quality supplemental health insurance for you and your dependents, also fully covered by us.
+
+Ashby’s success hinges on hiring great people and creating an environment where we can be happy, feel challenged, and do our best work. We’re being deliberate about building that environment from the ground up. I hope that excites you enough to apply.
+  
+  
+If you've made it this far and are excited about Ashby, please apply and follow us on LinkedIn to stay up to date!
+  
+  
+*Ashby provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, disability, genetics, sexual orientation, gender identity, or gender expression. We are committed to a diverse and inclusive workforce and welcome people from all backgrounds, experiences, perspectives, and abilities.*
+*Ashby is committed to a fair and transparent hiring process. We confirm that this advertisement is for an active, existing vacancy within our organization. Please be advised that we may use artificial intelligence-driven tools to assist our recruitment team in screening, assessing, and selecting candidates for this position.*
+Compensation Range: $180K - $240K"
+2c08d5fa9c872dcf,Data Engineer (Python-  ETL ),Tata Consultancy Services,"Toronto, Ontario, Canada",0,"CAD 90,000 - 100,000 /yearly",2026-12-22,"[""linkedin""]",https://www.linkedin.com/jobs/view/4504468335,,60,"Free scorer: your resume shows 3 of 9 listed skills (Python, Pandas, Git).","[""SQL"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""Unit Testing""]",new,2026-12-22T19:51:59+00:00,2026-12-22T19:52:33+00:00,"[""Python"", ""Pandas"", ""Git""]",,mid,li-4504468335,linkedin,"**Inclusion without Exception**
+
+Tata Consultancy Services (TCS) is an equal opportunity employer, and embraces diversity in race, nationality, ethnicity, gender, age, physical ability, neurodiversity, and sexual orientation, to create a workforce that reflects the societies we operate in. Our continued commitment to Culture and Diversity is reflected in our people stories across our workforce and implemented through equitable workplace policies and processes.
+
+Tata Consultancy Services (BSE: 532540, NSE: TCS) is the technology partner of choice for industry-leading organizations worldwide. Since its inception in 1968, TCS has upheld the highest standards of innovation, engineering excellence and customer service.
+
+It has set an aspiration to become the world's largest AI-led technology services company and is enabling its clients to transform themselves across the full AI stack, from infrastructure to intelligence.
+
+Rooted in the heritage of the Tata Group, TCS is focused on creating long term value for its clients, its investors, its employees, and the community at large. With a highly skilled workforce spread across 56 countries and 194 service delivery centers across the world, the company has been recognized as a top employer in six continents. With the ability to rapidly apply and scale new technologies, the company has built long term partnerships with its clients. Many of these relationships have endured into decades and navigated every technology cycle, from mainframes in the 1970s to artificial intelligence today.
+
+**Must-Have Skills:**
+
+• Python: Strong programming experience with Pandas, PySpark, and reusable data-processing components.
+
+• SQL: Advanced SQL, CTEs, joins, window functions, stored procedures, and query optimization.
+
+• ETL/ELT: Design, development, and maintenance of batch and near-real-time data pipelines.
+
+• ETL Tools: Informatica PowerCenter, IICS, IBM DataStage, Talend, or Azure Data Factory.
+
+• Data Integration: Experience integrating databases, APIs, flat files, and cloud storage.
+
+• Data Quality: Data cleansing, validation, reconciliation, and automated quality checks.
+
+• Performance Optimization: SQL tuning, pipeline optimization, error handling, and monitoring.
+
+• Database: Strong experience with relational databases and large datasets.
+
+• Development Practices: Git, SDLC, unit testing, code reviews, and production support.
+
+**Key Responsibilities**
+
+• Develop and maintain scalable ETL/ELT pipelines using Python and SQL.
+
+• Build reusable data transformation and integration components.
+
+• Optimize SQL queries and ETL processes for performance and reliability.
+
+• Implement data-quality checks, logging, monitoring, and error handling.
+
+• Troubleshoot production issues and perform root-cause analysis.
+
+• Collaborate with data architects, business analysts, and application teams.
+
+• Maintain data mappings, technical documentation, and operational procedures.
+
+**Top 3 Required Skills**
+
+1. Python: Strong hands-on programming, Pandas/PySpark, and data transformation.
+
+2. Advanced SQL: Complex queries, stored procedures, performance tuning, and large datasets.
+
+3. ETL/ELT Development: Strong experience with enterprise ETL tools such as Informatica, DataStage, Talend, or Azure Data Factory.
+
+Salary Range - CA$ 90,000 - CA$ 100,000 Per Year
+
+TCS does not use artificial intelligence tools for candidate screening or evaluation. This post is for a current vacancy. The hiring process includes an initial screening, followed by a technical evaluation and managerial discussion.
+
+Tata Consultancy Services Canada Inc. is committed to meeting the accessibility needs of all individuals in accordance with the Accessibility for Ontarians with Disabilities Act (AODA) and the Ontario Human Rights Code (OHRC). Should you require accommodation during the recruitment and selection process, please inform Human Resources.
+
+Thank you for your interest in TCS. Candidates that meet the qualifications for this position will be contacted within a 2-week period. We invite you to continue to apply for other opportunities that match your profile."
+893b52818db3769f,Cloud Data Engineer,Scotiabank,"Toronto, ON, Canada",0,"CAD 89,000 - 100,000 /yearly",2026-12-21,"[""indeed"", ""glassdoor""]",https://ca.indeed.com/viewjob?jk=2634c8289d9550d3,https://jobs.scotiabank.com/job/Toronto-Cloud-Data-Engineer-ON-M5H-1A1/609168217/,53,"Free scorer: your resume shows 2 of 9 listed skills (Python, REST).","[""SQL"", ""BigQuery"", ""Databricks"", ""Airflow"", ""Power BI"", ""GCP"", ""Terraform""]",new,2026-12-21T21:32:37+00:00,2026-12-21T21:32:52+00:00,"[""Python"", ""REST""]",,mid,in-2634c8289d9550d3,indeed,"Requisition ID: 282642
   
   
 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture.
@@ -61,7 +619,7 @@ Scotiabank is a leading bank in the Americas. Guided by our purpose: ""for every
   
   
 At Scotiabank, we value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. If you require accommodation (including, but not limited to, an accessible interview site, alternate format documents, ASL Interpreter, or Assistive Technology) during the recruitment and selection process, please let our Recruitment team know. Candidates must apply directly online to be considered for this role. We thank all applicants for their interest in a career at Scotiabank; however, only those candidates who are selected for an interview will be contacted."
-f01e23c04c56b5c6,IoT data engineer,Lumetras,"Toronto, ON, Canada",0,"CAD 55,000 - 98,000 /yearly",2026-12-20,"[""indeed""]",https://ca.indeed.com/viewjob?jk=a1258ecf91b97b5e,,69,"Free scorer: your resume shows 3 of 6 listed skills (Python, Docker, Linux).","[""Ansible"", ""Grafana"", ""Networking""]",new,2026-12-21T21:32:37+00:00,2026-12-21T21:32:53+00:00,"[""Python"", ""Docker"", ""Linux""]",,mid,in-a1258ecf91b97b5e,indeed,"Responsibilities
+f01e23c04c56b5c6,IoT data engineer,Lumetras,"Toronto, ON, Canada",0,"CAD 55,000 - 98,000 /yearly",2026-12-20,"[""indeed"", ""glassdoor""]",https://ca.indeed.com/viewjob?jk=a1258ecf91b97b5e,,69,"Free scorer: your resume shows 3 of 6 listed skills (Python, Docker, Linux).","[""Ansible"", ""Grafana"", ""Networking""]",new,2026-12-21T21:32:37+00:00,2026-12-21T21:32:53+00:00,"[""Python"", ""Docker"", ""Linux""]",,mid,in-a1258ecf91b97b5e,indeed,"Responsibilities
 
 * Set up and run ChirpStack as the LoRaWAN network server: register gateways and devices, and write payload decoders for each sensor type.
 * Build the data pipeline from ChirpStack over MQTT into a time-series database (InfluxDB or TimescaleDB), with retention policies suited to years of readings.
@@ -117,7 +675,7 @@ Benefits:
 * Flexible schedule
 
 Work Location: In person"
-323cd7ee53f7435f,"Senior Data Engineer, AI",Lazer,Canada,1,,2026-12-21,"[""indeed""]",https://ca.indeed.com/viewjob?jk=962dd93ffa8ce04b,https://jobs.ashbyhq.com/lazer/0a6de453-49ae-4ed7-a004-8f70efd3cecb?utm_source=6b9ekNL8G2,50,"Free scorer: your resume shows 3 of 19 listed skills (Python, Pandas, PostgreSQL).","[""SQL"", ""MySQL"", ""Snowflake"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Spark"", ""PySpark"", ""Airflow"", ""dbt"", ""Dagster"", ""Data Modeling"", ""Power BI"", ""Looker"", ""Azure"", ""Terraform""]",new,2026-12-21T21:32:34+00:00,2026-12-21T21:32:53+00:00,"[""Python"", ""Pandas"", ""PostgreSQL""]",,senior,in-962dd93ffa8ce04b,indeed,"**Lazer** is a world-class digital product studio composed of 180+ senior engineers and designers with backgrounds from companies like **Apple, Google, Coinbase, and more.** With our product experience, we have designed, engineered, and grown products **from $0 to $200M in revenue.**
+323cd7ee53f7435f,"Senior Data Engineer, AI",Lazer,Canada,1,,2026-12-21,"[""indeed"", ""glassdoor""]",https://ca.indeed.com/viewjob?jk=962dd93ffa8ce04b,https://jobs.ashbyhq.com/lazer/0a6de453-49ae-4ed7-a004-8f70efd3cecb?utm_source=6b9ekNL8G2,50,"Free scorer: your resume shows 3 of 19 listed skills (Python, Pandas, PostgreSQL).","[""SQL"", ""MySQL"", ""Snowflake"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Spark"", ""PySpark"", ""Airflow"", ""dbt"", ""Dagster"", ""Data Modeling"", ""Power BI"", ""Looker"", ""Azure"", ""Terraform""]",new,2026-12-21T21:32:34+00:00,2026-12-21T21:32:53+00:00,"[""Python"", ""Pandas"", ""PostgreSQL""]",,senior,in-962dd93ffa8ce04b,indeed,"**Lazer** is a world-class digital product studio composed of 180+ senior engineers and designers with backgrounds from companies like **Apple, Google, Coinbase, and more.** With our product experience, we have designed, engineered, and grown products **from $0 to $200M in revenue.**
 
 Clients seek out our help because we have the talent to deeply understand their needs and provide industry, technical, or product insights that are uniquely valuable to their efforts. Our clients range from early-stage startups and venture studios to recognizable retail brands and exciting enterprises. Some of our notable clients include Google, Shopify, Coinbase, Alchemy, Hinge, OVO, Polymarket, and more.
 
