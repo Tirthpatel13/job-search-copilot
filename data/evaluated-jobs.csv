@@ -1,4 +1,502 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+5dd93f1b1354fc4f,Data Engineer,Amaris Consulting,"Toronto, ON, Canada",0,"CAD 115,000 - 115,000 /yearly",2026-12-22,"[""indeed""]",https://ca.indeed.com/viewjob?jk=9d48a4c341c4e3e7,https://careers.amaris.com/jobs/46152,59,"Free scorer: your resume shows 3 of 9 listed skills (Python, REST, GitHub Actions).","[""OAuth"", ""Azure"", ""Terraform"", ""CI/CD"", ""Serverless"", ""Security""]",new,2026-12-23T19:32:11+00:00,2026-12-23T19:32:26+00:00,"[""Python"", ""REST"", ""GitHub Actions""]",,mid,in-9d48a4c341c4e3e7,indeed,"**Data Engineer | Azure & Salesforce | Remote**
+-----------------------------------------------
+
+**Is this you?**
+----------------
+
+You are a data engineer who combines strong Python development skills with cloud integration expertise and careful data-handling practices. You enjoy building reliable services, automating delivery, connecting enterprise platforms, and applying AI capabilities in a structured and responsible way.
+
+**Requirements**
+----------------
+
+### **Must have**
+
+* 4–6 years of relevant experience in data engineering, software development, or cloud integration.
+* Strong Python development and testing skills, with experience building maintainable production services.
+* Experience with Azure serverless or container services, Key Vault, managed identity, application monitoring, and secure cloud configurations.
+* Experience integrating enterprise platforms through REST APIs, including Jira Cloud and Salesforce with OAuth JWT authentication.
+* Experience with CI/CD and infrastructure as code using tools such as GitHub Actions or Azure DevOps, together with Bicep or Terraform.
+
+### **Nice-to-have**
+
+* Experience with enterprise AI services, structured output, prompt versioning, and evaluation sets.
+* Familiarity with Salesforce Knowledge, Salesforce Data Cloud, or Boomi.
+* Healthcare or HIPAA experience, including PHI redaction and safe logging, and hands-on use of generative AI tools for software development.
+
+If this role resonates with you and you meet most of the criteria, we encourage you to apply. At Amaris Consulting, we hire for drive, mindset, and potential as much as for credentials.
+
+**What you’ll build**
+---------------------
+
+### **Why this role**
+
+* You will build secure, reliable data and integration services connecting enterprise platforms, cloud environments, and AI-enabled capabilities.
+* You will work at the intersection of Python engineering, Azure services, Salesforce integration, DevOps, and responsible data handling.
+* You will contribute to solutions where testing, observability, security, and operational reliability are treated as core engineering responsibilities.
+
+### **What you’ll do**
+
+* Develop and test Python services supporting data integration, workflow automation, and enterprise system connectivity.
+* Build and operate cloud services using Azure Functions or container-based platforms, Key Vault, managed identity, and application monitoring.
+* Integrate Jira Cloud and Salesforce through secure REST APIs and OAuth JWT authentication.
+* Implement AI-enabled services using structured outputs, versioned prompts, evaluation sets, and controlled deployment practices.
+* Create and maintain CI/CD pipelines and infrastructure as code using GitHub Actions or Azure DevOps, Bicep, or Terraform.
+* Apply PHI redaction, safe logging, secure data handling, and production-quality engineering practices throughout the delivery lifecycle.
+
+**What we offer**
+-----------------
+
+* International mobility across 60+ countries.
+* AI training from day one: from Fundamentals to Agentic AI.
+* 75% of our leaders started at entry level, your starting point does not define your ceiling.
+* A culture of intrapreneurship: your ideas can become real initiatives.
+* WeCare Together: community impact program active in 13 countries.
+
+**Our process**
+---------------
+
+Our process typically starts with a brief virtual conversation. You’ll meet your future manager and key stakeholders across 2–3 interviews. Depending on the role, we may ask for a case study, a role play, or a technical assessment. We always put ourselves in the candidate’s shoes to ensure the best possible experience.
+
+**Expected Compensation Range:**
+  
+115K The final compensation offered will be **determined based on the candidate’s level of experience, skills, and qualifications**, in compliance with applicable pay transparency requirements.
+
+**Canadian Experience Requirement:**
+  
+No Canadian work experience is required for this position. Candidates are encouraged to apply regardless of previous Canadian experience.
+
+**Artificial Intelligence (AI) Disclosure:**
+  
+No Artificial Intelligence (AI) tools are used in the screening, assessment, or selection of candidates for this position. All stages of the recruitment process are conducted by human recruiters and hiring managers.
+
+**Statement Regarding Job Vacancy:**
+  
+This position is a **Job creation,** created to support ongoing project needs.
+
+**Recruitment Process & Feedback Timeline:**
+  
+Candidates will receive **feedback on their application within a maximum of 45 days** from the date of application or from their most recent interview stage.
+
+**Equal opportunity**
+---------------------
+
+*Amaris Consulting, part of Mantu, is proud to be an equal opportunity workplace. We are committed to promoting diversity within the workforce and creating an inclusive working environment. For this purpose, we welcome applications from all qualified candidates regardless of gender, sexual orientation, race, ethnicity, beliefs, age, marital status, disability, or other characteristics.*
+
+**GDPR**
+--------
+
+*By applying, you agree to the processing of your personal data for recruitment purposes, in accordance with our Privacy Policy. Your data is stored securely and never sold. mantu.com/privacy-policy*
+
+  
+
+**Who are we?**
+---------------
+
+**Amaris Consulting** is an independent technology consulting firm providing guidance and solutions to businesses. With more than 1000 clients across the globe, we have been rolling out solutions in major projects for over a decade – this is made possible by an international team of 7,600 people spread across 5 continents and more than 60 countries. Our solutions focus on four different Business Lines: Information System & Digital, Telecom, Life Sciences and Engineering. We’re focused on building and nurturing a top talent community where all our team members can achieve their full potential. Amaris is your steppingstone to cross rivers of change, meet challenges and achieve all your projects with success.
+  
+  
+At Amaris, we strive to provide our candidates with the best possible recruitment experience. We like to get to know our candidates, challenge them, and be able to give them proper feedback as quickly as possible. Here's what our recruitment process looks like:
+  
+  
+**Brief Call**: Our process typically begins with a brief virtual/phone conversation to get to know you! The objective? Learn about you, understand your motivations, and make sure we have the right job for you!
+  
+  
+**Interviews** (the average number of interviews is 3 - the number may vary depending on the level of seniority required for the position). During the interviews, you will meet people from our team: your line manager of course, but also other people related to your future role. We will talk in depth about you, your experience, and skills, but also about the position and what will be expected of you. Of course, you will also get to know Amaris: our culture, our roots, our teams, and your career opportunities!
+  
+  
+**Case study**: Depending on the position, we may ask you to take a test. This could be a role play, a technical assessment, a problem-solving scenario, etc.
+  
+  
+As you know, every person is different and so is every role in a company. That is why we have to adapt accordingly, and the process may differ slightly at times. However, please know that we always put ourselves in the candidate's shoes to ensure they have the best possible experience.
+  
+We look forward to meeting you!"
+a24e130e61a43ea5,Data Engineer,Cavallo Technologies Inc.,"Toronto, Ontario, Canada",0,,2026-12-22,"[""linkedin""]",https://www.linkedin.com/jobs/view/4504094708,,52,"Free scorer: your resume shows 2 of 11 listed skills (Python, AWS).","[""Scala"", ""SQL"", ""Databricks"", ""ETL"", ""Data Modeling"", ""Machine Learning"", ""Azure"", ""GCP"", ""Security""]",new,2026-12-23T19:31:56+00:00,2026-12-23T19:32:26+00:00,"[""Python"", ""AWS""]",,mid,li-4504094708,linkedin,"**Company Description**
+Cavallo Technologies Inc. is the #1 Databricks Certified Partner in Canada, specializing in Data + AI and Cybersecurity for clients across Canada and the United States. With offices in Toronto, Montréal, Calgary, a large presence in Vancouver, and a fully onshore Canadian team, the company maintains a strong local presence in all major Canadian cities. Cavallo designs and delivers scalable, production-ready solutions for our clients in 8+ industries such as Banking, Financial Services, Insurance, Public Sector, Shipping/Logistics, Education, Forestry, Utilities, and more.
+
+We're a Databricks-exclusive partner in our 5th year, and our team of 60+ specialists brings deep expertise in data engineering, machine learning, generative AI, data governance, cybersecurity, and cloud migration, modernizing legacy platforms and implementing large-scale data platforms, through to productionizing Agentic AI. Applicants can learn more about the company’s services and projects at cavallotechnologies.ca.
+
+**Role Description**
+As a Data Engineer at Cavallo Technologies Inc., you will design, build, and maintain scalable data pipelines and platforms that support advanced analytics, AI, and cybersecurity solutions for enterprise clients. You will work closely with fellow Data Engineers, AI Engineers, Security and Platform Engineers, to ingest, transform, and model data from multiple sources, ensuring data quality, reliability, and performance in production environments. Daily tasks include developing ETL workflows, optimizing data storage and retrieval, implementing data quality checks, and collaborating on data platform modernization projects. You will contribute to documentation, participate in code reviews, and support troubleshooting and performance tuning of data workloads. This is a full-time, on-site role based in Toronto, Montreal, Calgary, Vancouver, with other locations to be considered.
+
+**Qualifications**
+
+* Candidates should possess strong Data Engineering skills, including building and maintaining data pipelines and working with distributed data processing frameworks.
+* Candidates should possess Data Modeling and Data Warehousing skills to design efficient schemas and support scalable analytics solutions.
+* Candidates should possess Extract Transform Load (ETL) skills to develop robust, automated workflows for ingesting and transforming data from diverse sources.
+* Candidates should possess Data Analytics skills to interpret data, support reporting, and enable insight generation for business and technical stakeholders.
+* Experience with cloud data platforms (e.g., Databricks, Azure, AWS, or GCP) and modern data stack tools is highly beneficial.
+* Proficiency in programming languages commonly used in data engineering, such as Python or Scala, and SQL for querying and managing data.
+* Knowledge of data governance, security best practices, and working in regulated or compliance-focused environments is an asset.
+* Bachelor’s degree in Computer Science, Engineering, Mathematics, or a related field, or equivalent practical experience.
+* Ability to collaborate effectively in cross-functional teams, communicate clearly with technical and non-technical stakeholders, and work in an on-site environment."
+def136fe0fbf2c3c,Senior Data Engineer,LiveKit,Canada,1,"CAD 162,000 - 219,000 /yearly",2026-12-23,"[""indeed""]",https://ca.indeed.com/viewjob?jk=f9bb58d4e6d9e250,https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6?utm_source=1AE6ewNPbP,53,"Free scorer: your resume shows 3 of 14 listed skills (Python, REST, Git).","[""SQL"", ""BigQuery"", ""Kafka"", ""Airflow"", ""dbt"", ""Dagster"", ""Prefect"", ""GCP"", ""Kubernetes"", ""Terraform"", ""CI/CD""]",new,2026-12-23T19:31:56+00:00,2026-12-23T19:32:27+00:00,"[""Python"", ""REST"", ""Git""]",,senior,in-f9bb58d4e6d9e250,indeed,"**About LiveKit**
+-----------------
+
+LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year.
+
+**About You**
+-------------
+
+Most data engineering roles stop at the warehouse. Someone else runs the clusters, someone else owns the streams, and you move rows from A to B. This isn't that. We're a small data team on GCP, so you'll run services on Kubernetes, stream events through Kafka, orchestrate pipelines in Prefect, land it all in BigQuery, and make sure we hear about problems before anyone else does.
+
+And we mean it when we say AI-first. You won't just use an assistant to write your code (though you will). You'll build agents into the data platform itself, so the team can stay small and still move fast. If you'd rather own a lot of the stack than polish one corner of it, you'll like it here.
+
+You'll thrive as a Senior Data Engineer if you:
+
+* obsess with crafting code that is fast, reliable and practical for the problem
+* are known as the go-to person for tackling tough technical problems
+* build and ship fast
+* can clearly explain complex technical concepts to others
+* are a fast learner, frequently picking up new languages and tools
+
+**What You'll Do**
+------------------
+
+As a Senior Data Engineer at LiveKit, you will:
+
+* Own data ingestion, streaming, and pipelines end-to-end on GCP, from application and third-party sources through Kafka and Prefect into BigQuery
+* Build and run the services that power the data platform on Kubernetes (GKE), deployed with infrastructure as code and CI/CD in GitHub
+* Make the platform observable: monitoring, alerting, data quality checks, and clear tiers for what actually matters
+* Build agentic processes and AI-powered pipelines that take real work off the team's plate
+* Keep data secure and reliably available so analytics engineers and the rest of the business can build on top of it
+* Partner with application and infrastructure engineers on what data should exist, how it's produced, and how we get it
+
+**Who You Are**
+---------------
+
+* 6+ years in data engineering, with strong Python and SQL
+* Production experience on GCP, including BigQuery and Kubernetes (GKE)
+* You've built and operated data pipelines and services end-to-end, including some you stood up from scratch
+* Hands-on with Kafka or a similar streaming system in production, and you know when batch vs streaming is better
+* Comfortable with infrastructure as code (Terraform or similar), CI/CD, Git workflows, and change management
+* Experience implementing observability for data systems and services
+* You've built AI agents or agentic workflows that do real work, not just used AI coding assistants
+* Comfortable on a small team where priorities shift
+* Located in the US or Canada
+
+**Nice to Have**
+----------------
+
+* Experience with Prefect (or Airflow/Dagster) at scale
+* Experience with CDC/replication from application databases
+* You've worked closely with analytics engineers and know what ""ready for dbt"" means
+* Background at a developer tooling company
+
+**Our Commitment to You**
+-------------------------
+
+* An opportunity to build something truly impactful to the world
+* Contribute to open source alongside world-class engineers
+* Competitive salary and equity package
+* Health, dental, and vision benefits
+* Flexible vacation policy
+
+LiveKit is an equal opportunity employer and does not discriminate on the basis of any characteristic protected by applicable law. If you require a reasonable accommodation during the application or interview process, please contact recruiting@livekit.io.
+
+Compensation Range: $162K - $219K"
+92abb5bb2183c7f7,Senior Data Engineer Databricks - Remote - USA,FullStack,"Miami, FL, USA",1,,2026-12-23,"[""linkedin""]",https://www.linkedin.com/jobs/view/4497236761,,53,"Free scorer: your resume shows 4 of 19 listed skills (Python, LLM, AWS, Git).","[""Scala"", ""SQL"", ""Snowflake"", ""Databricks"", ""Kafka"", ""Spark"", ""PySpark"", ""dbt"", ""ETL"", ""ELT"", ""Machine Learning"", ""Azure"", ""GCP"", ""Terraform"", ""CI/CD""]",new,2026-12-23T19:31:47+00:00,2026-12-23T19:32:27+00:00,"[""Python"", ""LLM"", ""AWS"", ""Git""]",,senior,li-4497236761,linkedin,"**About FullStack**
+FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence.
+  
+  
+**We’re Most Proud Of**
+
+* Offering life-changing career opportunities to talented software professionals across the Americas.
+* Building highly-skilled software development teams for hundreds of the world’s greatest companies.
+* Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users.
+* Our 4.1-star rating on GlassDoor.
+* Our client Net Promoter Score of 68, twice the industry average.
+
+**The Position**
+We are looking for a skilled, hands-on Senior Data Engineer specializing in Databricks to join our growing Data Competency at FullStack. In this role, you will design, build, and optimize scalable data pipelines and lakehouse architectures for our clients, serving as a key technical contributor on high-impact delivery engagements. While Databricks is the core of this role, you will also work across the broader modern data stack (including Snowflake, dbt, and Cube) and build the data foundations that power our clients' AI initiatives.
+  
+  
+Working closely with client stakeholders, solution architects, and fellow engineers, you will translate complex business requirements into reliable, production-grade data solutions. You will help establish practical engineering standards on client projects, mentor mid-level and junior engineers, and occasionally contribute technical input during project scoping.
+  
+  
+**What You'll Be Doing**
+
+* Data Pipeline & Lakehouse Engineering: Design, develop, and maintain robust ETL/ELT pipelines, medallion architectures, and data models using Databricks, Apache Spark, and Delta Lake, alongside complementary tools such as dbt, Snowflake, and Cube where the client's architecture calls for them.
+* Performance & Cost Optimization: Tune Spark jobs, optimize Delta tables, and manage cluster configurations to ensure high throughput, data reliability, and cost-effective cloud execution.
+* Technical Execution & Delivery: Partner directly with client engineering teams and stakeholders to gather technical requirements, implement data workflows, and deliver high-fidelity solutions on schedule.
+* Engineering Best Practices: Implement CI/CD pipelines, automated data quality testing, version control, and governance frameworks (such as Unity Catalog), including lineage, fine-grained access control, data contracts, and sensitive-data classification, across client environments.
+* AI-Ready Data Engineering: Build pipelines that prepare structured and unstructured data for machine learning and generative AI use cases, including document parsing, chunking, embeddings, vector search indexes (e.g., Databricks Vector Search), and feature stores.
+* AI-Enabled Data Platforms: Implement semantic layers and well-documented metadata (e.g., Cube, dbt Semantic Layer, Unity Catalog) so AI agents and natural-language tools such as Databricks AI/BI Genie can query client data accurately.
+* AI Data Governance: Extend governance to AI workloads, covering lineage from source data to models, access control on training and retrieval data, PII detection and masking, and auditability of data used by LLM applications.
+* Peer Mentorship & Collaboration: Provide technical guidance, conduct code reviews, and mentor junior and mid-level data engineers within project teams.
+* Technical Scoping Support: Assist solution architects and engagement leads with effort estimation, technical feasibility assessments, and architectural recommendations during project kickoffs or expansions.
+
+**What We're Looking For**
+
+* 6+ years of experience in data engineering, building and maintaining production-scale data pipelines and cloud data platforms (experience in consulting or client-facing environments is a strong plus).
+* Deep Databricks Expertise: Strong hands-on proficiency with the Databricks Lakehouse Platform, including PySpark/Spark SQL, Delta Lake, Databricks Workflows, and Unity Catalog.
+* Cloud & Data Stack Fluency: Solid experience working with at least one major cloud provider (AWS, Azure, or GCP) and modern data warehousing/storage concepts (e.g., lakehouse vs. warehouse trade-offs and open table formats such as Delta Lake and Apache Iceberg).
+* Software Engineering Discipline: Proficiency in Python and SQL (Scala is a plus), alongside strong familiarity with Git, CI/CD workflows, Infrastructure as Code (e.g., Terraform), and automated testing.
+* Modern Data Stack Breadth: Working familiarity with tools beyond Databricks, including Snowflake, dbt for transformation and testing, and semantic layers such as Cube, with the judgment to recommend the right tool for each client's context.
+* Data Governance Foundations: Working knowledge of data governance frameworks and practices (e.g., DAMA-DMBOK), including cataloging, lineage, access control, data quality, and handling of sensitive data under regulations such as GDPR, CCPA, or HIPAA.
+* Data for AI: Hands-on experience preparing data for AI and LLM use cases, such as ingesting and chunking unstructured data, managing embeddings and vector indexes, and building governed semantic layers that AI agents and natural-language query tools can rely on.
+* Client-Facing Communication: Clear, consultative communication skills with the ability to explain technical trade-offs to both engineering peers and non-technical client stakeholders.
+
+**Nice to Have**
+
+* Databricks certifications (e.g., Databricks Certified Data Engineer Associate or Professional). Snowflake (SnowPro) or dbt certifications are also valued.
+* Snowflake migrations to Databricks and vice versa
+* Experience collaborating across distributed, cross-border engineering teams in the US and LATAM (specifically Colombia).
+* Production delivery of RAG or agentic AI solutions, including LLM evaluation, prompt and model tracking with MLflow, and model serving (e.g., Mosaic AI Model Serving or equivalent).
+* Experience with streaming data ingestion (e.g., Structured Streaming, Kafka, or Auto Loader).
+* Deep hands-on experience with dbt (models, tests, macros, and the dbt Semantic Layer) or Cube for semantic modeling.
+* Working knowledge of Scala for Spark development.
+* Experience with enterprise data catalog and governance platforms beyond Unity Catalog (e.g., Collibra, Alation, Atlan, or Microsoft Purview) and with data contracts.
+
+**Cultural Alignment**
+
+* Hands-on & Proactive: You thrive in an environment that values execution over hierarchy and take ownership of solving complex data engineering challenges from end to end.
+* Consultative Mindset: You listen closely to client needs, ask the right technical questions, and proactively suggest practical improvements to their data architecture.
+* Collaborative & Adaptable: You enjoy working autonomously in a fast-paced environment while actively sharing knowledge with your peers.
+
+**Work Authorization Requirements**
+
+* Applicants must be legally authorized to work in the United States. FullStack Labs is unable to sponsor or take over sponsorship of an employment visa for this position.
+* FullStack Labs is an equal opportunity employer. We do not discriminate on the basis of citizenship status, immigration status, or national origin, or any other protected characteristic. FullStack Labs participates in E-Verify.
+
+**What We Offer**
+
+* Competitive Salary.
+* Paid Time Off (vacation, sick leave, parental leave, holidays).
+* 100% remote work.
+* The ability to work with leading startups and Fortune 500 companies.
+* Health, dental, and vision insurance.
+* 401(k) w/ 4% match.
+* Ample opportunity for career advancement.
+* Continuing education opportunities.
+
+FullStack is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, or Veteran status.
+  
+  
+Learn more about our Applicants Privacy Notice."
+2bf5c91b3544b440,Data Engineer (Application Developer) - Digital Health Platform,University Health Network,"Toronto, Ontario, Canada",0,,2026-12-23,"[""linkedin""]",https://www.linkedin.com/jobs/view/4505974489,,55,"Free scorer: your resume shows 2 of 8 listed skills (Python, Pandas).","[""C++"", ""SQL"", ""SQL Server"", ""Oracle"", ""MongoDB"", ""Security""]",new,2026-12-23T19:30:24+00:00,2026-12-23T19:32:27+00:00,"[""Python"", ""Pandas""]",,mid,li-4505974489,linkedin,"**Company Description**
+UHN is Canada’s #1 hospital and the world’s #1 publicly funded hospital. With 10 sites and more than 44,000 TeamUHN members, UHN consists of Toronto General Hospital, Toronto Western Hospital, Princess Margaret Cancer Centre, Toronto Rehabilitation Institute, The Michener Institute of Education and West Park Healthcare Centre. As Canada's top research hospital, the scope of biomedical research and complexity of cases at UHN have made it a national and international source for discovery, education and patient care. UHN has the largest hospital-based research program in Canada, with major research in neurosciences, cardiology, transplantation, oncology, surgical innovation, infectious diseases, genomic medicine and rehabilitation medicine. UHN is a research hospital affiliated with the University of Toronto.
+  
+  
+UHN’s vision is to build A Healthier World and it’s only because of the talented and dedicated people who work here that we are continually bringing that vision closer to reality.
+  
+  
+www.uhn.ca
+  
+  
+**Job Description**
+**Union:**
+Non-Union
+  
+  
+**Number of vacancies:**
+1
+  
+  
+**New or Replacement Position:**
+Replacement
+  
+  
+**Site:**
+Toronto General Hospital
+  
+  
+**Department:**
+UHN Digital, Digital Health Platform (DHP) Team
+  
+  
+**Reports to:**
+Information Management Manager
+  
+  
+**Hours:**
+37.5 hours per week
+  
+  
+**Salary:**
+$41.96 - $52.45 per hour
+  
+  
+**Status:**
+Temporary Full-Time (approx. 12 months)
+  
+  
+**Closing Date:**
+January 14, 2026
+  
+  
+**Position Summary**
+The Digital Health Platform (DHP) at University Health Network (UHN) is a robust and scalable data platform that integrates, manages, and facilitates access to diverse healthcare data sources to support clinical research, quality improvement, and enhanced patient care. The platform brings together data from electronic medical records, laboratory systems, diagnostic imaging, and other hospital applications, enabling clinicians and researchers to leverage healthcare data to advance research and improve patient outcomes.
+  
+  
+As a Data Engineer within the DHP team, you will play a key role in extracting, analyzing, validating, and delivering complex healthcare datasets to support research initiatives and internal projects across UHN. You will be responsible for assessing data requests, identifying appropriate data sources, developing and optimizing database queries, and using Python scripting to extract, process, and prepare datasets that meet specific research requirements. Working with SQL and NoSQL databases, including MongoDB, you will support both individual data requests and longer-term research projects, while identifying and resolving data quality issues to ensure accuracy, completeness, and reliability. You will collaborate closely with researchers, technical teams, and other stakeholders to understand project requirements, deliver effective data solutions, and ensure the appropriate handling of sensitive healthcare information. The ideal candidate is an analytical, detail-oriented, and collaborative professional with strong Python programming skills, database expertise, and experience working with complex datasets.
+  
+  
+**Duties**
+
+* Analyze data requests from researchers and internal stakeholders to identify appropriate data sources and determine data extraction requirements.
+* Develop, execute, and optimize SQL queries and Python scripts to extract, transform, and prepare data from the Digital Health Platform (DHP) and other hospital databases.
+* Extract and compile complex healthcare datasets based on specific research criteria, including patient demographics, clinical information, laboratory results, and other relevant data elements.
+* Support short-term data requests and longer-term research projects by delivering accurate, complete, and appropriately formatted datasets.
+* Identify, investigate, and resolve data quality issues to ensure the accuracy, consistency, and reliability of extracted information.
+* Work with relational and NoSQL databases, including MongoDB, and support data extraction from Epic Clarity and Caboodle systems as required.
+* Collaborate with researchers, technical teams, and other stakeholders to clarify data requirements, troubleshoot technical challenges, and deliver effective data solutions.
+* Ensure all data extraction, processing, and sharing activities comply with UHN's privacy, security, and data governance requirements.
+
+**Qualifications**
+
+* Completion of an undergraduate degree program in Computer Science or recognized equivalent
+* Minimum 2 years practical and related experience
+* Proficiency in C/C++/C#, SQL, XML and/or other programming languages and technologies
+* Python/Pandas experience in data processing/cleaning an asset
+* Certification in Cogito Fundamentals, Clarity Data Model, Caboodle Data Model, Clinical Data Model certifications an asset
+* Knowledge of NoSQL MongoDB databases an asset
+* Familiarity with database technology such as Microsoft SQL Server and Oracle DB
+* Advanced knowledge of building and optimizing SQL queries
+* Experience in healthcare data analytics, including knowledge of healthcare data sources and standards, is an asset.
+* Ability to lead requirements gathering sessions, document user requirements and translate them into useful solutions
+* Ability to analyze data, problem-solve, and clearly communicate solutions to both technical and non-technical stakeholders
+* Ability to effectively work both independently and in a team-oriented environment
+* Ability to manage competing priorities, organize workload effectively, and consistently meet deadlines
+* Strong understanding of privacy and security in the handling of patient and other sensitive data when using modern technologies such as AI tools
+
+**Additional Information**
+**Why join UHN?**
+In addition to working alongside some of the most talented and inspiring healthcare professionals in the world, UHN offers a wide range of benefits, programs and perks. It is the comprehensiveness of these offerings that makes it a differentiating factor, allowing you to find value where it matters most to you, now and throughout your career at UHN.
+  
+  
+
+* Competitive offer packages
+* Government organization and a member of the Healthcare of Ontario Pension Plan (HOOPP https://hoopp.com/)
+* Close access to Transit and UHN shuttle service
+* A flexible work environment
+* Opportunities for development and promotions within a large organization
+* Additional perks (multiple corporate discounts including: travel, restaurants, parking, phone plans, auto insurance discounts, on-site gyms, etc.)
+
+Current UHN employees must have successfully completed their probationary period, have a good employee record along with satisfactory attendance in accordance with UHN's attendance management program, to be eligible for consideration.
+  
+  
+All applications must be submitted before the posting close date.
+  
+  
+UHN uses email to communicate with selected candidates. Please ensure you check your email regularly. At University Health Network (UHN), artificial intelligence technologies may be used to assist in the screening, assessment, and selection of candidates for this position.
+  
+  
+Please be advised that a Criminal Record Check may be required of the successful candidate. Should it be determined that any information provided by a candidate be misleading, inaccurate or incorrect, UHN reserves the right to discontinue with the consideration of their application.
+  
+  
+UHN is an equal opportunity employer committed to an inclusive recruitment process and workplace. Requests for accommodation can be made at any stage of the recruitment process. Applicants need to make their requirements known.
+  
+  
+We thank all applicants for their interest, however, only those selected for further consideration will be contacted."
+cf3be86ffbad4e9d,Data Engineer,Amaris Consulting  | Part of Mantu,"Toronto, Ontario, Canada",0,,2026-12-23,"[""linkedin""]",https://www.linkedin.com/jobs/view/4505480971,,60,"Free scorer: your resume shows 3 of 9 listed skills (Python, REST, GitHub Actions).","[""OAuth"", ""Azure"", ""Terraform"", ""CI/CD"", ""Serverless"", ""Security""]",new,2026-12-23T19:30:24+00:00,2026-12-23T19:32:27+00:00,"[""Python"", ""REST"", ""GitHub Actions""]",,mid,li-4505480971,linkedin,"Data Engineer | Azure & Salesforce | Remote
+  
+  
+Is this you?
+  
+  
+You are a data engineer who combines strong Python development skills with cloud integration expertise and careful data-handling practices. You enjoy building reliable services, automating delivery, connecting enterprise platforms, and applying AI capabilities in a structured and responsible way.
+  
+  
+**Requirements**
+Must have
+  
+  
+  
+
+* 4–6 years of relevant experience in data engineering, software development, or cloud integration.
+* Strong Python development and testing skills, with experience building maintainable production services.
+* Experience with Azure serverless or container services, Key Vault, managed identity, application monitoring, and secure cloud configurations.
+* Experience integrating enterprise platforms through REST APIs, including Jira Cloud and Salesforce with OAuth JWT authentication.
+* Experience with CI/CD and infrastructure as code using tools such as GitHub Actions or Azure DevOps, together with Bicep or Terraform.
+
+Nice-to-have
+  
+  
+  
+
+* Experience with enterprise AI services, structured output, prompt versioning, and evaluation sets.
+* Familiarity with Salesforce Knowledge, Salesforce Data Cloud, or Boomi.
+* Healthcare or HIPAA experience, including PHI redaction and safe logging, and hands-on use of generative AI tools for software development.
+
+If this role resonates with you and you meet most of the criteria, we encourage you to apply. At Amaris Consulting, we hire for drive, mindset, and potential as much as for credentials.
+  
+  
+What you’ll build
+  
+  
+Why this role
+  
+  
+  
+
+* You will build secure, reliable data and integration services connecting enterprise platforms, cloud environments, and AI-enabled capabilities.
+* You will work at the intersection of Python engineering, Azure services, Salesforce integration, DevOps, and responsible data handling.
+* You will contribute to solutions where testing, observability, security, and operational reliability are treated as core engineering responsibilities.
+
+What you’ll do
+  
+  
+  
+
+* Develop and test Python services supporting data integration, workflow automation, and enterprise system connectivity.
+* Build and operate cloud services using Azure Functions or container-based platforms, Key Vault, managed identity, and application monitoring.
+* Integrate Jira Cloud and Salesforce through secure REST APIs and OAuth JWT authentication.
+* Implement AI-enabled services using structured outputs, versioned prompts, evaluation sets, and controlled deployment practices.
+* Create and maintain CI/CD pipelines and infrastructure as code using GitHub Actions or Azure DevOps, Bicep, or Terraform.
+* Apply PHI redaction, safe logging, secure data handling, and production-quality engineering practices throughout the delivery lifecycle.
+
+What we offer
+  
+  
+  
+
+* International mobility across 60+ countries.
+* AI training from day one: from Fundamentals to Agentic AI.
+* 75% of our leaders started at entry level, your starting point does not define your ceiling.
+* A culture of intrapreneurship: your ideas can become real initiatives.
+* WeCare Together: community impact program active in 13 countries.
+
+Our process
+  
+  
+Our process typically starts with a brief virtual conversation. You’ll meet your future manager and key stakeholders across 2–3 interviews. Depending on the role, we may ask for a case study, a role play, or a technical assessment. We always put ourselves in the candidate’s shoes to ensure the best possible experience.
+  
+  
+**Expected Compensation Range:**
+115K The final compensation offered will be
+**determined based on the candidate’s level of experience, skills, and qualifications**
+, in compliance with applicable pay transparency requirements.
+  
+  
+**Canadian Experience Requirement:**
+No Canadian work experience is required for this position. Candidates are encouraged to apply regardless of previous Canadian experience.
+  
+  
+**Artificial Intelligence (AI) Disclosure:**
+No Artificial Intelligence (AI) tools are used in the screening, assessment, or selection of candidates for this position. All stages of the recruitment process are conducted by human recruiters and hiring managers.
+  
+  
+**Statement Regarding Job Vacancy:**
+This position is a
+**Job creation,**
+created to support ongoing project needs.
+  
+  
+**Recruitment Process & Feedback Timeline:**
+Candidates will receive
+**feedback on their application within a maximum of 45 days**
+from the date of application or from their most recent interview stage.
+  
+  
+Equal opportunity
+  
+  
+*Amaris Consulting, part of Mantu, is proud to be an equal opportunity workplace. We are committed to promoting diversity within the workforce and creating an inclusive working environment. For this purpose, we welcome applications from all qualified candidates regardless of gender, sexual orientation, race, ethnicity, beliefs, age, marital status, disability, or other characteristics.*
+GDPR
+  
+  
+*By applying, you agree to the processing of your personal data for recruitment purposes, in accordance with our Privacy Policy. Your data is stored securely and never sold. mantu.com/privacy-policy*"
 a95c8bf08d817282,Senior Data Engineer,Momentum Financial Services Group,"Toronto, Canada",0,"CAD 111,400 - 120,750 /yearly",2026-12-21,"[""glassdoor""]",https://www.glassdoor.ca/job-listing/j?jl=1010359965528,,64,"Free scorer: your resume shows 3 of 7 listed skills (Python, AWS, Git).","[""SQL"", ""Snowflake"", ""dbt"", ""CI/CD""]",new,2026-12-22T19:52:31+00:00,2026-12-22T19:52:31+00:00,"[""Python"", ""AWS"", ""Git""]",,senior,gd-1010359965528,glassdoor,"**Who We Are**
 
 At Momentum Financial Services Group, we help people move forward by reimagining how money works for those who need it most. With more than 40 years of experience, we're the team behind Money Mart—Canada's largest non-bank branch network—and a leader in financial solutions for underserved communities. From short-term loans to money transfers and prepaid cards, we power the products, technology, and operations that connect over a million customers a year to the money they need, when they need it. At MFSG, we come together across teams and departments to create something bigger than ourselves: solutions that remove barriers and give people access to money they might not get anywhere else. Whether you're solving problems, building systems, or shaping strategy, your work fuels real support for real people.
@@ -112,9 +610,10 @@ Our offices currently operate on a hybrid model with a combination of in-office 
   + Leverage governed enterprise data products and contribute to the design, development and ongoing maintenance of new domain data products and pipelines.
   Work within the firm's modern data environment, including Microsoft Fabric and lakehouse/medallion architecture, in collaboration with Enterprise Data Solutions team.
 * Quality and continuous improvement
-* + Reconcile outputs to source data, investigate discrepancies and implement appropriate data quality checks and controls.
   + Document data definitions, transformations, business rules and assumptions.
-  + Identify opportunities to improve the functionality, reliability, reusability and maintainability of existing data and analytical solutions.
+  + Identify opportunities to improve the functionality, reliability, reusability and maintainability of existing data and analytical solutions
+  + Reconcile outputs to source data, investigate discrepancies and implement appropriate data quality checks and controls.
+  
 
 **What You Bring**
 
@@ -741,7 +1240,23 @@ We use AI to help us review and shortlist applications based on job-related crit
 * **Employee Care:** We provide full benefits (healthcare, dental, vision) for our employees (401k for our US employees)
 * **Unlimited PTO:** Everyone needs a break. Take at least 15 days off a year, and more if you need—just be cool about it and keep the team in mind.
 * **Regular Team Retreat:** Join us for a week of team bonding at amazing destinations. Recent trips include the Dominican Republic, Cancun, and Hawaii — plus ones welcome."
-d9452040832d9547,"Python ( Unix ) Developer - Toronto, Canada",Inadev,"Toronto, Ontario, Canada",0,,2026-12-21,"[""linkedin""]",https://www.linkedin.com/jobs/view/4501417677,,73,"Free scorer: your resume shows 1 of 1 listed skills (Python); there's no job description, so this is a rough guess.",[],new,2026-12-21T21:31:50+00:00,2026-12-21T21:32:53+00:00,"[""Python""]",,mid,li-4501417677,linkedin,
+d9452040832d9547,"Python ( Unix ) Developer - Toronto, Canada",Inadev,"Toronto, Ontario, Canada",0,,2026-12-21,"[""linkedin""]",https://www.linkedin.com/jobs/view/4501417677,,73,"Free scorer: your resume shows 1 of 1 listed skills (Python); there's no job description, so this is a rough guess.",[],new,2026-12-21T21:31:50+00:00,2026-12-21T21:32:53+00:00,"[""Python""]",,mid,li-4501417677,linkedin,"Experience: 6+ years
+
+Location: Toronto, Canada — 3 days’ work from office (WFO)
+
+Open for C2C or Full time
+
+looking for only local canddiates
+
+Required Skills:
+
+• Strong experience in Python development • Hands-on experience with Agentic AI / Generative AI • Strong Unix/Linux background
+
+• Experience with FastAPI
+
+• Strong analytical and problem-solving skills
+
+• Experience designing and developing scalable backend applications"
 25000e7a1478d07a,Sr Data Engineer,MPA Recruitment,"Greater Toronto Area, Canada",0,"CAD 110,000 - 120,000 /yearly",2026-12-20,"[""linkedin""]",https://www.linkedin.com/jobs/view/4504504755,,53,"Free scorer: your resume shows 3 of 14 listed skills (Python, AWS, Docker).","[""Java"", ""Scala"", ""SQL"", ""Databricks"", ""Kafka"", ""ETL"", ""ELT"", ""Azure"", ""GCP"", ""Kubernetes"", ""Agile""]",new,2026-12-20T17:39:51+00:00,2026-12-20T17:40:22+00:00,"[""Python"", ""AWS"", ""Docker""]",,senior,li-4504504755,linkedin,"As a Senior Data Engineer, you will be responsible or designing and developing data processing and data persistence software components for solutions which handle data at scale. Working in agile teams, Senior Data Engineers provide strong development leadership and take responsibility for significant technical components of data systems. You will work within a multi-skilled agile team to design and develop large-scale data processing software to meet user needs in demanding production environments.
 
 Your responsibilities will include working to develop data processing software primarily for deployment in Big Data technologies. The role encompasses the full software lifecycle including design, code, test and defect resolution. Working with Architects and Lead Engineers to ensure the software supports non-functional needs. Collaborating with colleagues to resolve implementation challenges and ensure code quality and maintainability remains high. Leads by example in code quality. Working with operations teams to ensure operational readiness. Advising customers and managers on the estimated effort and technical implications of user stories and user journeys. Coaching and mentoring team members.
