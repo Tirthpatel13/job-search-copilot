@@ -1,4 +1,138 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+1549c0d889888211,Data Engineer (Google Cloud),Stacktics,"Toronto, ON, Canada",0,,2026-12-23,"[""indeed""]",https://ca.indeed.com/viewjob?jk=2b4c29b0f6234cd2,https://stacktics.freshteam.com/jobs/YN2a0YK0uxRI/data-engineer-google-cloud,49,"Free scorer: your resume shows 2 of 14 listed skills (Python, AWS).","[""SQL"", ""Spark"", ""Airflow"", ""dbt"", ""ETL"", ""Data Modeling"", ""Data Warehouse"", ""Machine Learning"", ""Azure"", ""GCP"", ""CI/CD"", ""Security""]",new,2026-12-24T19:28:47+00:00,2026-12-24T19:29:02+00:00,"[""Python"", ""AWS""]",,mid,in-2b4c29b0f6234cd2,indeed,"The **Data Engineer (Google Cloud)** will play a key role at Stacktics, where we design, create, deploy, maintain and grow industry-leading Cloud Infrastructure, Big Data Analytics and Cloud For Marketing products, solutions and services.
+
+Stacktics will rely on the Data Engineer to support the Data Systems team in both data engineering and data science-related workflows. The Data Engineer will be expected to meet and exceed Stacktics' quality standards while helping the organization rapidly expand complex Machine Learning and related applications.
+
+**Key Responsibilities**:
+
+* This position is for a Cloud Data engineer with a background in Python, DBT, SQL and data warehousing for enterprise level systems.
+* Participate in the continuous delivery pipeline to fully automate the deployment of the highly available cloud platform that supports multiple projects
+* Design, develop, and deploy Python scripts and ETL processes in ADF environment to process and analyze varying volumes of data.
+* Experience of DWH, Data Integration, Cloud, Design and Data Modelling.
+* Proficient in developing programs in Python and SQL
+* Experience with Data warehouse Dimensional data modeling.
+* Perform end to end Data Validation to maintain the accuracy of data sets
+* Knowledge of deployment of packages and code migrations to stage and prod environments via CI/CD pipelines.
+* Understand, implement, and automate security controls, governance processes, and compliance validation
+* Design, manage, and maintain tools to automate operational processes
+* Experience in working with Orchestration tools like Airflow
+* Experience in working in one of the public clouds (GCP, AWS, Azure), strong preference to GCP
+* Experience in working with Big Data technologies like Spark, Beam, etc
+
+**Company-Wide Responsibilities:**
+
+* Maintain and exceed client satisfaction with Stacktics’ deliverables, day-to-day work and overall value as a partner
+* Adapt to ever-changing client needs and expectations
+* Maintain dedication toward achieving excellence in Stacktics’ delivery against client needs, and overall success as an organization
+* Be an enthusiastic, positive and generally awesome team mate, mentor & constantly curious learner
+
+**Qualifications:**
+
+* 4+ years experience in Data Engineering
+* Understanding of digital ecosystems including online data collection, cloud systems and analytics tools (Google Stack, Facebook, AWS, Salesforce, Adobe Suite etc.) a strong asset
+* Strong technical understanding of a range of marketing concepts such as cookie-based data collection, setting and leveraging audience segments, attribution modelling, AB/N & multivariate
+* Excellent written & verbal communication skills are essential; candidate should be comfortable presenting and participating in group discussions of concepts with internal and external stakeholders
+* Candidate must exhibit an analytical, detail-oriented approach to problem solving
+* Experience with Jira / Atlassian project management tools is an asset
+
+**What else you need to know:**
+
+* Candidate must be a permanent Canadian resident
+* Flexible Remote Working Policy (within Canada)"
+6df390e40c5e49f1,Big Data Engineer,Illumin,"Remote, Canada",1,,2026-12-24,"[""indeed""]",https://ca.indeed.com/viewjob?jk=c2310a1dbffe5d4e,https://jobs.lighthousehiring.ai/illumin/c7040024-5f42-42ce-8c21-6b1d362fb678/c061df1a-9c1f-413e-8ca6-01dac0d01443?source=Indeed,51,"Free scorer: your resume shows 2 of 11 listed skills (Python, Distributed Systems).","[""Java"", ""Scala"", ""SQL"", ""Kafka"", ""Spark"", ""Hadoop"", ""Data Modeling"", ""Kubernetes"", ""CI/CD""]",new,2026-12-24T19:28:44+00:00,2026-12-24T19:29:02+00:00,"[""Python"", ""Distributed Systems""]",,mid,in-c2310a1dbffe5d4e,indeed,"Who we need
+
+We are hiring a **Big Data Engineer** in the Philippines to join our Engineering team. This is a hands-on role focused on designing, operating, and modernizing the large-scale data systems that power illumin's real-time and batch processing. The successful candidate will own and improve high-throughput distributed data pipelines across streaming, batch, storage, and analytics layers, and will work closely with our dedicated DevOps team, as well as Backend, Analytics, and Platform stakeholders, to deliver reliable, high-quality data in support of illumin's global operations.
+
+The ideal candidate has deep expertise in distributed data engineering, strong proficiency in Java or Scala, and production experience with Spark, Kafka, and the Hadoop ecosystem. They bring a practical approach to AI adoption, a commitment to platform reliability and data quality, and the drive to raise engineering standards across the team.
+
+This is a full-time, remote position, based in the Philippines with working hours aligned to the North American Eastern Time zone (Toronto / New York time).
+
+**How you will make an impact:**
+
+This position focuses on designing, operating, and modernizing large-scale data systems used for real-time and batch processing. The engineer will contribute to platform reliability, data quality, operational efficiency, and engineering enablement across the team.
+
+* Own and improve high-throughput distributed data pipelines
+* Work across streaming, batch, storage, and analytics layers
+* Support AI adoption in the team through practical engineering use cases
+* Collaborate closely with a dedicated DevOps team on deployment and operations
+* Work with peers and raise engineering standards
+
+**Key Responsibilities**
+
+* Design, build, and optimize distributed data pipelines for high-volume event processing
+* Develop and maintain batch and streaming workloads using Spark, Kafka, and related Big Data technologies
+* Support and improve analytical data infrastructure, including columnar OLAP platforms and Hadoop-based storage
+* Contribute to platform modernization, including containerized and Kubernetes-based data workloads
+* Help the team adopt AI effectively by identifying practical use cases, integrating AI and ML workflows into data pipelines, and promoting modern AI-assisted engineering practices
+* Partner with Backend, Analytics, and Platform stakeholders to improve data integrity, observability, and reconciliation
+* Work closely with a dedicated DevOps team on CI/CD, deployment patterns, resource planning, and production operations
+* Troubleshoot distributed systems issues across processing, storage, messaging, and runtime environments
+* Participate in architecture reviews, technical planning, and mentorship of other engineers
+
+**You will bring these required qualifications:**
+
+* Experience: 5+ years building and operating large-scale distributed data systems in production, including operational ownership.
+* Core language: Strong proficiency in Java or Scala.
+* Big Data stack: Hands-on production experience with Apache Spark, Apache Kafka, and the Hadoop ecosystem.
+* Streaming: Experience with modern streaming or stateful stream-processing frameworks such as Apache Flink or Spark Streaming, including reliability and stateful processing concepts.
+* Storage and analytics: Experience with distributed analytical or OLAP systems such as Apache Druid, ClickHouse, or Apache Pinot for real-time, high-cardinality analytics.
+* Containers and platform: Experience with Kubernetes-based deployments and effective collaboration with a dedicated DevOps team.
+* AI adoption: Experience supporting AI or ML use cases in engineering workflows or data pipelines, with a practical approach to team adoption.
+* SQL and modeling: Strong SQL and data-modeling capabilities for high-throughput, high-cardinality datasets
+
+**Your application is even stronger if you have some of these preferred qualifications and/or skills:**
+
+**Preferred Qualifications**
+
+* Experience in AdTech, MarTech, or programmatic advertising environments
+* Familiarity with sketching or probabilistic data techniques for large-scale analytics
+* Experience with workflow orchestration platforms
+* Experience with high-throughput NoSQL or key-value systems
+* Experience contributing to platform migration or modernization initiatives
+
+**Preferred Technical Skills**
+
+* **Languages:** Java or Scala, Python, SQL
+* **Big Data:** Apache Spark, Apache Kafka, Hadoop ecosystem
+* **Streaming:** Apache Flink or Spark Streaming
+* **Analytics:** Apache Druid, ClickHouse, or Apache Pinot
+* **Platform:** Kubernetes, CI/CD awareness, collaboration with dedicated DevOps teams
+* **AI adoption:** Practical AI tooling use cases in SDLC
+
+**Compensation**
+
+Compensation is determined based on skills, experience, and the scope and complexity of the role. We value open conversations about compensation and are happy to discuss our approach at any stage of the hiring process.
+
+**Who we are**
+
+At illumin, we are transforming the advertising landscape. Our platform offers an integrated space for journey planning, execution, and reporting. It empowers marketers to connect with their audiences in powerful ways through real-time data and easy-to-use visual tools. By seamlessly combining media planning and buying in an intuitive interface, marketers can take complete control of their campaigns, meeting customers wherever they are in the buying journey and maximizing the impact of their ad spend through personalized insights for smarter decision-making.
+
+We are at a pivotal moment, evolving into a product-led company with a team of 200 skilled professionals and new leadership guiding our path forward. By harnessing the power of data, advancing our AI capabilities, and deeply investing in our people, we are preparing for a future that will redefine what's possible in journey advertising.
+
+Our work is guided by two beliefs: that the ability to execute is paramount to success and that we are only as good as our people. As we grow and transform, we are looking for team members (illumineers) who share our bias for speed, delivery over perfection, and an entrepreneurial mindset. Joining us now is a chance to be part of our transformation.
+
+**Apply now**
+
+If you want to seize the opportunity to impact a company and influence an industry, and you have 70% of what we are looking for, apply now. We can't promise an interview, but we will consider your whole application.
+
+What you can expect from our interview process:
+
+* A virtual interview with our Talent Acquisition Partner to discuss your interest in the role, your background, and what you are looking for in your next opportunity. The conversation will be recorded.
+* A virtual interview with the Hiring Manager. This will be an opportunity to discuss illumin's business priorities, growth strategy, and the role you could play in supporting the organization. You will have the opportunity to share how your experience and approach can contribute to building and scaling our data platform while learning more about the broader business.
+* An optional final virtual interview if we feel an additional conversation would help clarify the fit. This interview could be with the same illumin team members, or with our CITO, or a mix thereof as necessary.
+
+illumin is firmly committed to diversity within its community and welcomes applications from racialized persons/persons of colour, Indigenous People of North America and the world, persons with disabilities, 2SLGBTQIA+ persons, and those who may contribute to the further diversification of ideas.
+
+We are committed to providing equitable opportunities in employment and to providing a workplace which is free from discrimination and harassment. We are equally committed to providing an inclusive and accessible workplace. If you require accommodations at any stage of the interview process, please email us at hr@illumin.com."
+12ff3204299d7286,Data Engineer - Databrick - Remote,Silver Creek Software,"Edmonton, AB, Canada",1,,2026-12-23,"[""indeed""]",https://ca.indeed.com/viewjob?jk=7db042862d2384d9,https://jobs.employmenthero.com/application_jobs/2553e911-4324-469a-998f-a177c46797c8/view?source=INDEED,58,Free scorer: your resume shows 1 of 4 listed skills (Python).,"[""SQL"", ""Databricks"", ""Spark""]",new,2026-12-24T19:28:32+00:00,2026-12-24T19:29:02+00:00,"[""Python""]",,mid,in-7db042862d2384d9,indeed,"We are seeking a highly capable Data Engineer specializing in building scalable solutions with the Databricks platform, Apache Spark, Python, SQL, and other modern cloud technologies. This hands-on role focuses on developing production-grade data pipelines, supporting batch and real-time processing, implementing Lakehouse architecture, and optimizing data workloads for reliability, performance, and cost.
+
+The successful candidate will work directly with client stakeholders, architects, data scientists, analysts, and developers to understand business processes, data, and desired outcomes. The ability to ask the right questions, synthesize business and technical requirements, and translate them into secure, maintainable data solutions that deliver meaningful value is essential. Proven experience delivering production solutions on Databricks is a core requirement.
+
+### **Company Overview**
+
+Please visit https://silvercreeksoftware.com/ for more information
+
+We use AI and automated decision-making tools to help review applications and match candidates to this role."
 5dd93f1b1354fc4f,Data Engineer,Amaris Consulting,"Toronto, ON, Canada",0,"CAD 115,000 - 115,000 /yearly",2026-12-22,"[""indeed""]",https://ca.indeed.com/viewjob?jk=9d48a4c341c4e3e7,https://careers.amaris.com/jobs/46152,59,"Free scorer: your resume shows 3 of 9 listed skills (Python, REST, GitHub Actions).","[""OAuth"", ""Azure"", ""Terraform"", ""CI/CD"", ""Serverless"", ""Security""]",new,2026-12-23T19:32:11+00:00,2026-12-23T19:32:26+00:00,"[""Python"", ""REST"", ""GitHub Actions""]",,mid,in-9d48a4c341c4e3e7,indeed,"**Data Engineer | Azure & Salesforce | Remote**
 -----------------------------------------------
 
