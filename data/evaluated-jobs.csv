@@ -1,4 +1,111 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+9de47adcfdda5ba2,CLDRSRC10658 - Data Engineer,Cloud Resourcing,"Toronto, ON, Canada",0,,2026-12-25,"[""indeed""]",https://ca.indeed.com/viewjob?jk=4dc9bdceea4b6d7c,https://candidateportal.ceipal.com/job-details/Rr4a3SQyWFPRaRxmCbVg8nvS_PNTBAyHkVHc2TtwA00#.job_boards.Indeed,49,"Free scorer: your resume shows 2 of 14 listed skills (Python, Pandas).","[""SQL"", ""SQL Server"", ""Databricks"", ""Spark"", ""ETL"", ""ELT"", ""Data Modeling"", ""PyTorch"", ""scikit-learn"", ""Azure"", ""CI/CD"", ""Agile""]",new,2026-12-25T19:15:37+00:00,2026-12-25T19:16:04+00:00,"[""Python"", ""Pandas""]",,mid,in-4dc9bdceea4b6d7c,indeed,"This is for a Data Engineer role.
+  
+HM is looking for a large-scale data enterprise solution and experience with integration of data systems
+  
+  
+**must haves:**  
+SQL and database development.
+  
+Azure Data Factory, Databricks, Spark.
+  
+Experience with Python.
+  
+Data pipeline development and optimization.
+  
+Data modeling and transformation.
+  
+Experience delivering enterprise data engineering solutions.
+  
+Experience integrating multiple source systems and cloud platforms.
+  
+Responsibilities
+  
+Required to translate technical systems specifications into working, tested applications.
+  
+  
+**This includes:**  
+developing detailed programming specifications
+  
+writing and/or generating code o compiling data-driven programs, maintaining, and conducting unit tests.
+  
+Resolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations.
+  
+Skills
+  
+Experience and Skill Set Requirements
+  
+Key Responsibilities
+  
+1. Data Ingestion & Integration
+  
+Design and develop scalable data ingestion pipelines from source systems such as SQL Server, Google Analytics, Dynamics 365, SharePoint, APIs, and cloud-based applications.
+  
+Develop, maintain, and troubleshoot ETL/ELT processes using Azure Data Factory, Databricks, and related technologies.
+  
+Ensure reliable, efficient, and secure movement of data into the Ontario Data Platform.
+  
+2. Data Transformation & Modeling
+  
+Design and implement data transformation logic to support reporting and analytics requirements.
+  
+Develop and maintain curated datasets, dimensional models, and semantic data models.
+  
+Optimize data structures and processing logic for performance and scalability.
+  
+3. Platform Development & Support
+  
+Develop and maintain data engineering solutions within Azure and Databricks environments.
+  
+Support deployment, monitoring, troubleshooting, and ongoing maintenance of data pipelines.
+  
+Implement error logging, error handling, and data quality validation processes.
+  
+4. Collaboration & Delivery
+  
+Work closely with business analysts, solution architects, source system teams, and reporting developers.
+  
+Participate in requirements gathering, technical design discussions, and solution reviews.
+  
+Provide technical documentation and knowledge transfer to project teams.
+  
+Qualifications
+  
+Degree in Computer Science, Software Engineering, Information Technology, or related field.
+  
+5+ years of experience in software development and data engineering.
+  
+Strong experience with SQL and relational databases.
+  
+Familiarity with Python and libraries like pandas, scikit-learn, or PyTorch.
+  
+Experience with Azure Data Factory, Databricks, Delta Lake, and Spark.
+  
+Experience developing ETL/ELT pipelines and handling large datasets.
+  
+Knowledge of data modeling techniques, including dimensional modeling and semantic layer design.
+  
+Experience with source control, CI/CD best practices, and Agile delivery methodologies.
+  
+Strong analytical, troubleshooting, and problem-solving skills.
+  
+Evaluation Criteria
+  
+Technical Skills (50%)
+  
+SQL and database development.
+  
+Azure Data Factory, Databricks, Spark.
+  
+Data pipeline development and optimization.
+  
+Data modeling and transformation.
+  
+Experience (25%)
+  
+Experience delivering enterprise data engineering solutions.
+  
+Experience integrating multiple source systems anfl) urmi inomc Carn1i sen roidklbie"
 1549c0d889888211,Data Engineer (Google Cloud),Stacktics,"Toronto, ON, Canada",0,,2026-12-23,"[""indeed""]",https://ca.indeed.com/viewjob?jk=2b4c29b0f6234cd2,https://stacktics.freshteam.com/jobs/YN2a0YK0uxRI/data-engineer-google-cloud,49,"Free scorer: your resume shows 2 of 14 listed skills (Python, AWS).","[""SQL"", ""Spark"", ""Airflow"", ""dbt"", ""ETL"", ""Data Modeling"", ""Data Warehouse"", ""Machine Learning"", ""Azure"", ""GCP"", ""CI/CD"", ""Security""]",new,2026-12-24T19:28:47+00:00,2026-12-24T19:29:02+00:00,"[""Python"", ""AWS""]",,mid,in-2b4c29b0f6234cd2,indeed,"The **Data Engineer (Google Cloud)** will play a key role at Stacktics, where we design, create, deploy, maintain and grow industry-leading Cloud Infrastructure, Big Data Analytics and Cloud For Marketing products, solutions and services.
 
 Stacktics will rely on the Data Engineer to support the Data Systems team in both data engineering and data science-related workflows. The Data Engineer will be expected to meet and exceed Stacktics' quality standards while helping the organization rapidly expand complex Machine Learning and related applications.
