@@ -1,4 +1,88 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+b06553f416792b6b,Data Engineer,Questrade Financial Group,"Toronto, Ontario, Canada",0,,2026-12-24,"[""linkedin""]",https://www.linkedin.com/jobs/view/4497111110,,50,"Free scorer: your resume shows 3 of 18 listed skills (Python, AWS, Git).","[""SQL"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""PySpark"", ""Airflow"", ""dbt"", ""Data Warehouse"", ""Statistics"", ""Azure"", ""GCP"", ""CI/CD"", ""Security""]",new,2026-12-26T17:58:14+00:00,2026-12-26T17:58:44+00:00,"[""Python"", ""AWS"", ""Git""]",,mid,li-4497111110,linkedin,"Questrade is on a mission to help Canadians to become much more financially successful and secure.
+  
+  
+For nearly 30 years, Questrade Financial Group has been delivering on that mission through investing, banking, mortgages, and real estate. Together, we tilt finance in favour of ambitious Canadians, creating new ways for them to seize the financial future they deserve.
+  
+  
+We're looking for people who are ready to enter their career inflection point. Mission-driven, exceptional folks that never settle. The work here is hard because the responsibility is real. If that's the standard you've been looking for, keep reading.
+  
+  
+Req # 4438
+  
+  
+**The return on your career investment**
+
+* Compensation and incentives built to reward the value you bring.
+* RRSP matching of up to 6%.
+* Health and wellness resources and programs, including $5,000 in mental health practitioner coverage.
+* $5,000 in tuition subsidies for job-related courses, every year.
+* 100% parental top-up, up to 26 weeks for birthing parents and 18 weeks for non-birthing parents.
+* A hybrid environment, with at least three days in the office built for working together.
+* Paid vacation, personal, and sick days.
+* A community care day to give back to the causes you care about.
+
+*This job posting is for an existing vacancy*
+**We’re looking for our next Data Engineer**
+The Intermediate Data Engineer builds, tests, and maintains reliable data pipelines and transformation models on our Self-Serve Data Platform. Working within Data Platform and alongside business unit squads, you turn raw data into clean, well-documented, and governed datasets that support analytics, reporting, and downstream AI applications.
+  
+  
+You will develop and support batch and streaming data pipelines on Databricks and Google Cloud Platform (GCP), using dbt to build tested, version-controlled data models. Following established platform patterns and architectural guidance from Senior and Principal Data Engineers, you will implement data quality checks, security controls, and CI/CD workflows, while using Generative AI coding tools to accelerate development, testing, and documentation.
+  
+  
+**The mandate**
+
+* Build, test, and maintain batch and streaming data ingestion and processing pipelines using Python, SQL, PySpark, and Databricks (Delta Lake, Workflows) across GCP services (BigQuery, Cloud Storage, Pub/Sub).
+* Develop and maintain dbt models (staging, intermediate, marts), macros, and schema tests following team modeling standards and CI/CD deployment workflows.
+* Contribute to the delivery of governed data products with clear documentation, metadata tags, and adherence to defined data contracts and SLAs.
+* Configure job orchestration, alerting, and logging for assigned pipelines; troubleshoot pipeline failures, execute backfills, and follow incident runbooks.
+* Apply Spark and SQL optimization best practices (partitioning, clustering, incremental loads) to keep pipelines performant and cost-efficient.
+* Write unit tests, integration tests, and automated data quality checks (dbt tests, Great Expectations, or equivalent) to catch schema drift and data anomalies before release.
+* Apply standard platform security controls—including IAM roles, row/column-level access policies, PII masking, and encryption—in alignment with financial regulatory standards.
+* Maintain accurate dataset descriptions, ownership tags, and lineage metadata in the enterprise data catalog (Unity Catalog / Dataplex).
+* Follow Git branching workflows, participate in peer code reviews, and deploy data code through automated CI/CD pipelines.
+* Use approved AI coding agents (e.g., GitHub Copilot, Claude Code) to assist with SQL/Python authoring, test generation, and documentation, validating all generated code through thorough review and testing.
+* Partner with Product Owners, analysts, and senior engineers to clarify data requirements, document technical specifications, and support business unit data needs.
+
+**You’re ready for this mandate if you have the following qualifications**
+
+* Strong proficiency in SQL and Python, with working experience in PySpark.
+* Hands-on experience working with Databricks (Spark, Delta Lake, Unity Catalog) and a cloud data warehouse such as GCP BigQuery (or equivalent AWS/Azure services).
+* Practical experience building and testing models in dbt (or similar SQL transformation frameworks).
+* Solid understanding of dimensional modeling, medallion architecture (bronze/silver/gold), and batch or event-driven ingestion patterns (APIs, files, databases, Pub/Sub/Kafka)
+* Working knowledge of Git, CI/CD pipelines, automated testing, and basic container or workflow orchestration tooling (Airflow, Composer, or Databricks Workflows)
+* Familiarity with data access controls, PII handling, metadata catalogs, and automated data quality testing.
+* 2–4 years of hands-on experience in data engineering, analytics engineering, or backend software engineering working with production data pipelines.
+* Bachelor’s degree in Computer Science, Engineering, Mathematics, Statistics, or a related quantitative field, or equivalent practical experience.
+
+**Nice to have**
+
+* Experience in financial services or another regulated environment is an asset.
+
+***Enter your career inflection point. Apply now.***
+The final compensation package will be commensurate with the successful candidate's experience, skills, and geographic location (Canada). It includes a comprehensive benefits plan and a competitive incentive (bonus) program for Full-Time Permanent roles.
+  
+  
+Base salary range
+  
+  
+$95,000 - $125,000 CAD
+  
+  
+**Technology and AI**
+We mix human ingenuity with advanced technology. For ambitious builders like you, we provide the latest technology to enable your creativity. You'll have everything you need to build the best outcomes and products for our clients.
+  
+  
+**Diversity and Inclusion**
+At Questrade Financial Group of Companies, we’re committed to fostering a diverse, inclusive, and accessible work environment where individuals are treated with dignity and respect. Our global team reflects the diversity of the communities we serve and operate in.
+  
+  
+**Accessibility statement**
+Candidates selected for an interview are contacted directly. If you require accommodation during the recruitment or selection process, please let us know. We will work with you to meet your needs.
+  
+  
+**AI in hiring**
+Questrade Financial Group of companies Applicant Tracking System uses artificial intelligence (AI) for application screening. The AI system operates on predetermined criteria, with final decisions subject to human review."
 9de47adcfdda5ba2,CLDRSRC10658 - Data Engineer,Cloud Resourcing,"Toronto, ON, Canada",0,,2026-12-25,"[""indeed""]",https://ca.indeed.com/viewjob?jk=4dc9bdceea4b6d7c,https://candidateportal.ceipal.com/job-details/Rr4a3SQyWFPRaRxmCbVg8nvS_PNTBAyHkVHc2TtwA00#.job_boards.Indeed,49,"Free scorer: your resume shows 2 of 14 listed skills (Python, Pandas).","[""SQL"", ""SQL Server"", ""Databricks"", ""Spark"", ""ETL"", ""ELT"", ""Data Modeling"", ""PyTorch"", ""scikit-learn"", ""Azure"", ""CI/CD"", ""Agile""]",new,2026-12-25T19:15:37+00:00,2026-12-25T19:16:04+00:00,"[""Python"", ""Pandas""]",,mid,in-4dc9bdceea4b6d7c,indeed,"This is for a Data Engineer role.
   
 HM is looking for a large-scale data enterprise solution and experience with integration of data systems
@@ -7411,7 +7495,7 @@ Must Have
 * Databricks Data Engineer Professional certification or equivalent demonstrated production expertise is preferred
 
 Kumaran Systems is an Equal Opportunity Employer and does not discriminate on the basis of race or ethnicity, religion, sex, national origin, age, veteran disability or genetic information or any other reason prohibited by law in employment."
-b548d1e623f08381,"Data Engineer - Corporate Data, Analytics & AI",Lyft,"Toronto, ON, Canada",0,"CAD 108,000 - 135,000 /yearly",2026-12-04,"[""indeed""]",https://ca.indeed.com/viewjob?jk=8643bad3dd31bc9c,https://grnh.se/h6bmwzkj2us,55,"Free scorer: your resume shows 2 of 8 listed skills (Python, AWS).","[""SQL"", ""Snowflake"", ""Databricks"", ""Spark"", ""Airflow"", ""CI/CD""]",new,2026-12-04T21:25:33+00:00,2026-12-04T21:25:48+00:00,"[""Python"", ""AWS""]",,mid,in-8643bad3dd31bc9c,indeed,"At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.
+b548d1e623f08381,"Data Engineer - Corporate Data, Analytics & AI",Lyft,"Toronto, ON, Canada",0,"CAD 108,000 - 135,000 /yearly",2026-12-04,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=8643bad3dd31bc9c,https://grnh.se/h6bmwzkj2us,55,"Free scorer: your resume shows 2 of 8 listed skills (Python, AWS).","[""SQL"", ""Snowflake"", ""Databricks"", ""Spark"", ""Airflow"", ""CI/CD""]",new,2026-12-04T21:25:33+00:00,2026-12-04T21:25:48+00:00,"[""Python"", ""AWS""]",,mid,in-8643bad3dd31bc9c,indeed,"At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.
 
 We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team's mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.
 
@@ -7475,7 +7559,7 @@ The expected base pay range for this position in the Toronto area is CAD $108,00
 Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.
 
 This job fills an existing vacancy."
-c04ea4a950b05a20,Senior Data Engineer,Questrade Financial Group,"Toronto, ON, Canada",0,"CAD 123,000 - 143,000 /yearly",2026-12-04,"[""indeed""]",https://ca.indeed.com/viewjob?jk=8ba961549b6ffbe3,https://grnh.se/38pxhqsd9us,49,"Free scorer: your resume shows 3 of 22 listed skills (Python, PostgreSQL, Git).","[""SQL"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""Airflow"", ""dbt"", ""ETL"", ""ELT"", ""Data Modeling"", ""MLOps"", ""GCP"", ""Kubernetes"", ""Terraform"", ""CI/CD"", ""Agile"", ""Scrum"", ""Security""]",new,2026-12-04T21:25:33+00:00,2026-12-04T21:25:48+00:00,"[""Python"", ""PostgreSQL"", ""Git""]",,senior,in-8ba961549b6ffbe3,indeed,"Questrade is on a mission to help Canadians to become much more financially successful and secure.
+c04ea4a950b05a20,Senior Data Engineer,Questrade Financial Group,"Toronto, ON, Canada",0,"CAD 123,000 - 143,000 /yearly",2026-12-04,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=8ba961549b6ffbe3,https://grnh.se/38pxhqsd9us,49,"Free scorer: your resume shows 3 of 22 listed skills (Python, PostgreSQL, Git).","[""SQL"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""Airflow"", ""dbt"", ""ETL"", ""ELT"", ""Data Modeling"", ""MLOps"", ""GCP"", ""Kubernetes"", ""Terraform"", ""CI/CD"", ""Agile"", ""Scrum"", ""Security""]",new,2026-12-04T21:25:33+00:00,2026-12-04T21:25:48+00:00,"[""Python"", ""PostgreSQL"", ""Git""]",,senior,in-8ba961549b6ffbe3,indeed,"Questrade is on a mission to help Canadians to become much more financially successful and secure.
 
 For nearly 30 years, Questrade Financial Group has been delivering on that mission through investing, banking, mortgages, and real estate. Together, we tilt finance in favour of ambitious Canadians, creating new ways for them to seize the financial future they deserve.
 
@@ -18428,20 +18512,15 @@ dfe7a7cf6d56a43a,Data Engineer,Scotiabank,"Toronto, Ontario, Canada",0,,2026-11-
   
   
 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture.
-
   
-
+  
 The Data Engineer will play a critical role in designing, building, and supporting scalable, secure, and resilient data solutions across enterprise cloud data platforms. This role will focus on modern data engineering practices, including Azure, Databricks, Unity Catalog, ETL/ELT pipeline development, dbt-based transformation, CI/CD automation, and data platform modernisation.
-
   
-
+  
 The successful candidate will work closely with business stakeholders, product teams, data architecture, platform engineering, and application teams to deliver reliable data pipelines and high-quality data products that support reporting, analytics, operational decision-making, and enterprise data initiatives.
-
   
-
+  
 **Is this role right for you? In this role, you will:**
-
-  
 
 * Design, build, test, deploy, and support scalable data pipelines across Azure and Databricks environments.
 * Develop ETL and ELT processes to ingest, transform, validate, and distribute structured, semi-structured, and unstructured data.
@@ -18457,13 +18536,8 @@ The successful candidate will work closely with business stakeholders, product t
 * Collaborate with DevOps, Scrum, product, application, and business teams to deliver data products in an Agile delivery model.
 * Contribute to roadmap planning, delivery tracking, technical discussions, and stakeholder communications where required.
 
-  
-
-**Do you have the skills that will enable you to succeed in this role? We'd love to work with you if you have:**
-
-  
-
 **Core Data Engineering Experience**
+**Do you have the skills that will enable you to succeed in this role? We'd love to work with you if you have:**
 
 * 4+ years of experience working with data warehouses, data lakes, lakehouse platforms, or enterprise data platforms.
 * 4+ years of experience designing, developing, and supporting ETL/ELT data pipelines.
@@ -18486,7 +18560,7 @@ The successful candidate will work closely with business stakeholders, product t
 * Strong understanding of ELT design patterns, incremental models, reusable transformation logic, and data quality checks.
 * Ability to design transformation layers that are maintainable, auditable, and aligned with enterprise data standards.
 
-**Programming and Technical Skills**
+**Programming And Technical Skills**
 
 * Strong SQL development skills.
 * Strong Python programming and scripting experience for data engineering and automation.
@@ -18518,11 +18592,7 @@ The successful candidate will work closely with business stakeholders, product t
 * Knowledge of application integration patterns, APIs, microservices, or event-driven architecture.
 * University degree in Computer Science, Engineering, Data Engineering, Information Technology, or equivalent practical experience.
 
-  
-
 **What's in it for you?**
-
-  
 
 * Diversity, Equity, Inclusion & Allyship - We strive to create an inclusive culture where every employee is empowered to reach their fullest potential, respected for who they are, and are embraced through bias-free practices and inclusive values across Scotiabank. We embrace diversity and provide opportunities for all employee to learn, grow & participate through our various Employee Resource Groups (ERGs) that span across diverse gender identities, ethnicity, race, age, ability & veterans.
 * Accessibility and Workplace Accommodations - We value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. Scotiabank continues to locate, remove and prevent barriers so that we can build a diverse and inclusive environment while meeting accessibility requirements.
@@ -18531,15 +18601,16 @@ The successful candidate will work closely with business stakeholders, product t
 * Dynamic Ecosystem - Free tea & coffee, universal washrooms, and lots of space for team collaboration.
 * Community Engagement - No matter where you choose to work from; we offer opportunities for community engagement & belonging with our various programs.
 
+#data/ai2027
   
-
+  
 Location(s): Canada : Ontario : Toronto
   
   
 Scotiabank is a leading bank in the Americas. Guided by our purpose: ""for every future"", we help our customers, their families and their communities achieve success through a broad range of advice, products and services, including personal and commercial banking, wealth management and private banking, corporate and investment banking, and capital markets.
   
   
-At Scotiabank, we value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. If you require accommodation (including, but not limited to, an accessible interview site, alternate format documents, ASL Interpreter, or Assistive Technology) during the recruitment and selection process, please let our Recruitment team know. Candidates must apply directly online to be considered for this role. We thank all applicants for their interest in a career at Scotiabank; however, only those candidates who are selected for an interview will be contacted."
+At Scotiabank, we value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. If you require accommodation (including, but not limited to, an accessible interview site, alternate format documents, ASL Interpreter, or Assistive Technology) during the recruitment and selection process, please let our Recruitment team know. If you require technical assistance, please click here. Candidates must apply directly online to be considered for this role. We thank all applicants for their interest in a career at Scotiabank; however, only those candidates who are selected for an interview will be contacted."
 37d5364d8f06bdc8,Data Engineering Specialist,Nasdaq,"Toronto, Ontario, Canada",0,,2026-11-10,"[""linkedin""]",https://www.linkedin.com/jobs/view/4489637982,,52,Free scorer: your resume shows 1 of 5 listed skills (Python).,"[""SQL"", ""Databricks"", ""Spark"", ""PySpark""]",new,2026-11-11T20:06:51+00:00,2026-11-11T20:07:24+00:00,"[""Python""]",,mid,li-4489637982,linkedin,"Ready to build the data solutions behind the next generation of Investor Relations intelligence?
   
   
