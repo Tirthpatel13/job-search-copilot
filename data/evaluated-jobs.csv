@@ -1,4 +1,72 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+b40b7b7f37d5e036,"Senior Software Engineer, Backend (Capacity Modeling)",Affirm,"Toronto, Ontario, Canada",0,,2026-12-26,"[""linkedin""]",https://www.linkedin.com/jobs/view/4481138668,,72,"Free scorer: your resume shows 4 of 7 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Kubernetes""]",new,2026-12-27T18:23:58+00:00,2026-12-27T18:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,senior,li-4481138668,linkedin,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
+  
+  
+Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest.
+  
+  
+The Capacity Modeling team ensures Affirm can safely handle forecasted traffic—especially during peak sales events—by translating demand forecasts into concrete, testable capacity plans. They build and maintain statistical capacity models that map traffic inputs (e.g., checkout volume, app opens, batch/job activity) to resource outputs (CPU, memory, connections) and then convert those forecasts into recommended capacity settings such as pod counts, HPA ranges, and/or infrastructure sizing changes across regions and environments.
+  
+  
+**What You'll Do**
+
+* You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery.
+* You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.
+* You will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them.
+* You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” & on-call efforts.
+* You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.
+* You will help develop talent on your team by providing feedback and guidance, and leading by example.
+
+**What We Look For**
+
+* You have 4+ years of experience designing, developing and launching backend systems at scale using languages like Python or Kotlin.
+* You have a track record of developing highly available distributed systems using technologies like AWS, MySQL and Kubernetes.
+* You have experience supporting scale up and down of large scale sales event such as Prime Day, Black Friday Cyber Monday, or other sales holidays
+* You have tuned autoscaling, CPU/Memory, and multi-threading for compute type workloads.
+* You have experience defining a technical plan for the delivery of a significant feature or system component with an elegant, simple and extensible design. You write high quality code that is easily understood and used by others.
+* You are proficient at making significant changes in a large code base, and have developed a suite of tools and practices that enable you and your team to do so safely.
+* Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.
+* You have strong verbal and written communication skills that support effective collaboration with our global engineering team.
+* This position requires either equivalent practical experience or a Bachelor’s degree in a related field.
+
+**Base Pay Grade**
+- N
+  
+  
+**Equity Grade**
+- 6
+  
+  
+Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.
+  
+  
+Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company).
+  
+  
+CAN base pay range per year: $153,000 - $213,000
+  
+  
+**Remote-first with flexibility built in**
+Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.
+  
+  
+**Benefits Designed For You**
+Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:
+  
+  
+
+* Health coverage at no cost: We cover 100% of premiums for employees and their dependents.
+* Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.
+* Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.
+* Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.
+
+We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.
+  
+  
+For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.
+  
+  
+By clicking ""Submit Application,"" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described."
 b06553f416792b6b,Data Engineer,Questrade Financial Group,"Toronto, Ontario, Canada",0,,2026-12-24,"[""linkedin""]",https://www.linkedin.com/jobs/view/4497111110,,50,"Free scorer: your resume shows 3 of 18 listed skills (Python, AWS, Git).","[""SQL"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""PySpark"", ""Airflow"", ""dbt"", ""Data Warehouse"", ""Statistics"", ""Azure"", ""GCP"", ""CI/CD"", ""Security""]",new,2026-12-26T17:58:14+00:00,2026-12-26T17:58:44+00:00,"[""Python"", ""AWS"", ""Git""]",,mid,li-4497111110,linkedin,"Questrade is on a mission to help Canadians to become much more financially successful and secure.
   
   
@@ -7560,13 +7628,17 @@ Lyft may use artificial intelligence to screen applicants, however, Lyft employe
 
 This job fills an existing vacancy."
 c04ea4a950b05a20,Senior Data Engineer,Questrade Financial Group,"Toronto, ON, Canada",0,"CAD 123,000 - 143,000 /yearly",2026-12-04,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=8ba961549b6ffbe3,https://grnh.se/38pxhqsd9us,49,"Free scorer: your resume shows 3 of 22 listed skills (Python, PostgreSQL, Git).","[""SQL"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Pub/Sub"", ""Spark"", ""Airflow"", ""dbt"", ""ETL"", ""ELT"", ""Data Modeling"", ""MLOps"", ""GCP"", ""Kubernetes"", ""Terraform"", ""CI/CD"", ""Agile"", ""Scrum"", ""Security""]",new,2026-12-04T21:25:33+00:00,2026-12-04T21:25:48+00:00,"[""Python"", ""PostgreSQL"", ""Git""]",,senior,in-8ba961549b6ffbe3,indeed,"Questrade is on a mission to help Canadians to become much more financially successful and secure.
-
+  
+  
 For nearly 30 years, Questrade Financial Group has been delivering on that mission through investing, banking, mortgages, and real estate. Together, we tilt finance in favour of ambitious Canadians, creating new ways for them to seize the financial future they deserve.
-
+  
+  
 We're looking for people who are ready to enter their career inflection point. Mission-driven, exceptional folks that never settle. The work here is hard because the responsibility is real. If that's the standard you've been looking for, keep reading.
-
+  
+  
 Req #4401
-
+  
+  
 **The return on your career investment**
 
 * Compensation and incentives built to reward the value you bring.
@@ -7578,45 +7650,34 @@ Req #4401
 * Paid vacation, personal, and sick days.
 * A community care day to give back to the causes you care about.
 
-  
-
 *This job posting is for an existing vacancy*
-
-  
-
-**We're looking for our next Senior Data Engineer**
-
+**We’re looking for our next Senior Data Engineer**
 As part of the Brokerage Engineering organization, the Senior Data Engineer is accountable for the technical design, development, and operational excellence of scalable data pipelines and modern data platform infrastructure. Operating in a high-velocity, agile delivery model, this role bridges business requirements, core trading and brokerage operations, and downstream analytics to deliver timely, reliable, and audit-compliant data products. By leveraging cloud data warehousing, automated transformations with dbt (Data Build Tool), distributed data processing with Spark on Kubernetes, GCP data services, and Infrastructure as Code, the role enhances platform performance and data self-service capabilities across the brokerage ecosystem.
-
   
-
+  
 **The mandate**
 
-* **Pipeline Architecture & Engineering:** Lead the technical design, development, and optimization of scalable, high-performance batch and real-time streaming data pipelines (ETL/ELT), ensuring robust data ingestion, orchestration, compute efficiency, and timely availability for critical brokerage trading and digital investing platforms.
-* **Data Modeling & Transformation with dbt:** Architect, implement, and maintain modular, version-controlled data models and transformation workflows using SQL and dbt, establishing robust automated testing, documentation, and data lineage to deliver analytics-ready and audit-compliant data assets.
-* **Distributed Data Processing & Spark Orchestration:** Build, tune, and scale high-throughput big data processing workloads utilizing Google Cloud Dataproc and Apache Spark running on Kubernetes, optimizing cluster resource allocation, memory management, and job execution for complex brokerage datasets.
-* **Infrastructure as Code (IaC) & Cloud Provisioning:** Provision, configure, and manage resilient cloud data infrastructure across environments using Terraform, embedding CI/CD automation, security best practices, and cost-effective resource management into all data platform deployments.
-* **Data Reliability, Observability & Incident Resolution:** Analyze and resolve complex technical problems and production data anomalies across the stack, diagnosing root causes through systematic investigation and implementing durable monitoring, automated alerting, and self-healing solutions to prevent recurrence.
-* **Data Governance, Lineage & Regulatory Integrity:** Ensure comprehensive data quality, data lineage, role-based access control, and metadata cataloging across all brokerage data pipelines to satisfy strict financial industry governance, auditability, and regulatory reporting standards.
-* **Cross-Functional Solution Delivery:** Partner closely with Product Managers, Solution Architects, Software Engineers, and Data Science/ML Ops teams to translate complex business requirements and predictive models into robust, production-grade data products and integration workflows.
-* **Standards, Quality & Technical Mentorship:** Define and enforce coding, testing, and deployment standards across data repositories, conducting thorough code reviews and providing technical guidance and mentorship to junior and intermediate engineers to foster engineering excellence.
+* Pipeline Architecture & Engineering: Lead the technical design, development, and optimization of scalable, high-performance batch and real-time streaming data pipelines (ETL/ELT), ensuring robust data ingestion, orchestration, compute efficiency, and timely availability for critical brokerage trading and digital investing platforms.
+* Data Modeling & Transformation with dbt: Architect, implement, and maintain modular, version-controlled data models and transformation workflows using SQL and dbt, establishing robust automated testing, documentation, and data lineage to deliver analytics-ready and audit-compliant data assets.
+* Distributed Data Processing & Spark Orchestration: Build, tune, and scale high-throughput big data processing workloads utilizing Google Cloud Dataproc and Apache Spark running on Kubernetes, optimizing cluster resource allocation, memory management, and job execution for complex brokerage datasets.
+* Infrastructure as Code (IaC) & Cloud Provisioning: Provision, configure, and manage resilient cloud data infrastructure across environments using Terraform, embedding CI/CD automation, security best practices, and cost-effective resource management into all data platform deployments.
+* Data Reliability, Observability & Incident Resolution: Analyze and resolve complex technical problems and production data anomalies across the stack, diagnosing root causes through systematic investigation and implementing durable monitoring, automated alerting, and self-healing solutions to prevent recurrence.
+* Data Governance, Lineage & Regulatory Integrity: Ensure comprehensive data quality, data lineage, role-based access control, and metadata cataloging across all brokerage data pipelines to satisfy strict financial industry governance, auditability, and regulatory reporting standards.
+* Cross-Functional Solution Delivery: Partner closely with Product Managers, Solution Architects, Software Engineers, and Data Science/ML Ops teams to translate complex business requirements and predictive models into robust, production-grade data products and integration workflows.
+* Standards, Quality & Technical Mentorship: Define and enforce coding, testing, and deployment standards across data repositories, conducting thorough code reviews and providing technical guidance and mentorship to junior and intermediate engineers to foster engineering excellence.
 
-  
+**You’re ready for this mandate if you have the following qualifications**
 
-**You're ready for this mandate if you have the following qualifications**
-
-* Bachelor's degree in Computer Science, Software Engineering, Information Systems, or equivalent practical experience.
+* Bachelor’s degree in Computer Science, Software Engineering, Information Systems, or equivalent practical experience.
 * 5+ years of progressive data engineering experience with demonstrated success delivering robust, production-grade data pipelines.
 * Advanced proficiency in SQL and Python for data engineering, automation, and complex data transformations.
-* Hands-on production experience with distributed data processing using **Google Cloud Dataproc** and/or **Apache Spark**.
-* Demonstrated hands-on experience running and orchestrating data processing workloads on **Kubernetes** (containerization, pod scheduling, and resource scaling).
+* Hands-on production experience with distributed data processing using Google Cloud Dataproc and/or Apache Spark.
+* Demonstrated hands-on experience running and orchestrating data processing workloads on Kubernetes (containerization, pod scheduling, and resource scaling).
 * Hands-on production experience with cloud data warehousing and orchestration platforms (e.g., Google Cloud Platform services such as BigQuery, Cloud Composer/Airflow, Dataflow, Pub/Sub, or Databricks).
-* Demonstrated working knowledge and hands-on experience using **dbt** (data build tool) for data modeling, transformation, and automated testing.
-* Demonstrated working knowledge of Infrastructure as Code (IaC) utilizing **Terraform** to provision, configure, and maintain cloud infrastructure.
+* Demonstrated working knowledge and hands-on experience using dbt (data build tool) for data modeling, transformation, and automated testing.
+* Demonstrated working knowledge of Infrastructure as Code (IaC) utilizing Terraform to provision, configure, and maintain cloud infrastructure.
 * Strong experience with relational and non-relational database management systems (e.g., MSSQL, PostgreSQL, CloudSQL).
 * Demonstrated experience with modern CI/CD deployment pipelines, automated testing frameworks, and version control (Git).
-
-  
 
 **Nice to have**
 
@@ -7627,23 +7688,29 @@ As part of the Brokerage Engineering organization, the Senior Data Engineer is a
 * Practical experience leveraging AI-assisted developer tooling (e.g., Claude, GitHub Copilot, Cursor) to optimize development velocity and code quality.
 
 ***Enter your career inflection point. Apply now.***
-
-*LI-Hybrid, #LI-SK1*
-
+*LI-Hybrid,*
+The final compensation package will be commensurate with the successful candidate's experience, skills, and geographic location (Canada). It includes a comprehensive benefits plan and a competitive incentive (bonus) program for Full-Time Permanent roles.
+  
+  
+Base salary range
+  
+  
+$123,000 - $143,000 CAD
+  
+  
 **Technology and AI**
-
 We mix human ingenuity with advanced technology. For ambitious builders like you, we provide the latest technology to enable your creativity. You'll have everything you need to build the best outcomes and products for our clients.
-
+  
+  
 **Diversity and Inclusion**
-
-At Questrade Financial Group of Companies, we're committed to fostering a diverse, inclusive, and accessible work environment where individuals are treated with dignity and respect. Our global team reflects the diversity of the communities we serve and operate in.
-
+At Questrade Financial Group of Companies, we’re committed to fostering a diverse, inclusive, and accessible work environment where individuals are treated with dignity and respect. Our global team reflects the diversity of the communities we serve and operate in.
+  
+  
 **Accessibility statement**
-
 Candidates selected for an interview are contacted directly. If you require accommodation during the recruitment or selection process, please let us know. We will work with you to meet your needs.
-
+  
+  
 **AI in hiring**
-
 Questrade Financial Group of companies Applicant Tracking System uses artificial intelligence (AI) for application screening. The AI system operates on predetermined criteria, with final decisions subject to human review."
 df343457724e400f,"Senior Software Engineer, Backend (Batch Infra)",Affirm,"Toronto, ON, Canada",1,"CAD 169,000 - 240,000 /yearly",2026-12-03,"[""indeed""]",https://ca.indeed.com/viewjob?jk=08ec01c14aea183d,https://grnh.se/3xi44x4k3us,63,"Free scorer: your resume shows 4 of 10 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Spark"", ""Airflow"", ""Prefect"", ""Kubernetes""]",new,2026-12-04T21:25:27+00:00,2026-12-04T21:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,senior,in-08ec01c14aea183d,indeed,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
 
