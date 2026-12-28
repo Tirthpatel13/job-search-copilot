@@ -1,4 +1,101 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+84a7c12de93fe635,Data Platform Engineer,Shift4,"Toronto, Canada",0,"CAD 71,600 - 109,000 /yearly",2026-12-28,"[""glassdoor""]",https://www.glassdoor.ca/job-listing/j?jl=1010365295189,,53,"Free scorer: your resume shows 4 of 18 listed skills (Python, AWS, S3, Docker).","[""MySQL"", ""Snowflake"", ""Kafka"", ""RabbitMQ"", ""SQS"", ""Data Modeling"", ""Terraform"", ""Ansible"", ""CI/CD"", ""Prometheus"", ""Grafana"", ""Datadog"", ""System Design"", ""Security""]",new,2026-12-28T23:17:26+00:00,2026-12-28T23:17:27+00:00,"[""Python"", ""AWS"", ""S3"", ""Docker""]",,mid,gd-1010365295189,glassdoor,"Shift4 (NYSE: FOUR) is boldly redefining commerce by simplifying complex payments ecosystems across the world. As the leader in commerce-enabling technology, Shift4 powers billions of transactions annually for hundreds of thousands of businesses in virtually every industry. For more information, visit www.shift4.com.
+
+Shift4 is seeking a **Data Platform Engineer** to join our Data Platform team and build, maintain, and optimize the pipelines that move data from our production systems into our analytics warehouse. Today, our infrastructure uses Amazon ECS services and SQS queues to replicate data from Aurora MySQL into Snowflake, with plans to expand to additional data sources and consumers as our platform evolves.
+
+This is a hands-on infrastructure engineering role focused on pipeline performance, reliability, scalability, resource optimization, cost efficiency, and observability. You will help ensure data is delivered accurately, reliably, and on time as our data platform grows. Data modeling, warehouse cost management, and business transformation logic are managed by partner teams, allowing you to focus on the infrastructure and systems that power our data ecosystem—all while embracing the Shift4 way.
+
+**Responsibilities**
+
+* Operate, tune, and scale the ECS/SQS-based ingestion pipelines from Aurora MySQL into Snowflake: task sizing, autoscaling, consumer concurrency, batching, retries, and dead-letter handling
+* Own pipeline reliability: define SLOs for freshness and lag, build alerting and dashboards, lead incident response and root-cause analysis for pipeline failures
+* Build and maintain infrastructure as code, deployment automation, and CI/CD for pipeline services
+* Continuously benchmark and tune throughput versus cost across ECS, SQS, and Snowflake ingestion (Snowpipe/COPY, stages)
+* Onboard new sources and consumers to the platform in partnership with application, data, and analytics teams
+* Apply data-quality and security controls appropriate for PCI-compliant or payment-handling environments: encryption, secrets handling, least-privilege access, audit trails
+* Proactively explore and apply AI tools to improve efficiency across the pipeline lifecycle (development, testing, runbooks, and documentation)
+
+**Qualifications**
+
+* 5+ years in platform, infrastructure, or DevOps roles supporting data-intensive systems in production
+* Deep hands-on AWS experience: ECS/Fargate (task sizing, autoscaling, deployments), SQS (throughput, DLQs, visibility timeouts, batching), S3, IAM, CloudWatch, and Aurora/RDS from the operator side
+* Proven track record tuning message-driven workloads: consumer concurrency, backpressure, retries, idempotency, throughput versus cost
+* Experience operating pipelines into Snowflake from the ingestion side (Snowpipe/COPY, stages, load monitoring)
+* Infrastructure as code with Terraform/Ansible, containerization with Docker, and CI/CD pipelines
+* Observability and alerting for pipeline health and lag using Prometheus/Grafana, CloudWatch, Datadog, or the Elastic Stack
+* Enough Python to read, debug, and instrument worker code
+* Passion for automation, performance, and clean system design
+
+**Nice to have experience:**
+
+* CDC tooling (Debezium, AWS DMS) and MySQL Binlog replication
+* Message brokers beyond SQS: Apache Kafka/Confluent, RabbitMQ
+* Elastic Stack or time-series database (Prometheus, InfluxDB) administration
+* Experience in a PCI or otherwise regulated environment
+* Payments or fintech domain knowledge
+
+The anticipated base salary range for this position is $71,600 – $109,000 USD. Actual compensation will be determined based on factors such as the candidate's qualifications, relevant experience, skills, and geographic location. Additional compensation may include an annual bonus.
+
+Shift4 is glad to provide reasonable accommodation for applicants with disabilities under the Accessibility for Ontarians with Disabilities Act, the Ontario Human Rights Code, and Shift4's policies. If you require accommodation to participate in the recruitment process, please provide your accommodation needs in advance to Shift4's Human Resources Department by phone 1-877-478-7733 or by email canada.accessibility@shift4.com.
+
+*We are an Equal Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, national origin, religion, sexual orientation, gender identity and/or expression, status as a veteran, and basis of disability or any other federal, state or local protected class.*"
+677bdf174846538b,Data Engineer - Salesforce Migration,Tekgence Inc,"Toronto, Ontario, Canada",0,,2026-12-28,"[""linkedin""]",https://www.linkedin.com/jobs/view/4505594129,,58,"Free scorer: your resume shows 3 of 10 listed skills (Python, REST, AWS).","[""SQL"", ""Databricks"", ""ETL"", ""ELT"", ""Azure"", ""GCP"", ""Security""]",new,2026-12-28T23:16:47+00:00,2026-12-28T23:17:27+00:00,"[""Python"", ""REST"", ""AWS""]",,mid,li-4505594129,linkedin,"**Job Summary**
+
+We are looking for an experienced Data Engineer to design, develop, and support data integration, migration, and transformation solutions for a banking client. The ideal candidate should have strong experience in SQL, ETL/ELT processes, data pipelines, and data migration. Experience with
+**Salesforce data migration**
+is highly preferred.
+
+**Key Responsibilities**
+
+* Design, develop, and maintain scalable data pipelines and ETL/ELT processes.
+* Perform data extraction, transformation, cleansing, mapping, and loading across enterprise systems.
+* Work on data migration activities, ensuring data accuracy, consistency, and completeness.
+* Support migration of customer, account, and business data from legacy systems to Salesforce.
+* Develop and optimize SQL queries, stored procedures, and data transformation logic.
+* Work with Salesforce data structures, objects, and APIs to support data integration and migration.
+* Perform data validation, reconciliation, and troubleshooting.
+* Collaborate with business analysts, architects, and application teams to understand data requirements.
+* Ensure data quality, security, and compliance with banking standards.
+
+**Required Skills**
+
+* 5+ years of experience in Data Engineering.
+* Strong SQL and database development experience.
+* Hands-on experience with ETL/ELT tools and data integration processes.
+* Experience with Python and data transformation.
+* Strong understanding of data modelling, data mapping, and data quality.
+* Experience building and maintaining data pipelines.
+* Good problem-solving and communication skills.
+
+**Preferred Skills**
+
+* Experience with
+  **Salesforce data migration**
+  and integration.
+* Knowledge of Salesforce objects, Data Loader, Bulk API, and REST APIs.
+* Experience migrating data from legacy applications to Salesforce.
+* Banking or financial services industry experience.
+* Exposure to cloud platforms such as Azure, AWS, or GCP.
+* Experience with tools such as Informatica, Talend, Databricks, or Azure Data Factory."
+1d89249a020c6c5d,Python Developer,Autnhive,"Toronto, ON, Canada",1,CAD 40 - 87 /hourly,2026-12-28,"[""indeed"", ""glassdoor""]",https://ca.indeed.com/viewjob?jk=5c340ea1787814ec,,60,"Free scorer: your resume shows 6 of 18 listed skills (Python, REST, PostgreSQL, AWS).","[""JavaScript"", ""SQL"", ""HTML"", ""CSS"", ""Microservices"", ""MySQL"", ""MongoDB"", ""Azure"", ""CI/CD"", ""Agile"", ""Scrum"", ""Unit Testing""]",new,2026-12-28T23:16:47+00:00,2026-12-28T23:17:27+00:00,"[""Python"", ""REST"", ""PostgreSQL"", ""AWS"", ""Git"", ""Linux""]",,mid,in-5c340ea1787814ec,indeed,"**Job Overview**
+
+The Python Developer builds and maintains software applications, services, and integrations. You’ll use Python and sound software development practices to deliver reliable functionality, support web development, and help teams turn requirements into useful, maintainable solutions.
+
+**Duties**
+
+* Develop, test, debug, and maintain Python applications, APIs, and REST web services.
+* Build and integrate application components using SQL and databases such as PostgreSQL, while applying object-oriented programming and practical database design.
+* Use Git for version control, contribute to code reviews, and support CI/CD workflows and unit testing.
+* Collaborate in Agile or Scrum teams to plan work, improve existing software, and document technical decisions.
+* Your impact: dependable applications and clear integrations help colleagues deliver consistent services to users.
+
+**Requirements**
+
+Required: Practical Python, software development, debugging, SQL, API, and Git skills are essential for building, testing, and maintaining applications; clear collaboration and attention to code quality support effective delivery. Preferred: Experience with AWS or Azure, microservices, MongoDB or MySQL, JavaScript, HTML, CSS, or front-end frameworks is useful, as is familiarity with Linux, SOAP, XML, and Agile practices.
+
+Pay: $40.76-$87.45 per hour
+
+Work Location: Remote"
 b40b7b7f37d5e036,"Senior Software Engineer, Backend (Capacity Modeling)",Affirm,"Toronto, Ontario, Canada",0,,2026-12-26,"[""linkedin""]",https://www.linkedin.com/jobs/view/4481138668,,72,"Free scorer: your resume shows 4 of 7 listed skills (Python, REST, AWS, Distributed Systems).","[""Kotlin"", ""MySQL"", ""Kubernetes""]",new,2026-12-27T18:23:58+00:00,2026-12-27T18:25:49+00:00,"[""Python"", ""REST"", ""AWS"", ""Distributed Systems""]",,senior,li-4481138668,linkedin,"At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
   
   
