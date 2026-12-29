@@ -1,5 +1,203 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
-84a7c12de93fe635,Data Platform Engineer,Shift4,"Toronto, Canada",0,"CAD 71,600 - 109,000 /yearly",2026-12-28,"[""glassdoor""]",https://www.glassdoor.ca/job-listing/j?jl=1010365295189,,53,"Free scorer: your resume shows 4 of 18 listed skills (Python, AWS, S3, Docker).","[""MySQL"", ""Snowflake"", ""Kafka"", ""RabbitMQ"", ""SQS"", ""Data Modeling"", ""Terraform"", ""Ansible"", ""CI/CD"", ""Prometheus"", ""Grafana"", ""Datadog"", ""System Design"", ""Security""]",new,2026-12-28T23:17:26+00:00,2026-12-28T23:17:27+00:00,"[""Python"", ""AWS"", ""S3"", ""Docker""]",,mid,gd-1010365295189,glassdoor,"Shift4 (NYSE: FOUR) is boldly redefining commerce by simplifying complex payments ecosystems across the world. As the leader in commerce-enabling technology, Shift4 powers billions of transactions annually for hundreds of thousands of businesses in virtually every industry. For more information, visit www.shift4.com.
+99de1bdd90cc32b4,"Senior Backend Engineer – Python/TypeScript, LLM & AI Agents (Remote)",PSSGlobalTech,"Remote, Canada",1,"CAD 61,000 - 177,000 /yearly",2026-12-29,"[""indeed""]",https://ca.indeed.com/viewjob?jk=68c7c79ba59607b6,,76,"Free scorer: your resume shows 2 of 3 listed skills (Python, LLM).","[""TypeScript""]",new,2026-12-29T20:44:51+00:00,2026-12-29T20:45:21+00:00,"[""Python"", ""LLM""]",,senior,in-68c7c79ba59607b6,indeed,"**About the role**
+
+LyraTalk is a US-based company looking for an experienced backend developer to help build, optimize, and evaluate our software services. You'll work in Python and TypeScript on products powered by LLMs and AI agents. This is a remote position, paid in USD.
+
+**What you'll do**
+
+- Design, build, and maintain backend services and APIs in Python and/or TypeScript
+
+- Develop AI agents that work with external systems
+
+- Evaluate LLM features and improve their quality, speed, and cost
+
+- Find and fix performance and reliability problems in production
+
+- Review code and contribute to technical design decisions
+
+**What you'll need**
+
+- At least 5 years of software development experience
+
+- Strong proficiency in Python and/or TypeScript
+
+- Experience with AI agent development frameworks, agentic solutions, and patterns
+
+- At least 1 year of hands-on experience building LLM-based products
+
+**Nice to have**
+
+- Hands-on experience with LLM fine-tuning, prompt optimization, and evaluation
+
+- Familiarity with voice processing technologies (STT, TTS)
+
+- Familiarity with SIP and WebRTC protocols
+
+Pay: $61,000.00-$177,000.00 per year
+
+Work Location: Remote"
+5312f773c3bfe6e3,Data Engineer - Databricks & PySpark - Remote - USA,FullStack,"Miami, FL, USA",1,,2026-12-29,"[""linkedin""]",https://www.linkedin.com/jobs/view/4499476013,,51,"Free scorer: your resume shows 2 of 11 listed skills (Python, AWS).","[""SQL"", ""Databricks"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""GCP"", ""Agile"", ""Scrum""]",new,2026-12-29T20:43:58+00:00,2026-12-29T20:45:21+00:00,"[""Python"", ""AWS""]",,mid,li-4499476013,linkedin,"**About FullStack**
+FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence.
+  
+  
+**We’re Most Proud Of**
+
+* Offering life-changing career opportunities to talented software professionals across the Americas.
+* Building highly-skilled software development teams for hundreds of the world’s greatest companies.
+* Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users.
+* Our 4.1-star rating on GlassDoor.
+* Our client Net Promoter Score of 68, twice the industry average.
+
+**The Position**
+We're Looking To Hire a Data Engineer Specializing In Databricks And PySpark To Join Our Team. You'll Work With Our Incredible Clients In One Of Two Ways
+  
+  
+
+* Team Augmentation: You will integrate directly into our client's team and work alongside their existing designers and engineers daily.
+* Design & Build: You will work on a FullStack product team to build and deliver a product to our clients.
+
+**What We're Looking For**
+
+* 3+ years of professional experience in data engineering, building and maintaining production-scale data pipelines and cloud data platforms.
+* Has designed, built, and optimized production ETL/ELT pipelines and medallion architectures using Databricks, PySpark, and Delta Lake.
+* Has written and tuned production SQL queries and Python data processing scripts for large-scale datasets.
+* Has deployed and managed cloud data workflows on at least one major cloud provider (AWS, Azure, or GCP).
+* Has implemented data governance, access controls, or automated data quality testing in a production lakehouse or warehouse environment.
+* Intermediate English or higher is required. Advanced English is a plus.
+* Bachelor's or technical degree in a related field (completed or in progress).
+* Ability to work through new and difficult issues and contribute to libraries as needed.
+* Ability to create and maintain continuous integration and delivery of applications.
+* Forensic attention to detail.
+* A positive mindset and a can-do attitude.
+* Experience working on Agile/Scrum teams.
+* Meaningful experience working on large, complex systems.
+* Ability to take extreme ownership over your work. Every day is a challenge to ensure you are performing to the expectations you and your team have agreed upon.
+* Ability to identify with the goals of FullStack's clients, and dedicate yourself to delivering on the commitments you and your team make to them.
+
+**Work Authorization Requirements**
+
+* Applicants must be legally authorized to work in the United States. FullStack Labs is unable to sponsor or take over sponsorship of an employment visa for this position.
+* FullStack Labs is an equal opportunity employer. We do not discriminate on the basis of citizenship status, immigration status, or national origin, or any other protected characteristic. FullStack Labs participates in E-Verify.
+
+**What We Offer**
+
+* Competitive Salary.
+* Paid Time Off (vacation, sick leave, parental leave, holidays).
+* 100% remote work.
+* The ability to work with leading startups and Fortune 500 companies.
+* Health, dental, and vision insurance.
+* 401(k) w/ 4% match.
+* Ample opportunity for career advancement.
+* Continuing education opportunities.
+
+FullStack is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, or Veteran status.
+  
+  
+Learn more about our Applicants Privacy Notice."
+13af206f69cd21d4,Data Engineer - Databricks & PySpark - Remote - USA,FullStack,"Salt Lake City, UT, USA",1,,2026-12-29,"[""linkedin""]",https://www.linkedin.com/jobs/view/4499452882,,51,"Free scorer: your resume shows 2 of 11 listed skills (Python, AWS).","[""SQL"", ""Databricks"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""GCP"", ""Agile"", ""Scrum""]",new,2026-12-29T20:43:58+00:00,2026-12-29T20:45:21+00:00,"[""Python"", ""AWS""]",,mid,li-4499452882,linkedin,"**About FullStack**
+FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence.
+  
+  
+**We’re Most Proud Of**
+
+* Offering life-changing career opportunities to talented software professionals across the Americas.
+* Building highly-skilled software development teams for hundreds of the world’s greatest companies.
+* Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users.
+* Our 4.1-star rating on GlassDoor.
+* Our client Net Promoter Score of 68, twice the industry average.
+
+**The Position**
+We're Looking To Hire a Data Engineer Specializing In Databricks And PySpark To Join Our Team. You'll Work With Our Incredible Clients In One Of Two Ways
+  
+  
+
+* Team Augmentation: You will integrate directly into our client's team and work alongside their existing designers and engineers daily.
+* Design & Build: You will work on a FullStack product team to build and deliver a product to our clients.
+
+**What We're Looking For**
+
+* 3+ years of professional experience in data engineering, building and maintaining production-scale data pipelines and cloud data platforms.
+* Has designed, built, and optimized production ETL/ELT pipelines and medallion architectures using Databricks, PySpark, and Delta Lake.
+* Has written and tuned production SQL queries and Python data processing scripts for large-scale datasets.
+* Has deployed and managed cloud data workflows on at least one major cloud provider (AWS, Azure, or GCP).
+* Has implemented data governance, access controls, or automated data quality testing in a production lakehouse or warehouse environment.
+* Intermediate English or higher is required. Advanced English is a plus.
+* Bachelor's or technical degree in a related field (completed or in progress).
+* Ability to work through new and difficult issues and contribute to libraries as needed.
+* Ability to create and maintain continuous integration and delivery of applications.
+* Forensic attention to detail.
+* A positive mindset and a can-do attitude.
+* Experience working on Agile/Scrum teams.
+* Meaningful experience working on large, complex systems.
+* Ability to take extreme ownership over your work. Every day is a challenge to ensure you are performing to the expectations you and your team have agreed upon.
+* Ability to identify with the goals of FullStack's clients, and dedicate yourself to delivering on the commitments you and your team make to them.
+
+**Work Authorization Requirements**
+
+* Applicants must be legally authorized to work in the United States. FullStack Labs is unable to sponsor or take over sponsorship of an employment visa for this position.
+* FullStack Labs is an equal opportunity employer. We do not discriminate on the basis of citizenship status, immigration status, or national origin, or any other protected characteristic. FullStack Labs participates in E-Verify.
+
+**What We Offer**
+
+* Competitive Salary.
+* Paid Time Off (vacation, sick leave, parental leave, holidays).
+* 100% remote work.
+* The ability to work with leading startups and Fortune 500 companies.
+* Health, dental, and vision insurance.
+* 401(k) w/ 4% match.
+* Ample opportunity for career advancement.
+* Continuing education opportunities.
+
+FullStack is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, or Veteran status.
+  
+  
+Learn more about our Applicants Privacy Notice."
+61cbb4528e0f948a,Python Developer – SAS to Python Migration,"Astra-North Infoteck Inc.  ~ Conquering today’s challenges, achieving tomorrow’s vision!","Toronto, Ontario, Canada",0,,2026-12-29,"[""linkedin""]",https://www.linkedin.com/jobs/view/4506232900,,69,"Free scorer: your resume shows 3 of 6 listed skills (Python, Git, Linux).","[""SQL"", ""Redshift"", ""Unit Testing""]",new,2026-12-29T20:41:26+00:00,2026-12-29T20:45:21+00:00,"[""Python"", ""Git"", ""Linux""]",,mid,li-4506232900,linkedin,"**Python Developer – SAS to Python Migration**
+
+**Location: Toronto, ON**
+
+**Work Arrangement: Hybrid - 2 Days Onsite per Week**
+
+**Employment Type: Contract**
+
+**Duration: 12 Months (Renewable)**
+
+**Rate: CAD 55/hr Inc.**
+Skills: Digital : Python:Database Administration (DBMS):Unix / Linux Basics and Commands Experience Required: 6-8
+  
+  
+Role Descriptions:
+  
+Support U.S. Banking SAS decommissioning program by migrating legacy SAS-based workloads to Anaconda/Python.
+  
+Analyze business and technical requirements and design scalable Python-based solutions.
+  
+Interpret and migrate existing SAS programs| datasets| and analytical processes to Python environments.
+  
+Develop| test| and maintain high-quality Python applications| scripts| and automation solutions.
+  
+Build and support Unix/Linux-based automation and data-processing pipelines using scripting and CRON scheduling.
+  
+Work with relational databases| including Netezza and Redshift| and develop efficient SQL-based data processing solutions.
+  
+Optimize applications for performance| scalability| reliability| and code quality while maintaining documentation and source code using Git/GitHub.
+  
+Collaborate with business stakeholders| developers| and infrastructure teams to support migration and modernization objectives| targeting migration or retirement of active SAS workloads by December 2027.
+  
+  
+Top 3 Required Skills:
+  
+Python / Anaconda and SAS| including SAS-to-Python migration experience SQL and Databases| including Netezza and Redshift Linux/Unix scripting and CRON scheduling
+  
+  
+Top 3 Preferred Skills:
+  
+SAS Enterprise Guide and JupyterHub
+  
+GitHub and GitHub Copilot
+  
+Unit testing| debugging| code optimization| and automation development"
+84a7c12de93fe635,Data Platform Engineer,Shift4,"Toronto, Canada",0,"CAD 71,600 - 109,000 /yearly",2026-12-28,"[""glassdoor"", ""indeed""]",https://www.glassdoor.ca/job-listing/j?jl=1010365295189,https://shift4payments.wd108.myworkdayjobs.com/Shift4_External_CareerSite/job/Toronto-ON-Office/Data-Platform-Engineer_JR0000799,53,"Free scorer: your resume shows 4 of 18 listed skills (Python, AWS, S3, Docker).","[""MySQL"", ""Snowflake"", ""Kafka"", ""RabbitMQ"", ""SQS"", ""Data Modeling"", ""Terraform"", ""Ansible"", ""CI/CD"", ""Prometheus"", ""Grafana"", ""Datadog"", ""System Design"", ""Security""]",new,2026-12-28T23:17:26+00:00,2026-12-28T23:17:27+00:00,"[""Python"", ""AWS"", ""S3"", ""Docker""]",,mid,gd-1010365295189,glassdoor,"Shift4 (NYSE: FOUR) is boldly redefining commerce by simplifying complex payments ecosystems across the world. As the leader in commerce-enabling technology, Shift4 powers billions of transactions annually for hundreds of thousands of businesses in virtually every industry. For more information, visit www.shift4.com.
 
 Shift4 is seeking a **Data Platform Engineer** to join our Data Platform team and build, maintain, and optimize the pipelines that move data from our production systems into our analytics warehouse. Today, our infrastructure uses Amazon ECS services and SQS queues to replicate data from Aurora MySQL into Snowflake, with plans to expand to additional data sources and consumers as our platform evolves.
 
@@ -7129,7 +7327,7 @@ Qualifications:
 Company Description:
 
 Since 2006, Porter Airlines has been elevating the experience of economy air travel for every passenger, providing genuine hospitality with style, care and charm. Porter’s fleet of Embraer E195-E2 and De Havilland Dash 8-400 aircraft serves North America, including a coast-to-coast domestic Canadian network, the U.S., Mexico, the Caribbean and Central America. Headquartered in Toronto, Porter is an Official 4 Star Airline® in the World Airline Star Rating®. Visit www.flyporter.com or follow @porterairlines on Instagram, Facebook and X."
-631b8227acbf7383,"Senior Data Engineer, Data Platform",EvenUp,"Toronto, ON, Canada",0,"CAD 150,984 - 235,750 /yearly",2026-12-08,"[""indeed""]",https://ca.indeed.com/viewjob?jk=7ce0f51b666b0c55,https://jobs.ashbyhq.com/evenup/685108de-7a6c-4985-8dc6-122087527153?utm_source=qrwm0P0aXz,45,Free scorer: your resume shows 1 of 12 listed skills (Python).,"[""SQL"", ""Snowflake"", ""BigQuery"", ""Airflow"", ""dbt"", ""Dagster"", ""ETL"", ""ELT"", ""Data Modeling"", ""Tableau"", ""Looker""]",new,2026-12-08T02:50:55+00:00,2026-12-08T02:51:11+00:00,"[""Python""]",,senior,in-7ce0f51b666b0c55,indeed,"EvenUp is on a mission to close the justice gap using technology and AI. We empower personal injury lawyers and victims to get the justice they deserve. Our products enable law firms to secure faster settlements, higher payouts, and better outcomes for victims injured through no fault of their own in vehicle collisions, accidents, natural disasters, and more.
+631b8227acbf7383,"Senior Data Engineer, Data Platform",EvenUp,"Toronto, ON, Canada",0,"CAD 150,984 - 235,750 /yearly",2026-12-08,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=7ce0f51b666b0c55,https://jobs.ashbyhq.com/evenup/685108de-7a6c-4985-8dc6-122087527153?utm_source=qrwm0P0aXz,45,Free scorer: your resume shows 1 of 12 listed skills (Python).,"[""SQL"", ""Snowflake"", ""BigQuery"", ""Airflow"", ""dbt"", ""Dagster"", ""ETL"", ""ELT"", ""Data Modeling"", ""Tableau"", ""Looker""]",new,2026-12-08T02:50:55+00:00,2026-12-08T02:51:11+00:00,"[""Python""]",,senior,in-7ce0f51b666b0c55,indeed,"EvenUp is on a mission to close the justice gap using technology and AI. We empower personal injury lawyers and victims to get the justice they deserve. Our products enable law firms to secure faster settlements, higher payouts, and better outcomes for victims injured through no fault of their own in vehicle collisions, accidents, natural disasters, and more.
 
 We are one of the fastest-growing vertical SaaS companies in history, and we are just getting started. EvenUp is backed by top VCs, including Bessemer Venture Partners, Bain Capital Ventures, SignalFire, and Lightspeed. We are looking to expand our team with talented, driven, and collaborative individuals who seek to have a lasting impact. Learn more at www.evenuplaw.com.
 
