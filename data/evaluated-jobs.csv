@@ -1,4 +1,353 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+b92cd6302da04293,"Data Engineer II, TMAT Data Engineering",Amazon.com,"Toronto, ON, Canada",0,"CAD 103,300 - 172,600 /yearly",2026-12-30,"[""indeed""]",https://ca.indeed.com/viewjob?jk=20c1badb0b23037a,https://www.amazon.jobs/jobs/10639546/data-engineer-ii-tmat-data-engineering?cmpid=DA_INAD200785B,69,"Free scorer: your resume shows 4 of 8 listed skills (Python, AWS, Lambda, S3).","[""Java"", ""Scala"", ""Node.js"", ""Redshift""]",new,2026-12-30T23:41:43+00:00,2026-12-30T23:41:58+00:00,"[""Python"", ""AWS"", ""Lambda"", ""S3""]",,mid,in-20c1badb0b23037a,indeed,"**DESCRIPTION**
+---------------
+
+As a Data Engineer on the Network Design team, you'll architect the data infrastructure behind how Amazon moves millions of packages across the US every day. You'll design and implement scalable data pipelines and models that fuel network optimization — powering decisions on speed, cost, quality, and sustainability. From building real-time data solutions to establishing governance frameworks, your work will directly shape the supply chain that delivers for hundreds of millions of customers.  
+  
+You'll operate at the intersection of data engineering and network planning, translating complex logistics problems into elegant, automated solutions. This is a high-visibility role where your technical contributions drive measurable business outcomes — faster deliveries, lower costs, and a more sustainable transportation network.  
+  
+Key job responsibilities  
+Design and implement data pipelines for the different Network design programs.  
+Develop foundational data infrastructure for the network design models to enable faster and automated runs of underlying models, with automated end to end data flows.  
+Identify the business needs for design scenario analysis, formulate data architecture strategies, and develop a user-friendly platform for NDPE program managers to perform what-if analysis.  
+Define the data engineering processes that leverage various AWS services to improve accessibility, redundancy, data integrity, AWS services costs, and storage requirements.  
+Develop the high quality solutions for the faster development of the products/models that solve the business needs in a scalable format, while also anticipating future requirements  
+Collaborate with Research/Applied Scientists, Data Engineers, BIEs, Data Scientists and Product/Program Managers to understand the business and technical requirements, and make decisions that help make the products/programs smoother.  
+Lead the technical design of the data infrastructure with strong coding skills (preferable in python), code deployment and code maintenance.  
+  
+A day in the life  
+We're the Data Engineering team within Amazon's NATS Transportation organization — the people behind how millions of packages move across the US supply chain. We partner cross-functionally to build innovative connectivity solutions and deliver data-driven strategies that optimize network performance for speed, cost, quality, and sustainability. Our work spans three focus areas: Cost Governance, High Velocity Event Planning (think Prime Day), and Strategic Organizational Initiatives. If you're energized by solving complex logistics challenges at massive scale with real-world impact, this is the team for you.  
+  
+About the team  
+Your days will be dynamic and high-impact. You might start the morning modeling network topology to improve how packages flow coast-to-coast, then shift to collaborating with cross-functional partners on a connectivity solution that shaves hours off delivery times. Some days you'll build recommendations to reduce carbon footprint; others, you'll plan for peak events at unprecedented scale. You'll tackle long-term planning, drive ""Think Big"" innovations in automation and containerization, and see your work directly shape the customer experience for hundreds of millions of customers worldwide.
+
+**BASIC QUALIFICATIONS**
+------------------------
+
+* Experience in data engineering
+* Experience with AWS technologies like Redshift, S3, AWS Glue, EMR, Kinesis, FireHose, Lambda, and IAM roles and permissions
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* Experience in at least one modern scripting or programming language, such as Python, Java, Scala, or NodeJS
+
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The base salary range for this position is listed below. As a total compensation company, Amazon's package may include other elements such as sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon offers comprehensive benefits including health insurance (medical, dental, vision, prescription, basic life & AD&D insurance), Registered Retirement Savings Plan (RRSP), Deferred Profit Sharing Plan (DPSP), paid time off, and other resources to improve health and well-being. We thank all applicants for their interest, however only those interviewed will be advised as to hiring status.
+
+  
+CAN, ON, Toronto - 103,300.00 - 172,600.00 CAD annually"
+55bacf6b1bb1e095,Data Engineer,Cognizant,"Toronto, ON, Canada",0,"CAD 60,000 - 85,500 /yearly",2026-12-29,"[""indeed""]",https://ca.indeed.com/viewjob?jk=5b55372f6262c5ed,https://careers.cognizant.com/global-en/jobs/00071664771/data-engineer/,52,"Free scorer: your resume shows 3 of 15 listed skills (Python, REST, AWS).","[""SQL"", ""Snowflake"", ""BigQuery"", ""Redshift"", ""Databricks"", ""Spark"", ""Airflow"", ""ETL"", ""ELT"", ""Azure"", ""GCP"", ""Security""]",new,2026-12-30T23:41:43+00:00,2026-12-30T23:41:58+00:00,"[""Python"", ""REST"", ""AWS""]",,mid,in-5b55372f6262c5ed,indeed,"### **Data engineer**
+
+### **About the role**
+
+We are seeking an experienced Data Engineer with 5–6 years of experience in designing, developing, and maintaining scalable data pipelines and solutions. The ideal candidate will have strong expertise in data integration, ETL processes, cloud technologies, and data warehousing.
+
+### **In this role, you will:**
+
+* Design, develop, and maintain scalable data pipelines and ETL/ELT processes.
+* Build and optimize data models, databases, and data warehouses.
+* Integrate data from multiple sources to support business and analytics needs.
+* Ensure data quality, accuracy, security, and performance.
+* Collaborate with data analysts, architects, and business teams to deliver data solutions.
+* Troubleshoot and optimize existing data workflows.
+
+We strive to provide flexibility wherever possible. Based on this role's business requirements, this is a remote position open to qualified applicants in the Canada. Regardless of your working arrangement, we are here to support a healthy work-life balance through our various wellbeing programs.
+
+The working arrangements for this role are accurate as of the date of posting. This may change based on the project you're engaged in, as well as business and client requirements. Rest assured; we will always be clear about role expectations.
+
+### **What you need to have to be considered**
+
+* 5–6 years of hands-on experience in data engineering.
+* Strong proficiency in SQL and Python.
+* Experience with ETL tools and frameworks such as Apache Airflow, Informatica, or Azure Data Factory.
+* Knowledge of cloud platforms such as AWS, Azure, or Google Cloud.
+* Experience with data warehousing solutions such as Snowflake, Redshift, or BigQuery.
+* Familiarity with Apache Spark, Databricks, and big data technologies.
+* Strong problem-solving, communication, and collaboration skills.
+
+### **Salary and Other Compensation**
+
+Applications will be accepted until December 31, 2026.
+
+The annual salary for this position is between CAD $60,000 - CAD $85,500 depending on experience and other qualifications of the successful candidate.
+
+Benefits: Cognizant offers the following benefits for this position, subject to applicable eligibility requirements:
+
+* Medical/Dental/Vision/Life Insurance
+* Paid holidays plus Paid Time Off
+* Long-term/Short-term Disability
+* Paid Parental Leave
+
+Disclaimer: The salary, other compensation, and benefits information is accurate as of the date of this posting. Cognizant reserves the right to modify this information at any time, subject to applicable law."
+533fe224c698b5e7,Senior Data Engineer (Databricks),Fluent,"Toronto, ON, Canada",1,"CAD 110,000 - 135,000 /yearly",2026-12-30,"[""indeed""]",https://ca.indeed.com/viewjob?jk=aefd939a6f9e6b9f,https://apply.workable.com/j/A1CC05E1A8,59,"Free scorer: your resume shows 5 of 15 listed skills (Python, AWS, Lambda, S3).","[""SQL"", ""Snowflake"", ""BigQuery"", ""Databricks"", ""Kafka"", ""Spark"", ""Data Modeling"", ""Data Warehouse"", ""CI/CD"", ""Networking""]",new,2026-12-30T23:41:40+00:00,2026-12-30T23:41:59+00:00,"[""Python"", ""AWS"", ""Lambda"", ""S3"", ""GitHub Actions""]",,senior,in-aefd939a6f9e6b9f,indeed,"Fluent is building the next generation advertising network, Partner Monetize & Advertiser Acquisition. Our vision is to build an ML/AI first network of advertisers and publishers to achieve a common objective, elevating relevancy in E-commerce for everyday shoppers.
+
+As a Senior Data Engineer on Fluent's Data Engineering team, you will bring your Databricks development expertise to build the data products that power Fluent's business lines. You will translate raw data and business requests into reliable, well-modeled, governed data products that our commercial teams, analysts and data scientists rely on every day.
+
+You are known as a strong and efficient senior IC Data Engineer, with the ability to lead the design of engineering solutions, data modeling, and architecture. You are familiar with the Databricks Lakehouse and how to work backwards from translating business requirements into engineering solutions. You are considered an expert in Python, SQL, Spark, and AI development.
+
+You will work closely with Data Engineering, Data Science, Product, and business stakeholders to build and operate high-impact data solutions, with the autonomy to take a request from ambiguous ask to production. This role is fully Remote in Canada, with occasional travel to NYC.
+
+**What You'll Do:**
+
+* Majority of the role will be data engineering: tables, views, jobs/pipelines, and orchestration within the Databricks environment, following Fluent's data model and architecture best practices. You will lead by example in elevating standards across testing, code repository, CI/CD, and naming conventions.
+* Support the existing migration from the Lambda and Athena data stack to Databricks, rebuilding pipeline logic as tested, governed tables and retiring what is no longer needed.
+* Lead the design and build of production pipelines and data products on Databricks, from ingestion through curated, governed tables.
+* Investigate and leverage Databricks' latest capabilities for real-time processing and operational workloads, such as Spark Structured Streaming and Lakeflow Declarative Pipelines.
+* Contribute to and maintain a high-quality codebase with comprehensive data observability, metadata standards, and best practices, including compliant handling of consumer data in line with Fluent's data privacy standards.
+* Apply AI-assisted development practices, using tools such as Claude Code, to accelerate pipeline development, testing, and documentation, while upholding Fluent's engineering and data quality standards.
+* Partner directly with the Data Engineering team, Data Science, and business stakeholders to define business requests, challenge ambiguity, and translate them into functional requirements and technical designs.
+* Work with offshore consultants who know the current code: review their work for soundness and scale, give clear technical direction, and help set what they build next.
+* Raise the engineering standard by adding tests, alerting, review gates on deploys, and proper secrets handling where they are missing.
+* Review code and designs, mentor other engineers, and help set technical direction for the team.
+* Keep track of emerging tech and trends within the Databricks ecosystem.
+* Share your knowledge by giving brown bags, tech talks, and evangelizing appropriate tech and engineering best practices.
+* Empower internal teams by providing communication on architecture, execution plans, releases, and training.
+
+  
+**Requirements**  
+
+* Bachelor's or Master's degree in computer science or related field.
+* 6+ years of industry experience in Data Engineering, including expertise in SQL, Python, Spark, and distributed processing.
+* 3+ years of experience with Databricks environment leveraging Data Engineering and Data Warehousing features such as Jobs & Workflows, Notebooks, Unity Catalog, and Delta Lake.
+* Strong foundation in database design, data structures, and algorithms.
+* Experience ingesting and processing streaming data from Kafka (for example with Spark Structured Streaming) in production.
+* Prior experience leading or supporting a large-scale migration effort, such as moving from traditional relational databases (RDBMS) to a modern big data warehouse like Databricks, Google BigQuery or Snowflake, while keeping production stable.
+* Proven ability to work independently with business stakeholders, gather and validate requirements, and own work from ask to delivery.
+* Experience using AI coding assistants (e.g., Claude Code, GitHub Copilot) as part of a modern engineering workflow.
+* Nice to have: familiarity with Databricks emerging technologies and latest offerings such as: Genie, Lakebase, AI/BI Dashboards, Databricks Apps, AI Gateway, Customer Lake.
+* Nice to have: AWS experience with Lambda, S3, Glue, Athena, and IAM.
+* Nice to have: Lake Formation or Unity Catalog governance.
+* Nice to have: CircleCI or GitHub Actions for deployments.
+* Nice to have: prior experience in a support-oriented or stakeholder-facing data engineering role, in digital marketing, ad-tech, or media/advertising, and/or in building or maintaining identity graphs.
+
+**About Us**
+
+Fluent, Inc (NASDAQ: FLNT) is a leader in customer acquisition, leveraging its direct response expertise to drive engagement and power discovery for leading brands. Backed by proprietary data science, Fluent connects data-rich consumers to targeted offers, allowing them to find new opportunities, content, and products that enhance their lives. Established in 2010, and headquartered in New York City, Fluent's team of experts have invested over $1B in media across its digital media portfolio to build a global audience available through 500+ DSPs, DMPs, online publishers, and programmatic platforms. For more information, visit https://www.fluentco.com/
+
+  
+  
+**Benefits**
+
+At Fluent, we like what we do, and we like who we do it with. Our team is a tight-knit crew of go-getters; we love to celebrate our successes! When we are not eating, working out, or planning parties, Fluent folks can be found participating in recreational sports leagues, networking with She Runs It, and bonding with across teams during quarterly outings to baseball games, fancy dinners, and pizza-making classes. And we have all the practical benefits, too…
+
+* Competitive compensation
+* Ample career and professional growth opportunities
+* Health, dental, and vision insurance
+* Pre-tax savings plans and transit/parking programs
+* 401K with competitive employer match
+* Volunteer and philanthropic activities throughout the year
+* Educational and social events
+* The amazing opportunity to work for a high-flying performance marketing company!
+
+Salary Range: $110,000 to $135,000 CAD plus competitive bonus - The base salary range represents the low and high end of the Fluent salary range for this position. Actual salaries will vary depending on factors including but not limited to location, experience, and performance.
+
+Candidates may be at risk of targeting by malicious actors seeking personal information. Fluent recruiters will only reach out via LinkedIn or email with an @fluentco.com domain. Any outreach by Fluent via other sources (e.g. text, other domains etc) should be ignored.
+
+At Fluent, we are committed to building and fostering an environment where our employees feel included, valued, and heard. We are an equal opportunity employer and do not discriminate based on age, color, ability, national origin, race, religion, sex, or sexual orientation. Not only are these provisions protected by law, embracing differences is what makes Fluent so great. We pride ourselves on our inclusive and accessible workplace. If you need any accommodations during the interview process to make it work for you, let us know."
+4a4338f3e65ba5b0,"Senior Backend Engineer, Road Safety & Telematics",Lyft,"Toronto, ON, Canada",0,"CAD 136,000 - 170,000 /yearly",2026-12-30,"[""indeed""]",https://ca.indeed.com/viewjob?jk=3c372cc0a76a103d,https://grnh.se/q9s8iae72us,61,"Free scorer: your resume shows 4 of 11 listed skills (Python, AWS, S3, Distributed Systems).","[""SQL"", ""Microservices"", ""Databricks"", ""Spark"", ""Airflow"", ""ETL"", ""Kubernetes""]",new,2026-12-30T23:41:37+00:00,2026-12-30T23:41:59+00:00,"[""Python"", ""AWS"", ""S3"", ""Distributed Systems""]",,senior,in-3c372cc0a76a103d,indeed,"At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.
+
+We are looking for a Senior Backend Software Engineer to join our Road Safety & Telematics team. At Lyft, Telematics data is used to make Lyft safer by reducing the frequency and severity of accidents, which in turn also makes Lyft more affordable for riders and a better way to earn a living for drivers. The Telematics team acts as a platform team that processes petabytes of mobile sensor data (millisecond-level IMU, gyroscope, and GPS signals) through a series of DAG-based transformations and ML model inferences to detect harsh driving events and convert them into normalized risk features that other Lyft services consume.
+
+In this role, you will own Telematics services end to end, from design and build through operation and continuous improvement, as we grow our rider and realtime telematics capabilities. Our technology stack runs on AWS, Kubernetes, Spark, and Apache Airflow. You will partner with a diverse set of technical and non-technical stakeholders, including data scientists, actuarial and insurance teams, product management, operations, and backend and data engineers across geos, to build risk-aware products that rank and reward safe drivers, help off-board unsafe ones, notify drivers in real time, and give claims agents the tools to understand exactly what happened in a ride. You'll own both the services and the data pipelines behind our telematics platform, from realtime processing to batch jobs in Airflow, Spark and Databricks, turning raw telematics data into safety signals that riders, drivers and partners rely on.
+
+If you are a seasoned engineer who enjoys owning services end to end, raising the engineering bar, and bringing technical and non-technical partners together around a shared plan, you will thrive on our team!
+
+You can read about some of the products that Telematics powers in this blog post: https://www.lyft.com/blog/posts/lyfts-impact-on-road-safety
+
+**Responsibilities:**
+---------------------
+
+* Own one or more Telematics services end to end: design, build, deploy, operate, and evolve them over time, with clear standards for reliability, latency, and cost
+* Lead the technical direction of large, cross-team projects, from tech spec and design review through delivery, with a focus on high quality and reliability
+* Drive continuous improvement of the services you own: define service level objectives, improve observability and alerting, reduce tech debt and operating costs, and make data-driven tradeoffs on performance and scale
+* Help evolve our platform for rider and realtime telematics use cases, reducing latency, simplifying, and improving the accuracy of both our back-end and on-device models that predict accidents before they happen
+* Partner with Data Scientists to productionize models that turn raw sensor signals into harsh-event detection and risk features, and set the patterns for serving, versioning, and monitoring them in production
+* Work with diverse technical and non-technical stakeholders (product, data science, actuarial and insurance, operations, safety, legal and privacy, and partner engineering teams) to turn ambiguous problems into clear requirements, designs, and roadmaps
+* Be a reliable source of risk insights for teams across Lyft, from driver ranking and safety rewards to accident claims resolution and insurance strategy, and explain technical tradeoffs clearly to non-technical audiences
+* Mentor and unblock engineers on the team, raise the engineering bar through code and design reviews, and foster a collaborative and efficient work environment
+* Apply the latest AI tools to boost engineering and business productivity, sharing what you learn with the team
+* Participate in and help improve our team's on-call rotation, lead incident response and postmortems for the services you own, and support other teams in mitigating customer-impacting events
+
+**Experience:**
+---------------
+
+* 8+ years of software engineering industry experience, with a strong focus on backend systems
+* 5+ years of hands-on data engineering experience building and operating production ETL pipelines, including Airflow DAGs and Spark jobs on Databricks, with ownership of data quality, reliability and cost
+* A track record of owning production services end to end, from design and launch through operation, reliability, and continuous improvement
+* Deep experience designing, building, and operating large-scale distributed systems, including defining API schemas and developing backend services in a microservices environment
+* Experience leading technical designs and tech specs for cross-team projects, and driving them to completion in ambiguous environments
+* Experience with observability, service level objectives, incident management, and improving the cost and performance of production systems
+* Experience running large batch processing jobs with Spark or other large-scale compute architectures, and with S3, Presto, Parquet, and Databricks
+* Experience and/or interest in low-latency or realtime data processing
+* Experience and/or interest in serving, versioning, and monitoring ML models in production environments
+* Expertise in Python, AWS, and SQL
+* Experience mentoring engineers and raising the bar on engineering practices
+* You are a great communicator who works well with both technical and non-technical stakeholders, and can advocate for your proposals while also empathizing with your cross-functional teammates' goals and priorities
+* You collaborate well with a geographically distributed team
+
+**Benefits:**
+-------------
+
+* Extended health and dental coverage options, along with life insurance and disability benefits
+* Mental health benefits
+* Family building benefits
+* Child care and pet benefits
+* Access to a Lyft funded Health Care Savings Account
+* RRSP plan with company match to help save for your future
+* In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to take off as much time as they need (with manager approval). Hourly team members get 15 days paid time off, with an additional day for each year of service
+* Lyft is proud to support new parents with 18 weeks of paid time off, designed as a top-up plan to complement provincial programs. Biological, adoptive, and foster parents are all eligible.
+* Subsidized commuter benefits and Lyft ride credits
+
+Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind. Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request.
+
+Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule — Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. Additionally, hybrid roles have the flexibility to work from anywhere for up to 4 weeks per year. #Hybrid
+
+The expected base pay range for this position in the Toronto area is CAD $136,000 - CAD $170,000, not inclusive of potential equity offering, bonus or benefits. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.
+
+Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.
+
+This job fills an existing vacancy."
+3e2af40fc26207f8,Senior Data Engineer (Contract),EBF,"Toronto, ON, Canada",0,CAD 105 /hourly,2026-12-30,"[""indeed""]",https://ca.indeed.com/viewjob?jk=a43cc2353c0bbb5e,,53,"Free scorer: your resume shows 2 of 9 listed skills (Python, Git).","[""SQL"", ""Databricks"", ""Spark"", ""PySpark"", ""Data Warehouse"", ""Azure"", ""Security""]",new,2026-12-30T23:41:31+00:00,2026-12-30T23:41:59+00:00,"[""Python"", ""Git""]",,senior,in-a43cc2353c0bbb5e,indeed,"on behalf of our client on Public Sector. we are looking for contract **: Senior Software Developer – Data**
+
+**Duration:** 9 months
+
+**Work Mode:** Hybrid, 2-3 Days onsite a week.
+
+**Must Haves:**
+
+Design and implement scalable data pipelines using Azure Data Factory, Azure Synapse Analytics, and Databricks to ingest, transform, process, and store structured and unstructured data.
+
+· Develop and maintain data engineering solutions using Python, PySpark, SQL, Apache Spark, and Delta Lake, supporting large-scale data processing and analytics.
+
+· Design and implement data ingestion, transformation, and orchestration workflows using Databricks Lakeflow Connect, Lakeflow Spark Declarative Pipelines, Lakeflow Jobs, and Databricks Workflows.
+
+· Develop and optimize batch and incremental data processing solutions using Databricks Auto Loader, Delta Lake, and Structured Streaming.
+
+**Job Description**
+
+a Senior Data Engineer who will provide data engineering capabilities, including data extraction, storage, retention, cataloguing, classification, modelling, cleansing, staging, aggregation, and summarization.
+
+The successful candidate will design, develop, and maintain scalable data engineering solutions using Microsoft Azure, Databricks, Python, PySpark, SQL, Apache Spark, and Delta Lake.
+
+The role will support existing PRESTO data platforms while contributing to the modernization of data engineering solutions, enabling reliable data integration, business intelligence, analytics, and reporting.
+
+The Senior Data Engineer will collaborate with technical teams, business stakeholders, and external vendors to deliver scalable, efficient, secure, and maintainable data solutions.
+
+**Responsibilities**
+
+· Design and implement scalable data pipelines using Azure Data Factory, Azure Synapse Analytics, and Databricks to ingest, transform, process, and store structured and unstructured data.
+
+· Develop and maintain data engineering solutions using Python, PySpark, SQL, Apache Spark, and Delta Lake, supporting large-scale data processing and analytics.
+
+· Design and implement data ingestion, transformation, and orchestration workflows using Databricks Lakeflow Connect, Lakeflow Spark Declarative Pipelines, Lakeflow Jobs, and Databricks Workflows.
+
+· Develop and optimize batch and incremental data processing solutions using Databricks Auto Loader, Delta Lake, and Structured Streaming.
+
+· Design and maintain scalable data warehouse and lakehouse architectures, including Bronze, Silver, and Gold data layers, to support enterprise reporting and analytics.
+
+· Develop and maintain Databricks notebooks, SQL queries, stored procedures, data transformation processes, and reusable data engineering components.
+
+· Implement and manage data governance, access controls, metadata, and data lineage using Databricks Unity Catalog and applicable Azure security services.
+
+· Develop and optimize Databricks SQL workloads, Delta tables, and Apache Spark processing to improve data processing performance, reliability, and cost efficiency.
+
+· Support the development and deployment of data engineering solutions using Databricks Declarative Automation Bundles (formerly Databricks Asset Bundles), Git, Azure DevOps, and continuous integration and deployment practices.
+
+· Support data platform modernization initiatives, including the evaluation, migration, and integration of existing Azure-based data processing solutions with Databricks.
+
+· Perform and support data analysis, forecasting, predictive modelling, and optimization.
+
+· Support end-user needs through the development of training materials, technical resources, and responses to ad hoc requests.
+
+· Provide expertise in data custodian activities, including maintaining metadata and data lineage documentation, implementing data quality policies defined by data owners and stewards, and working with third-party providers to ensure adherence to enterprise data governance policies.
+
+· Provide subject matter expertise and consultation to senior management and stakeholders on technical and data-related issues, supporting evidence-based decision-making.
+
+· Lead technical analysis, solution design, development, coding, testing, debugging, implementation, and documentation, with strong technical knowledge of data engineering and application development practices.
+
+· Translate business requirements into technical specifications, clearly communicate complex technical topics to nontechnical audiences, and work effectively with support teams, user communities, and application development groups.
+
+· Facilitate collaboration with developers, solution architects, product owners, product teams, and external vendors to deliver data engineering and analytics solutions.
+
+· Design, build, and deploy business intelligence solutions, including reporting tools, database queries, data models, visualizations, and reports, while evaluating and improving existing business intelligence systems.
+
+· Develop and implement data validation, reconciliation, monitoring, and error-handling processes to ensure data accuracy, completeness, and reliability.
+
+· Investigate and resolve data processing issues, performance bottlenecks, and data quality discrepancies across Azure and Databricks platforms.
+
+· Support production data engineering solutions, including pipeline monitoring, troubleshooting, performance optimization, incident resolution, and operational improvements.
+
+· Identify business needs, technical challenges, risks, and opportunities; apply data privacy requirements, manage data ownership, and acquire data through appropriate integration methods.
+
+Job Type: Fixed term contract
+
+Pay: From $105.00 per hour
+
+Ability to commute/relocate:
+
+* Toronto, ON: reliably commute or plan to relocate before starting work (preferred)
+
+Work Location: Hybrid remote in Toronto, ON"
+440290d81062a7e1,Big Data Engineer (Enterprise Data & Advanced Analytics),Kaizen Technologies,"Toronto, Ontario, Canada",0,,2026-12-29,"[""linkedin""]",https://www.linkedin.com/jobs/view/4507315285,,49,"Free scorer: your resume shows 2 of 15 listed skills (Python, AWS).","[""Java"", ""Scala"", ""SQL"", ""Kafka"", ""Spark"", ""Hadoop"", ""ETL"", ""Data Modeling"", ""Tableau"", ""Power BI"", ""Machine Learning"", ""Azure"", ""GCP""]",new,2026-12-30T23:41:27+00:00,2026-12-30T23:41:59+00:00,"[""Python"", ""AWS""]",,mid,li-4507315285,linkedin,"Job Requirements Big Data Engineer (Enterprise Data & Advanced Analytics)
+
+Location: PCS CA~TORONTO
+
+Years of Experience: 5-7 Years
+
+Job Summary:
+
+We are seeking a skilled Big Data Engineer with a strong background in backend/API development to join our Enterprise Data & Advanced Analytics team.
+
+The ideal candidate will have a proven track record in data engineering, focusing on building robust data pipelines and APIs that support advanced analytics initiatives.
+
+This role requires a deep understanding of big data technologies and a passion for transforming data into actionable insights.
+
+Responsibilities:
+
+Design, develop, and maintain scalable data pipelines and APIs to support data ingestion, processing, and storage.
+
+Collaborate with data scientists and analysts to understand data requirements and deliver high-quality data solutions.
+
+Implement data quality checks and monitoring processes to ensure data integrity and reliability.
+
+Optimize existing data workflows and troubleshoot performance issues.
+
+Stay updated with the latest big data technologies and best practices to continuously improve data engineering processes.
+
+Mandatory Skills:
+
+Strong experience in data engineering, including ETL processes and data modeling.
+
+Proficiency in programming languages such as Python, Java, or Scala
+
+Hands-on experience with big data technologies such as Hadoop, Spark, or Kafka.
+
+Experience with RESTful API development and integration.
+
+Solid understanding of database systems (SQL and NoSQL).
+
+Preferred Skills:
+
+Familiarity with cloud platforms (AWS, Azure, or Google Cloud).
+
+Experience with data visualization tools (Tableau, Power BI, etc.).
+
+Knowledge of machine learning concepts and frameworks.
+
+Strong problem-solving skills and ability to work in a fast-paced environment.
+
+Qualifications:
+
+Bachelor's degree in Computer Science, Engineering, or a related field.
+
+7+ years of relevant experience in data engineering or backend development.
+
+Excellent communication and collaboration skills."
 99de1bdd90cc32b4,"Senior Backend Engineer – Python/TypeScript, LLM & AI Agents (Remote)",PSSGlobalTech,"Remote, Canada",1,"CAD 61,000 - 177,000 /yearly",2026-12-29,"[""indeed""]",https://ca.indeed.com/viewjob?jk=68c7c79ba59607b6,,76,"Free scorer: your resume shows 2 of 3 listed skills (Python, LLM).","[""TypeScript""]",new,2026-12-29T20:44:51+00:00,2026-12-29T20:45:21+00:00,"[""Python"", ""LLM""]",,senior,in-68c7c79ba59607b6,indeed,"**About the role**
 
 LyraTalk is a US-based company looking for an experienced backend developer to help build, optimize, and evaluate our software services. You'll work in Python and TypeScript on products powered by LLMs and AI agents. This is a remote position, paid in USD.
@@ -14981,22 +15330,33 @@ You'll thrive in this position if you're analytical, detail-oriented, and passio
 * Data engineering certification (e.g., Databricks Certified Data Engineering Associate or Professional).
 * Prior experience in fintech, capital markets, index data products, or a regulated data environment.
 
-*This position will be located in Toronto and offers the opportunity for a hybrid work environment at least 3 days a week in-office, subject to change, providing flexibility and accessibility for qualified candidates.*
-**Come as You Are**
-Nasdaq is an equal opportunity employer. We welcome applications from candidates of all backgrounds and identities.
-  
-  
-We are committed to fostering an inclusive workplace where diverse perspectives, experiences, and identities are valued and celebrated.
-  
-  
-We ensure that individuals with disabilities are provided with reasonable accommodation throughout the hiring process.
+This position will be located in
+**Toronto**
+and offers the opportunity for a hybrid work environment at least
+**3 days a week in-office**
+, subject to change, providing flexibility and accessibility for qualified candidates.
   
   
 **What We Offer**
 We’re proud to offer a competitive rewards package that is meaningful, recognizes the unique needs of our employees and their families and incentivizes employees for their contribution to Nasdaq’s overall success.
   
   
-The base pay range for this role is $96,000 - $132,000. In addition to base salary, Nasdaq provides a generous annual bonus/commission (short-term incentive), and equity (long-term incentive), comprehensive benefits, and opportunity for growth. Exact compensation may vary based on several job-related factors that are unique to each candidate, including but not limited to: skill set, experience, education/training, business needs and market demands."
+In addition to base salary, Nasdaq provides a generous annual bonus/commission (short-term incentive), and equity (long-term incentive), comprehensive benefits, and opportunity for growth. Exact compensation may vary based on several job-related factors that are unique to each candidate, including but not limited to: skill set, experience, education/training, business needs and market demands.
+  
+  
+The base pay range for this role is
+  
+  
+$98,000 - $167,000 CAD
+  
+  
+Come as You Are
+  
+  
+Nasdaq is an equal opportunity employer. We welcome applications from candidates of all backgrounds and identities. We are committed to fostering an inclusive workplace where diverse perspectives, experiences, and identities are valued and celebrated. We ensure that individuals with disabilities are provided with reasonable accommodation throughout the hiring process.
+  
+  
+To learn how Nasdaq collects and uses your personal data during the recruitment process, please review our Job Applicant Data Protection Notice."
 b1c7cbf1bc56a48a,Python & Talend Developer,Tata Consultancy Services,"Toronto, Ontario, Canada",0,"CAD 90,000 - 100,000 /yearly",2026-11-18,"[""linkedin""]",https://www.linkedin.com/jobs/view/4491865327,,64,"Free scorer: your resume shows 5 of 12 listed skills (Python, REST, PostgreSQL, Git).","[""SQL"", ""SQL Server"", ""Oracle"", ""ETL"", ""ELT"", ""CI/CD"", ""Security""]",new,2026-11-18T21:10:38+00:00,2026-11-18T21:12:04+00:00,"[""Python"", ""REST"", ""PostgreSQL"", ""Git"", ""Linux""]",,mid,li-4491865327,linkedin,"**Inclusion without Exception**
 
 Tata Consultancy Services (TCS) is an equal opportunity employer, and embraces diversity in race, nationality, ethnicity, gender, age, physical ability, neurodiversity, and sexual orientation, to create a workforce that reflects the societies we operate in. Our continued commitment to Culture and Diversity is reflected in our people stories across our workforce and implemented through equitable workplace policies and processes.
