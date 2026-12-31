@@ -1,4 +1,275 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+bf74030e35cebf84,Python and React Full Stack Developer,FINTECH PROFESSIONALS CORP,"Toronto, ON, Canada",0,CAD 90 - 100 /hourly,2026-12-31,"[""indeed""]",https://ca.indeed.com/viewjob?jk=227fce91530225d0,https://fintech-professionals-corp.careerplug.com/j/038zkd8,62,"Free scorer: your resume shows 10 of 27 listed skills (Python, FastAPI, REST, PostgreSQL).","[""Java"", ""TypeScript"", ""SQL"", ""Node.js"", ""React"", ""Microservices"", ""Kafka"", ""GCP"", ""Kubernetes"", ""CI/CD"", ""Agile"", ""Scrum"", ""TDD"", ""Jest"", ""System Design"", ""Security"", ""Networking""]",new,2026-12-31T20:32:00+00:00,2026-12-31T20:32:27+00:00,"[""Python"", ""FastAPI"", ""REST"", ""PostgreSQL"", ""Redis"", ""Celery""]",,mid,in-227fce91530225d0,indeed,"**Official Job Title:** Full Stack Developer - Python, React
+  
+**Location Address:** 44 King Street W 19th Floor - 2-3 days onsite/week (Wed & Thur)
+
+**Subject to change:** 3–4 days onsite may be required based on business needs
+
+**Contract Duration:** 8 months, possibility of extension
+
+**Number of Positions**: 1  
+  
+**Typical Day in Role:**
+
+Technical Delivery & System Design
+
+* Partner with business teams, end users, and product owners to understand needs, perform gap analysis, and translate requirements into actionable designs.
+* Collaborate with Architecture teams to design system components, integrations, and APIs.
+* Deliver high‑quality backend and/or full‑stack features using modern programming languages and frameworks.
+* Design, develop, and maintain Python back-end services using FastAPI, including asynchronous REST APIs, dependency injection, and Pydantic request/response validation.
+* Implement database access using SQLModel or SQLAlchemy, manage schema migrations with Alembic, and optimize PostgreSQL queries.
+* Build reliable services for client profitability, pricing, relationship return calculations, and integrations with enterprise data sources.
+* Develop and deploy secure, observable, containerized application services on Google Cloud Platform (GCP) and Google Kubernetes Engine (GKE).
+* Contribute to scalable API design, asynchronous processing patterns, and resilient integration with third‑party or vendor systems.
+* Design, implement, and optimize relational and non‑relational database schemas (indexing strategies, query tuning, normalization).
+* Participate in system design discussions covering scalability, performance, security, and observability.
+
+Software Development & Quality Engineering
+
+* Write clean, maintainable, production‑ready code following engineering best practices.
+* Build automated tests (unit, integration, functional, performance) and contribute to a strong TDD culture.
+* Create Python unit and integration tests using pytest, including API contract tests, calculation validation, and regression coverage for financial results.
+* Create and maintain CI/CD deployment scripts and pipelines using tools such as the Accelerator pipeline or similar platforms.
+* Refactor legacy components to improve performance, maintainability, and long‑term stability.
+* Improve end‑user experience by designing scalable solutions and handling complex data queries or workflows.
+
+Collaboration & Leadership
+
+* Work closely with cross‑functional teams in an Agile/Scrum environment.
+* Communicate technical concepts clearly to both technical and non‑technical audiences.
+* Provide production support as needed, ensuring high availability and timely root‑cause analysis.
+* Mentor junior engineers, guide best practices, and contribute to continuous team improvement.
+* Lead SCRUM ceremonies or technical discussions when required.
+
+**Must Have Skills:**
+
+* 8+ years of hands‑on experience designing, developing, deploying, and maintaining large‑scale software applications (Strong understanding of software engineering fundamentals, API design, integration patterns, distributed systems, and event‑driven architecture.)
+* Experience with two or more modern programming languages (e.g., Python, Java, TypeScript/Node.js). Hands‑on experience with TypeScript and familiarity with Node.js runtime internals, package management, and performance tuning.
+* Strong proficiency in Python, including object-oriented design, type annotations, asynchronous programming, error handling, and maintainable service architecture.
+* Experience with React (2+ years), including component‑based architecture, hooks, state management, performance optimization techniques (memoization, code splitting, lazy loading), and building reusable UI components.
+* Experience working in an Agile environment with familiarity in TDD and automated testing frameworks (Jest, React Testing Library, Mocha, etc.).
+
+**Nice-To-Have Skills:**
+
+* Experience with **automated deployments**, CI/CD pipelines, and cloud-native delivery.
+* Knowledge of **networking protocols, security principles, and secure coding**.
+* Capital Markets or Financial Services domain experience.
+* Experience with **cloud platforms** (GCP preferred), **Docker**, **Kubernetes**, or container orchestration practices.
+* Experience deploying and operating Python/FastAPI services on GCP/GKE and using Google Cloud SQL for PostgreSQL.
+* Familiarity with financial calculation engines, pricing models, profitability analytics, and auditability of numerical results.
+* Experience with **messaging/queue technologies** such as Kafka, Celery, or Redis.
+* Background building **real-time, high-availability, low-latency systems**.
+* Experience in **multithreading**, concurrency models, or performance tuning.
+* Exposure to microservices architecture, event-driven systems, or micro front-end design.
+* Experience with SQLModel or SQLAlchemy and Alembic for object-relational mapping and database schema migrations (Strong PostgreSQL and SQL skills, including relational schema design, indexing, query tuning, and transactional data handling.)
+* Experience with pytest and automated unit, integration, and API testing for Python applications
+* Hands-on experience with FastAPI for RESTful services, dependency injection, OpenAPI documentation, and request/response validation using Pydantic (Experience with Node.js for back-end development is an asset, including RESTful APIs, asynchronous programming, and modular service design.)
+* Experience building and maintaining solutions on Unix/Linux environments, including shell scripting
+* Exposure to frontend build tooling (Webpack, Vite, Babel), micro front-end concepts, and modern UI design patterns.
+* Recent experience with both relational and NoSQL databases (2+ years), including schema design, indexing, and query optimization.
+
+**Soft Skills Required:**
+
+* Excellent communication, documentation, and presentation skills.
+* Strong collaboration skills—with the ability to influence, give/receive feedback, and work effectively in cross‑functional teams.
+* Strong sense of ownership and commitment to delivering high‑quality software.
+* Curiosity to learn about financial markets and business domains.
+* Ability to manage expectations while upholding engineering best practices.
+
+**Education: University degree in business, or other related fields is required.**
+
+* **Candidate Review & Selection – Interview Process**
+* 1 Round - Pre-screening technical assessment to be sent to candidates ahead of interview – to be completed within 48 hours
+* Technical Team with project team & tech SMEs - 1 hour – Virtual"
+2be63af23a9b0593,"Data Engineer II, TMAT Data Engineering",Amazon,"Toronto, Ontario, Canada",0,,2026-12-31,"[""linkedin""]",https://www.linkedin.com/jobs/view/4507545393,,69,"Free scorer: your resume shows 4 of 8 listed skills (Python, AWS, Lambda, S3).","[""Java"", ""Scala"", ""Node.js"", ""Redshift""]",new,2026-12-31T20:31:56+00:00,2026-12-31T20:32:27+00:00,"[""Python"", ""AWS"", ""Lambda"", ""S3""]",,mid,li-4507545393,linkedin,"**Description**
+As a Data Engineer on the Network Design team, you'll architect the data infrastructure behind how Amazon moves millions of packages across the US every day. You'll design and implement scalable data pipelines and models that fuel network optimization — powering decisions on speed, cost, quality, and sustainability. From building real-time data solutions to establishing governance frameworks, your work will directly shape the supply chain that delivers for hundreds of millions of customers.
+  
+  
+You'll operate at the intersection of data engineering and network planning, translating complex logistics problems into elegant, automated solutions. This is a high-visibility role where your technical contributions drive measurable business outcomes — faster deliveries, lower costs, and a more sustainable transportation network.
+  
+  
+Key job responsibilities
+  
+  
+Design and implement data pipelines for the different Network design programs.
+  
+  
+Develop foundational data infrastructure for the network design models to enable faster and automated runs of underlying models, with automated end to end data flows.
+  
+  
+Identify the business needs for design scenario analysis, formulate data architecture strategies, and develop a user-friendly platform for NDPE program managers to perform what-if analysis.
+  
+  
+Define the data engineering processes that leverage various AWS services to improve accessibility, redundancy, data integrity, AWS services costs, and storage requirements.
+  
+  
+Develop the high quality solutions for the faster development of the products/models that solve the business needs in a scalable format, while also anticipating future requirements
+  
+  
+Collaborate with Research/Applied Scientists, Data Engineers, BIEs, Data Scientists and Product/Program Managers to understand the business and technical requirements, and make decisions that help make the products/programs smoother.
+  
+  
+Lead the technical design of the data infrastructure with strong coding skills (preferable in python), code deployment and code maintenance.
+  
+  
+A day in the life
+  
+  
+We're the Data Engineering team within Amazon's NATS Transportation organization — the people behind how millions of packages move across the US supply chain. We partner cross-functionally to build innovative connectivity solutions and deliver data-driven strategies that optimize network performance for speed, cost, quality, and sustainability. Our work spans three focus areas: Cost Governance, High Velocity Event Planning (think Prime Day), and Strategic Organizational Initiatives. If you're energized by solving complex logistics challenges at massive scale with real-world impact, this is the team for you.
+  
+  
+**About The Team**
+Your days will be dynamic and high-impact. You might start the morning modeling network topology to improve how packages flow coast-to-coast, then shift to collaborating with cross-functional partners on a connectivity solution that shaves hours off delivery times. Some days you'll build recommendations to reduce carbon footprint; others, you'll plan for peak events at unprecedented scale. You'll tackle long-term planning, drive ""Think Big"" innovations in automation and containerization, and see your work directly shape the customer experience for hundreds of millions of customers worldwide.
+  
+  
+**Basic Qualifications**
+
+* Experience in data engineering
+* Experience with AWS technologies like Redshift, S3, AWS Glue, EMR, Kinesis, FireHose, Lambda, and IAM roles and permissions
+
+**Preferred Qualifications**
+
+* Experience in at least one modern scripting or programming language, such as Python, Java, Scala, or NodeJS
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+  
+  
+The base salary range for this position is listed below. As a total compensation company, Amazon's package may include other elements such as sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon offers comprehensive benefits including health insurance (medical, dental, vision, prescription, basic life & AD&D insurance), Registered Retirement Savings Plan (RRSP), Deferred Profit Sharing Plan (DPSP), paid time off, and other resources to improve health and well-being. We thank all applicants for their interest, however only those interviewed will be advised as to hiring status.
+  
+  
+CAN, ON, Toronto - 103,300.00 - 172,600.00 CAD annually
+  
+  
+  
+**Company**
+- Amazon Canada Fulfillment Services, ULC
+  
+  
+Job ID: A10639546"
+ef818f3fd0710172,Senior Data Engineer,Munich Re,"Greater Toronto Area, Canada",0,,2026-12-31,"[""linkedin""]",https://www.linkedin.com/jobs/view/4500858603,,50,"Free scorer: your resume shows 2 of 12 listed skills (Python, Git).","[""SQL"", ""SQL Server"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""CI/CD"", ""Security""]",new,2026-12-31T20:31:56+00:00,2026-12-31T20:32:27+00:00,"[""Python"", ""Git""]",,senior,li-4500858603,linkedin,"Location: Toronto, Ontario
+  
+  
+
+* Successful candidates must relocate to the specified location and will be employed under the hiring entity’s terms.
+
+**Position Overview**
+We are seeking a highly skilled Senior Data Engineer – SQL with a strong software engineering background to join our Solution Services team at MLMC. In this role, you will focus on developing and maintaining SQL and Python-based data solutions, building reliable ETL/ELT pipelines, and optimizing database performance. This role is ideal for someone who combines strong SQL development skills with sound data engineering practices to deliver high-quality data for business applications, reporting, and analytics.
+  
+  
+
+* Please note that the internal job title for this position is Senior Application Developer.
+
+**Your Role**
+
+* Build and optimize SQL and Python-based ETL/ELT pipelines to extract, transform, and load data from multiple sources.
+* Collaborate with business stakeholders, analysts, and software developers to deliver reliable, reusable datasets for applications, reporting, and analytics.
+* Implement CI/CD pipelines, testing frameworks, and observability for data workflows.
+* Develop and maintain SQL queries, stored procedures, data models, and documentation, including metadata and data lineage.
+* Ensure data quality, governance, and compliance across all data assets.
+* Optimize query performance, indexing, and data processing jobs to improve reliability and efficiency.
+* Manage, administer, and evolve the enterprise Databricks platform, including workspace governance, cluster policies, security controls, cost optimization, monitoring, and operational support.
+* Design and implement scalable cloud-native data solutions using Azure services including Azure Data Factory, Azure Storage Accounts, Azure Key Vault, Azure Monitor, Azure DevOps, and Databricks.
+* Design and implement scalable data products using Lakehouse architecture, Delta Lake, and modern data governance practices.
+
+**Your Profile**
+
+* 8+ years of experience in data engineering, database development, software engineering, or a related technical field, including experience designing and supporting enterprise data solutions.
+* Advanced SQL skills, including complex queries, stored procedures, functions, and performance optimization.
+* Strong Python programming skills for data engineering, automation, and testing.
+* Hands-on experience with Azure Databricks, PySpark, and Delta Lake.
+* Strong understanding of relational databases, data modelling, and ETL/ELT processes.
+* Experience designing, developing, and maintaining cloud-based data solutions using Microsoft Azure services.
+* Experience with SQL Server, including database performance tuning, troubleshooting, and optimization.
+* Experience migrating SQL Server workloads to Databricks and selecting appropriate technologies based on business and technical requirements.
+* Knowledge of DevOps practices, including Git, CI/CD pipelines, and tools such as Azure DevOps.
+* Strong analytical and problem-solving skills, with the ability to troubleshoot complex data and system issues.
+* Excellent communication and collaboration skills, with the ability to explain technical concepts to both technical and non-technical stakeholders.
+
+**Preferred Qualifications**
+
+* Experience with Big Data: Strong proficiency with big data technologies such as Azure Databricks and Spark.
+* Leadership Experience: Demonstrated technical leadership, mentoring, solution design leadership, or team leadership experience.
+* Databricks Certifications: Databricks Certified Data Engineer Associate and Professional
+
+**About Munich Re**
+*Together, we engage with everything we have and are, to help humankind act braver and better.*
+As the world’s leading reinsurance company with more than 40,000 employees in over 50 locations around the globe, Munich Re introduces a paradigm shift in the way you think about insurance. By turning uncertainty into manageable risk, we enable fundamental change. We recognize Diversity, Inclusion, and Belonging as a key priority with a culture that welcomes different thoughts and opinions. We dare to think big and are continuously innovating on behalf of our clients.
+  
+  
+Our data, our technology, and our teams place us in a unique position to drive transformative change in the life insurance industry. We invest strategically in our world class talent, offering our employees a work experience that promotes professional development, innovation, and rewards high performance.
+  
+  
+**What Can We Offer You?**
+**Benefits**
+We are pleased to offer our employees great benefits and resources to support their mental, physical and financial wellbeing. These include:
+  
+  
+
+* An engaging and collaborative environment that promotes continuous learning and development
+* A hybrid work environment that combines weekly in-office and remote days
+* A great compensation package including annual company bonus
+* Market leading company-paid flexible health and dental benefits, starting on your first day
+* Flexible dollars provided by the company to put towards Health Spending Account and/or Wellness Spending Account
+* Immediate participation in DC Pension Plan with an automatic employer contribution, plus optional company match
+* Generous time off including vacation, personal days, unplanned time, Statutory Holidays and company-wide early closure half-days
+* Learning and development programs and resources, including unlimited access to LinkedIn Learning, Education Assistance Program and reimbursement for professional fees
+* Maternity, Parental & Adoption Leave top-up program
+* Employee Referral Program, Recognition & Rewards Platform
+
+Our base salary range for this role is between
+**$135,000**
+**and $150,000 per year**
+, plus an opportunity for an annual company bonus based upon a percentage of eligible pay. The salary estimate displayed represents the typical salary range for candidates hired in this position. Factors that may be used to determine your actual salary include your specific skills, how many years of experience you have and comparison to internal equity.
+  
+  
+This role is located in our
+**Toronto office on 390 Bay St**
+, and we operate in a
+**hybrid work model.**
+This job posting is for an existing vacancy.
+  
+  
+We do not use AI in our recruitment process - applications are reviewed by our team to ensure a fair and personalized experience.
+  
+  
+Please note that only candidates who are selected for interview will be contacted directly. We thank all candidates for their interest.
+  
+  
+Munich Re is committed to providing a work environment that is inclusive and free of employment barriers and discrimination. Accommodations will be made for qualified applicants with a disability throughout the recruitment process. If you receive a request for an interview and you have a disability which will require an accommodation to support your participation, please contact AODARequestHR@munichre.ca as soon as practical so that suitable accommodations can be arranged."
+dbb8739acc73d8a4,"Senior Azure Databricks Data Engineer – Python, PySpark & Azure Data Factory",ThoughtStorm,"Toronto, Ontario, Canada",0,,2026-12-31,"[""linkedin""]",https://www.linkedin.com/jobs/view/4506587542,,52,"Free scorer: your resume shows 2 of 10 listed skills (Python, Git).","[""SQL"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""CI/CD""]",new,2026-12-31T20:31:56+00:00,2026-12-31T20:32:27+00:00,"[""Python"", ""Git""]",,senior,li-4506587542,linkedin,"**Hiring: Senior Azure Databricks Data Engineer**
+
+We are looking for an experienced
+**Senior Data Engineer**
+with strong expertise in Microsoft Azure and Databricks to join our client's data engineering team.
+
+* Strong hands-on experience with
+  **Azure Data Factory, Azure Synapse Analytics, and Azure Databricks**
+  .
+* Expertise in
+  **Python, PySpark, SQL, Apache Spark, and Delta Lake**
+  for large-scale data processing.
+* Experience designing and implementing scalable
+  **ETL/ELT pipelines**
+  for structured and unstructured data.
+* Hands-on experience with
+  **Databricks Lakeflow Connect, Lakeflow Spark Declarative Pipelines, Lakeflow Jobs, and Databricks Workflows**
+  .
+* Strong knowledge of
+  **Databricks Auto Loader, Structured Streaming, and batch/incremental data processing**
+  .
+* Experience developing
+  **Lakehouse Architecture (Bronze, Silver & Gold layers)**
+  and managing data transformations.
+* Knowledge of
+  **Databricks Unity Catalog, data governance, metadata management, and data lineage**
+  .
+* Experience with
+  **Databricks SQL, Delta table optimization, Git, Azure DevOps, and CI/CD**
+  practices.
+* Strong understanding of data quality, validation, reconciliation, monitoring, troubleshooting, and performance optimization."
 b92cd6302da04293,"Data Engineer II, TMAT Data Engineering",Amazon.com,"Toronto, ON, Canada",0,"CAD 103,300 - 172,600 /yearly",2026-12-30,"[""indeed""]",https://ca.indeed.com/viewjob?jk=20c1badb0b23037a,https://www.amazon.jobs/jobs/10639546/data-engineer-ii-tmat-data-engineering?cmpid=DA_INAD200785B,69,"Free scorer: your resume shows 4 of 8 listed skills (Python, AWS, Lambda, S3).","[""Java"", ""Scala"", ""Node.js"", ""Redshift""]",new,2026-12-30T23:41:43+00:00,2026-12-30T23:41:58+00:00,"[""Python"", ""AWS"", ""Lambda"", ""S3""]",,mid,in-20c1badb0b23037a,indeed,"**DESCRIPTION**
 ---------------
 
@@ -7320,35 +7591,38 @@ Benefits: Cognizant offers the following benefits for this position, subject to 
 * Long-term/Short-term Disability
 * Paid Parental Leave
 * Employee Stock Purchase Plan"
-1b8eb4f578c3bbc0,"Data Engineer, Guidepoint Labs",Guidepoint,"Toronto, ON, Canada",0,"CAD 125,000 - 145,000 /yearly",2026-12-08,"[""indeed""]",https://ca.indeed.com/viewjob?jk=c9a87a3448ef1891,https://grnh.se/h9k0xf9w2us,55,"Free scorer: your resume shows 3 of 12 listed skills (Python, FastAPI, PostgreSQL).","[""SQL"", ""BigQuery"", ""Redshift"", ""Databricks"", ""Airflow"", ""dbt"", ""Dagster"", ""Data Modeling"", ""Security""]",new,2026-12-08T23:57:53+00:00,2026-12-08T23:58:08+00:00,"[""Python"", ""FastAPI"", ""PostgreSQL""]",,mid,in-c9a87a3448ef1891,indeed,"**About Guidepoint Labs:**
-
+1b8eb4f578c3bbc0,"Data Engineer, Guidepoint Labs",Guidepoint,"Toronto, ON, Canada",0,"CAD 125,000 - 145,000 /yearly",2026-12-08,"[""indeed"", ""linkedin""]",https://ca.indeed.com/viewjob?jk=c9a87a3448ef1891,https://grnh.se/h9k0xf9w2us,55,"Free scorer: your resume shows 3 of 12 listed skills (Python, FastAPI, PostgreSQL).","[""SQL"", ""BigQuery"", ""Redshift"", ""Databricks"", ""Airflow"", ""dbt"", ""Dagster"", ""Data Modeling"", ""Security""]",new,2026-12-08T23:57:53+00:00,2026-12-08T23:58:08+00:00,"[""Python"", ""FastAPI"", ""PostgreSQL""]",,mid,in-c9a87a3448ef1891,indeed,"**About Guidepoint Labs:**
 Frontier models have already absorbed most of the public internet and generalist tasks, but they still lack the tacit judgment of experts who do complex professional work for a living. Bridging this gap requires identifying, verifying, and engaging a significant number of experts across many, often niche, domains over an extended period of time. And the specificity matters: not a physician, but an investigator who has actually run a Phase III oncology trial; not a generalist consultant, but a reimbursement lead who has negotiated with payers.
-
+  
+  
 Guidepoint Labs' human data team is leading the way to solve exactly that problem for frontier model builders and researchers building frontier models, having access on day one to millions of vetted experts across effectively every industry and deep into the sub-specialties, along with mature governance, compliance, and confidentiality infrastructure.
-
+  
+  
 **The role:**
-
 Labs runs on several systems that each do one job: a sourcing platform that finds and vets experts, a contributor management tool that onboards them, an annotation platform where they do the work, and payment systems that pay them. Today those systems barely talk to each other. You will fix that.
-
+  
+  
 As our first Data Engineer, you own the data layer that ties Labs together. Every expert, task, review and payout should resolve to one clean record. Every dataset we ship to a lab should trace back to who made it, how it was checked and what it cost.
-
-This is a build role. You'll build Labs' data function from the ground up and the choices you make in your first six months become the foundation the business runs on. You will report to the Labs engineering lead and work closely with delivery, quality and central ops, and with Guidepoint's core technology team.
-
+  
+  
+This is a build role. You’ll build Labs’ data function from the ground up and the choices you make in your first six months become the foundation the business runs on. You will report to the Labs engineering lead and work closely with delivery, quality and central ops, and with Guidepoint's core technology team.
+  
+  
 **What you'll do:**
 
-* **Connect the platforms.** Build and own the integrations and pipelines across our annotation platform, sourcing platform, contributor management tool, payment systems and Guidepoint's core expert network, so data moves without manual exports.
-* **Build one view of the expert.** Create a single expert identity across systems, , quality scores and earnings in one place.
-* **Make delivery repeatable.** Build the pipelines that turn raw task output into customer-ready datasets: schema validation, deduplication, versioning, format conversion and secure handoff to each lab's spec.
-* **Close the loop on payments.** Reconcile accepted work against expert payouts so every dollar out maps to a unit of work that passed QA. Partner with central ops on payout accuracy and audit trails.
-* **Power quality and ops metrics.** Give the quality team and project leads the data they run on: throughput, review rates, agreement scores, cost per task and project margin. Stand up the warehouse and dashboards leadership uses to run the business.
-* **Own data quality and governance.** Monitoring, alerting, lineage and access controls across the stack. Handle sensitive data (PII, health and financial content, customer-confidential material) with the rigor frontier labs expect.
-* **Media types.** Projects can be text, image, audio or video. The delivery pipeline bullet only implies text.
+* Connect the platforms. Build and own the integrations and pipelines across our annotation platform, sourcing platform, contributor management tool, payment systems and Guidepoint's core expert network, so data moves without manual exports.
+* Build one view of the expert. Create a single expert identity across systems, , quality scores and earnings in one place.
+* Make delivery repeatable. Build the pipelines that turn raw task output into customer-ready datasets: schema validation, deduplication, versioning, format conversion and secure handoff to each lab's spec.
+* Close the loop on payments. Reconcile accepted work against expert payouts so every dollar out maps to a unit of work that passed QA. Partner with central ops on payout accuracy and audit trails.
+* Power quality and ops metrics. Give the quality team and project leads the data they run on: throughput, review rates, agreement scores, cost per task and project margin. Stand up the warehouse and dashboards leadership uses to run the business.
+* Own data quality and governance. Monitoring, alerting, lineage and access controls across the stack. Handle sensitive data (PII, health and financial content, customer-confidential material) with the rigor frontier labs expect.
+* Media types. Projects can be text, image, audio or video. The delivery pipeline bullet only implies text.
 
 **What you have:**
 
 * 5-7+ years in data engineering, with a record of owning production pipelines end to end.
-* Bachelor's Degree in Computer Science, Engineering or related field.
-* Strong SQL and Python, and comfort reading application code. You'll work alongside our Fast API and Postgres services and should have an understanding of how applications work and interconnect to one another.
+* Bachelor’s Degree in Computer Science, Engineering or related field.
+* Strong SQL and Python, and comfort reading application code. You’ll work alongside our Fast API and Postgres services and should have an understanding of how applications work and interconnect to one another.
 * Hands-on experience with a modern data stack: a cloud warehouse (Databricks, BigQuery, Redshift or Postgres at scale), orchestration (Airflow, Dagster or similar) and transformation (dbt or similar).
 * Experience integrating internal and third-party systems through APIs, webhooks and event streams, including messy sources with no clean schema.
 * Data modeling that holds up as the business changes.
@@ -7363,12 +7637,12 @@ This is a build role. You'll build Labs' data function from the ground up and th
 * Experience with security and compliance frameworks such as SOC 2 or HIPAA.
 * Experience as the first or only data engineer at a company or business unit.
 
-  
-
 **What We Offer:**
-
-The annual base salary range for this position is **125,000-145,000 CAD**. Additionally, this position is eligible for an annual discretionary bonus based on performance.
-
+The annual base salary range for this position is
+**125,000-145,000 CAD**
+. Additionally, this position is eligible for an annual discretionary bonus based on performance.
+  
+  
 **You will also be eligible for the following benefits:**
 
 * Paid Time Off
@@ -7376,19 +7650,23 @@ The annual base salary range for this position is **125,000-145,000 CAD**. Addit
 * Company RRSP Match
 * Development opportunities through the LinkedIn Learning platform
 
-  
-
 **About Guidepoint**
-
-Guidepoint powers end-to-end research workflows for the world's best research teams.
-
-Backed by a global network of more than **2 million experts and over 1,600 employees,** Guidepoint delivers real-time access to expertise, primary research, and actionable knowledge that help organizations make informed decisions. Through consultations, surveys, events, proprietary content, and AI-enabled tools, we support every stage of the decision-making process—from developing hypotheses and gathering insights to validating assumptions and building conviction for critical decisions.
-
+Guidepoint powers end-to-end research workflows for the world’s best research teams.
+  
+  
+Backed by a global network of more than
+**2 million experts and over 1,600 employees,**
+Guidepoint delivers real-time access to expertise, primary research, and actionable knowledge that help organizations make informed decisions. Through consultations, surveys, events, proprietary content, and AI-enabled tools, we support every stage of the decision-making process—from developing hypotheses and gathering insights to validating assumptions and building conviction for critical decisions.
+  
+  
 At Guidepoint, our success relies on the diversity of our employees, experts, and clients, which enables us to foster meaningful connections and a broad range of perspectives. We are committed to creating an inclusive and welcoming environment where individuals of all backgrounds, identities, and experiences can contribute and succeed.
-
-#LI-AP1
-
-#LI-HYBRID"
+  
+  
+This job posting is for an existing vacancy. The salary offered will be based on the successful candidate’s skills, experience, qualifications, and location.
+  
+  
+**Compensation**
+$125,000—$145,000 CAD"
 ad726244aca26753,Sr. Data Engineer (Hybrid),Cognizant,"Toronto, ON, Canada",0,"CAD 90,000 - 115,000 /yearly",2026-12-08,"[""indeed""]",https://ca.indeed.com/viewjob?jk=5d0cbeb2dae079db,https://careers.cognizant.com/global-en/jobs/00071540442/sr-data-engineer-hybrid/,60,"Free scorer: your resume shows 5 of 15 listed skills (Python, Docker, Git, Linux).","[""SQL"", ""Kafka"", ""PySpark"", ""Airflow"", ""ETL"", ""ELT"", ""Data Modeling"", ""CI/CD"", ""Agile"", ""Security""]",new,2026-12-08T23:57:53+00:00,2026-12-08T23:58:08+00:00,"[""Python"", ""Docker"", ""Git"", ""Linux"", ""Pytest""]",,senior,in-5d0cbeb2dae079db,indeed,"**Sr. Data Engineer Role:**
 
 **A Data Engineer with hands-on production experience building and maintaining scalable big data pipelines on Cloudera using Python and PySpark. You will partner with data scientists, analysts, and platform engineers to turn raw, high-volume datasets into reliable, well-modeled data products that power analytics and operational workflows.**
