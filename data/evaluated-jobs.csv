@@ -1,4 +1,164 @@
 id,title,company,location,is_remote,salary,date_posted,sources,url,apply_url,score,score_reason,gaps,status,fetched_at,scored_at,matched,notes,seniority,external_id,source,description
+90a740a1894d41d7,Data Engineer I,Leibel Insurance,"Toronto, ON, Canada",0,"CAD 69,200 - 84,600 /yearly",2027-01-01,"[""indeed""]",https://ca.indeed.com/viewjob?jk=a1f9d9ba14ba4f8e,https://intactfc.wd3.myworkdayjobs.com/en-US/brokerlink/job/Toronto-Ontario-CAN/Data-Engineer-I_R157304,51,"Free scorer: your resume shows 2 of 11 listed skills (Python, Git).","[""SQL"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""CI/CD"", ""Security""]",new,2027-01-01T20:47:27+00:00,2027-01-01T20:47:42+00:00,"[""Python"", ""Git""]",,junior,in-a1f9d9ba14ba4f8e,indeed,"*Being a part of BrokerLink, means you live our values: to act with integrity, be respectful of others, have a customer-driven mindset, strive for excellence and always treat others with generosity. These values drive our diversity and inclusion efforts to ensure a respectful and inclusive work environment is present.*
+
+*We want like-minded individuals who want to provide the highest level of customer service, who carry themselves with utmost professionalism.*
+
+*We want to invest in you! Your success is our success and our purpose of “we’re here to help people” is what motivates us to keep the amazing talent we attract, for a long time. We want to bring out the best of all our team members! Offering countless opportunities to grow and an environment which values our most important assets, you, our team members. We have over 200 offices across Canada, ask us about our flexible work arrangements!*
+
+**Pay at BrokerLink is about much more than just salary.**
+
+* Flexible work arrangements
+
+* Multiple benefits offered to support **physical and mental wellbeing,** Wellness account and much more
+
+* Share plan & other savings
+
+**Salary range** (but not limited to):
+
+69,200 - 84,600
+
+**Incentive plan**
+
+Annual bonus: 7.5% target, based on the base salary, with a potential payout of up to 200% (subject to personal and company performance)
+
+As part of our commitment to Win As A Team, we share our success with employees through our incentive programs and Employee Share Purchase Plan (ESPP) – with BrokerLink matching a portion of your contributions.
+
+Our Group RRSP, with company matching DPSP offerings provide flexibility and long-term security for our employees beyond their careers.
+
+Salary for the candidate will be determined taking into consideration a number of factors including: experience, skills, qualifications, anticipated contribution to role, internal equity, location etc. The salary range presented below is based on a 35-hour workweek and would represent a majority of different candidate profiles. However, we encourage candidates who may fall outside of this range to apply as well.
+
+**About the role**
+
+We’re looking for a Data Engineer I to join our growing team! supports in design, build, testing, deployment and maintain ETL/ELT workflows to ingest, cleanse, transform, and move data from operational into analytical platform. Working with guidance from more experienced team members, the role completes assigned technical tasks, develops reliable code, and deliver on foundational knowledge of the organization’s data platforms and business needs.
+
+  
+
+The role contributes to data pipelines and data products using technologies such as Azure Databricks, PySpark, Spark SQL, Delta Lake, Azure Data Factory, SQL, and related Azure services and delivering stable, high-quality code, resolving issues, recommending solutions and contributing to technical direction.
+  
+  
+**What you'll do here:**
+
+* Develop and maintain data pipelines under the guidance of senior team members.
+* Create Databricks notebooks and perform workspace navigation and cluster-related activities.
+* Write PySpark transformations, DataFrame operations, and SQL queries.
+* Perform Delta Lake operations and work with ACID-compliant data tables.
+* Create Azure Data Factory copy activities, pipelines, and triggers.
+* Support data movement between source systems, cloud services, and the enterprise data platform.
+* Write SQL queries using joins, filters, aggregations, and data manipulation operations.
+* Create Python scripts using standard syntax, data structures, and control flow.
+* Implement incremental data loads and streaming data solutions using Delta Lake.
+* Configure Unity Catalog permissions and support data lineage and governance requirements.
+* Apply role-based access control, encryption, secure credential-handling, masking, and audit-logging requirements.
+* Perform data validation and identify potential data quality issues.
+* Follow established coding, security, data governance, testing, and documentation standards.
+* Use Azure DevOps and established CI/CD processes to manage and deploy code changes.
+* Monitor assigned pipeline executions and assist with troubleshooting failures.
+Create and maintain technical documentation for assigned data pipelines and processes.  
+
+**What you bring to the table:**
+
+* 3-5 years of IT experience and a bachelor’s degree in Computer Science, Information Technology, Computer Engineering, or a related field. Equivalent education and experience may also be considered.
+* 3-5 years hands-on experience on data engineering and ETL/ELT concepts.
+* Experience with Python and SQL.· Experience with Azure Databricks, PySpark, Spark SQL, Delta Lake, or comparable cloud data technologies.
+* Understanding of relational data, dimensional modelling, fact and dimension tables, and star schemas.
+* Familiarity with data lakehouse and medallion patterns.
+* Familiarity with Git or another source-control platform.
+* Understanding of software development, testing, and troubleshooting practices.
+* Ability to follow technical standards and established implementation patterns.
+* Ability to communicate progress, questions, issues, and risks clearly.
+* Willingness to seek guidance, learn new technologies, and develop business knowledge.
+
+  
+This role is a new member of our growing team.  
+
+*We are an equal opportunity employer*
+
+*BrokerLink is committed to providing an accessible environment. Accommodations are available on request for candidates taking part in the selection process.*
+
+*BrokerLink is committed to creating and maintaining an inclusive environment which embraces our diversities and sees them as our strength! We want to foster a workplace that makes all our team members and customers feel welcome and appreciated.*
+
+*Discover more about BrokerLink! Visit our new dedicated* *Webpage* *.*
+
+*Please note that BrokerLink does not provide sponsorship or other support for immigration-related matters including but not limited to employer-specific closed work permits. Candidates must be eligible to work in Canada from the anticipated start date and throughout their employment and are solely responsible for maintaining their work eligibility.*
+
+*At BrokerLink, we value diversity and are committed to creating an inclusive workplace that inspires each of us to be the best we can be. Join our team and make a difference!*"
+0967ee9f577566bf,Data Engineer I,BrokerLink,"Toronto, Ontario, Canada",0,"CAD 69,200 - 84,600 /yearly",2027-01-01,"[""linkedin"", ""indeed""]",https://www.linkedin.com/jobs/view/4507847619,https://intactfc.wd3.myworkdayjobs.com/en-US/brokerlink/job/Toronto-Ontario-CAN/Data-Engineer-I_R157304,51,"Free scorer: your resume shows 2 of 11 listed skills (Python, Git).","[""SQL"", ""Databricks"", ""Spark"", ""PySpark"", ""ETL"", ""ELT"", ""Azure"", ""CI/CD"", ""Security""]",new,2027-01-01T20:47:11+00:00,2027-01-01T20:47:43+00:00,"[""Python"", ""Git""]",,junior,li-4507847619,linkedin,"*Being a part of BrokerLink, means you live our values: to act with integrity, be respectful of others, have a customer-driven mindset, strive for excellence and always treat others with generosity. These values drive our diversity and inclusion efforts to ensure a respectful and inclusive work environment is present.*
+*We want like-minded individuals who want to provide the highest level of customer service, who carry themselves with utmost professionalism.*
+*We want to invest in you! Your success is our success and our purpose of “we’re here to help people” is what motivates us to keep the amazing talent we attract, for a long time. We want to bring out the best of all our team members! Offering countless opportunities to grow and an environment which values our most important assets, you, our team members. We have over 200 offices across Canada, ask us about our flexible work arrangements!*
+**Pay at BrokerLink is about much more than just salary.**
+
+* Flexible work arrangements
+* Multiple benefits offered to support physical and mental wellbeing, Wellness account and much more
+* Share plan & other savings
+
+**Salary Range (but Not Limited To)**
+69,200 - 84,600
+  
+  
+**Incentive plan**
+Annual bonus: 7.5% target, based on the base salary, with a potential payout of up to 200% (subject to personal and company performance)
+  
+  
+As part of our commitment to Win As A Team, we share our success with employees through our incentive programs and Employee Share Purchase Plan (ESPP) – with BrokerLink matching a portion of your contributions.
+  
+  
+Our Group RRSP, with company matching DPSP offerings provide flexibility and long-term security for our employees beyond their careers.
+  
+  
+Salary for the candidate will be determined taking into consideration a number of factors including: experience, skills, qualifications, anticipated contribution to role, internal equity, location etc. The salary range presented below is based on a 35-hour workweek and would represent a majority of different candidate profiles. However, we encourage candidates who may fall outside of this range to apply as well.
+  
+  
+**About The Role**
+We’re looking for a Data Engineer I to join our growing team! supports in design, build, testing, deployment and maintain ETL/ELT workflows to ingest, cleanse, transform, and move data from operational into analytical platform. Working with guidance from more experienced team members, the role completes assigned technical tasks, develops reliable code, and deliver on foundational knowledge of the organization’s data platforms and business needs.
+  
+  
+The role contributes to data pipelines and data products using technologies such as Azure Databricks, PySpark, Spark SQL, Delta Lake, Azure Data Factory, SQL, and related Azure services and delivering stable, high-quality code, resolving issues, recommending solutions and contributing to technical direction.
+  
+  
+**What You'll Do Here**
+
+* Develop and maintain data pipelines under the guidance of senior team members.
+* Create Databricks notebooks and perform workspace navigation and cluster-related activities.
+* Write PySpark transformations, DataFrame operations, and SQL queries.
+* Perform Delta Lake operations and work with ACID-compliant data tables.
+* Create Azure Data Factory copy activities, pipelines, and triggers.
+* Support data movement between source systems, cloud services, and the enterprise data platform.
+* Write SQL queries using joins, filters, aggregations, and data manipulation operations.
+* Create Python scripts using standard syntax, data structures, and control flow.
+* Implement incremental data loads and streaming data solutions using Delta Lake.
+* Configure Unity Catalog permissions and support data lineage and governance requirements.
+* Apply role-based access control, encryption, secure credential-handling, masking, and audit-logging requirements.
+* Perform data validation and identify potential data quality issues.
+* Follow established coding, security, data governance, testing, and documentation standards.
+* Use Azure DevOps and established CI/CD processes to manage and deploy code changes.
+* Monitor assigned pipeline executions and assist with troubleshooting failures.
+* Create and maintain technical documentation for assigned data pipelines and processes.
+
+**What You Bring To The Table**
+
+* 3-5 years of IT experience and a bachelor’s degree in Computer Science, Information Technology, Computer Engineering, or a related field. Equivalent education and experience may also be considered.
+* 3-5 years hands-on experience on data engineering and ETL/ELT concepts.
+* Experience with Python and SQL.
+* Experience with Azure Databricks, PySpark, Spark SQL, Delta Lake, or comparable cloud data technologies.
+* Understanding of relational data, dimensional modelling, fact and dimension tables, and star schemas.
+* Familiarity with data lakehouse and medallion patterns.
+* Familiarity with Git or another source-control platform.
+* Understanding of software development, testing, and troubleshooting practices.
+* Ability to follow technical standards and established implementation patterns.
+* Ability to communicate progress, questions, issues, and risks clearly.
+* Willingness to seek guidance, learn new technologies, and develop business knowledge.
+
+This role is a new member of our growing team.
+  
+  
+*We are an equal opportunity employer*
+*BrokerLink is committed to providing an accessible environment. Accommodations are available on request for candidates taking part in the selection process.*
+*BrokerLink is committed to creating and maintaining an inclusive environment which embraces our diversities and sees them as our strength! We want to foster a workplace that makes all our team members and customers feel welcome and appreciated.*
+*Discover more about BrokerLink! Visit our new dedicated*
+*Webpage*
+*.*
+*Please note that BrokerLink does not provide sponsorship or other support for immigration-related matters including but not limited to employer-specific closed work permits. Candidates must be eligible to work in Canada from the anticipated start date and throughout their employment and are solely responsible for maintaining their work eligibility.*
+*At BrokerLink, we value diversity and are committed to creating an inclusive workplace that inspires each of us to be the best we can be. Join our team and make a difference!*"
 bf74030e35cebf84,Python and React Full Stack Developer,FINTECH PROFESSIONALS CORP,"Toronto, ON, Canada",0,CAD 90 - 100 /hourly,2026-12-31,"[""indeed""]",https://ca.indeed.com/viewjob?jk=227fce91530225d0,https://fintech-professionals-corp.careerplug.com/j/038zkd8,62,"Free scorer: your resume shows 10 of 27 listed skills (Python, FastAPI, REST, PostgreSQL).","[""Java"", ""TypeScript"", ""SQL"", ""Node.js"", ""React"", ""Microservices"", ""Kafka"", ""GCP"", ""Kubernetes"", ""CI/CD"", ""Agile"", ""Scrum"", ""TDD"", ""Jest"", ""System Design"", ""Security"", ""Networking""]",new,2026-12-31T20:32:00+00:00,2026-12-31T20:32:27+00:00,"[""Python"", ""FastAPI"", ""REST"", ""PostgreSQL"", ""Redis"", ""Celery""]",,mid,in-227fce91530225d0,indeed,"**Official Job Title:** Full Stack Developer - Python, React
   
 **Location Address:** 44 King Street W 19th Floor - 2-3 days onsite/week (Wed & Thur)
